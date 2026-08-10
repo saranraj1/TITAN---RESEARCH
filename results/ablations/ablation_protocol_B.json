@@ -1,0 +1,473 @@
+{
+  "protocol": "B",
+  "repos": null,
+  "ablations": {
+    "A_hist": {
+      "name": "Remove Historical Signal",
+      "description": "Use static graph only (no co-change information).",
+      "baseline_model": "G",
+      "ablated_model": "A",
+      "changed_variable": "historical_signal",
+      "removed": true,
+      "status": "COMPUTED",
+      "n_baseline_queries": 879,
+      "n_ablated_queries": 879,
+      "baseline_metrics": {
+        "p1": 0.498294,
+        "p5": 0.363595,
+        "p10": 0.305119,
+        "r5": 0.430475,
+        "r10": 0.596707,
+        "mrr": 0.609767,
+        "ndcg5": 0.524906,
+        "ndcg10": 0.561989
+      },
+      "ablated_metrics": {
+        "p1": 0.381115,
+        "p5": 0.342662,
+        "p10": 0.309443,
+        "r5": 0.371864,
+        "r10": 0.547464,
+        "mrr": 0.508429,
+        "ndcg5": 0.451774,
+        "ndcg10": 0.502886
+      },
+      "metric_deltas": {
+        "p1": {
+          "baseline_mean": 0.498294,
+          "ablated_mean": 0.381115,
+          "delta": -0.117179,
+          "delta_pct": -23.52
+        },
+        "p5": {
+          "baseline_mean": 0.363595,
+          "ablated_mean": 0.342662,
+          "delta": -0.020933,
+          "delta_pct": -5.76
+        },
+        "p10": {
+          "baseline_mean": 0.305119,
+          "ablated_mean": 0.309443,
+          "delta": 0.004323,
+          "delta_pct": 1.42
+        },
+        "r5": {
+          "baseline_mean": 0.430475,
+          "ablated_mean": 0.371864,
+          "delta": -0.058611,
+          "delta_pct": -13.62
+        },
+        "r10": {
+          "baseline_mean": 0.596707,
+          "ablated_mean": 0.547464,
+          "delta": -0.049242,
+          "delta_pct": -8.25
+        },
+        "mrr": {
+          "baseline_mean": 0.609767,
+          "ablated_mean": 0.508429,
+          "delta": -0.101337,
+          "delta_pct": -16.62
+        },
+        "ndcg5": {
+          "baseline_mean": 0.524906,
+          "ablated_mean": 0.451774,
+          "delta": -0.073132,
+          "delta_pct": -13.93
+        },
+        "ndcg10": {
+          "baseline_mean": 0.561989,
+          "ablated_mean": 0.502886,
+          "delta": -0.059103,
+          "delta_pct": -10.52
+        }
+      }
+    },
+    "A_static": {
+      "name": "Remove Static Signal",
+      "description": "Use historical + recency + bulk filtering only (no static graph).",
+      "baseline_model": "G",
+      "ablated_model": "F",
+      "changed_variable": "static_graph",
+      "removed": true,
+      "status": "COMPUTED",
+      "n_baseline_queries": 879,
+      "n_ablated_queries": 879,
+      "baseline_metrics": {
+        "p1": 0.498294,
+        "p5": 0.363595,
+        "p10": 0.305119,
+        "r5": 0.430475,
+        "r10": 0.596707,
+        "mrr": 0.609767,
+        "ndcg5": 0.524906,
+        "ndcg10": 0.561989
+      },
+      "ablated_metrics": {
+        "p1": 0.245734,
+        "p5": 0.118089,
+        "p10": 0.08157,
+        "r5": 0.198619,
+        "r10": 0.253141,
+        "mrr": 0.311801,
+        "ndcg5": 0.220042,
+        "ndcg10": 0.225976
+      },
+      "metric_deltas": {
+        "p1": {
+          "baseline_mean": 0.498294,
+          "ablated_mean": 0.245734,
+          "delta": -0.25256,
+          "delta_pct": -50.68
+        },
+        "p5": {
+          "baseline_mean": 0.363595,
+          "ablated_mean": 0.118089,
+          "delta": -0.245506,
+          "delta_pct": -67.52
+        },
+        "p10": {
+          "baseline_mean": 0.305119,
+          "ablated_mean": 0.08157,
+          "delta": -0.223549,
+          "delta_pct": -73.27
+        },
+        "r5": {
+          "baseline_mean": 0.430475,
+          "ablated_mean": 0.198619,
+          "delta": -0.231856,
+          "delta_pct": -53.86
+        },
+        "r10": {
+          "baseline_mean": 0.596707,
+          "ablated_mean": 0.253141,
+          "delta": -0.343566,
+          "delta_pct": -57.58
+        },
+        "mrr": {
+          "baseline_mean": 0.609767,
+          "ablated_mean": 0.311801,
+          "delta": -0.297966,
+          "delta_pct": -48.87
+        },
+        "ndcg5": {
+          "baseline_mean": 0.524906,
+          "ablated_mean": 0.220042,
+          "delta": -0.304864,
+          "delta_pct": -58.08
+        },
+        "ndcg10": {
+          "baseline_mean": 0.561989,
+          "ablated_mean": 0.225976,
+          "delta": -0.336013,
+          "delta_pct": -59.79
+        }
+      }
+    },
+    "A_decay": {
+      "name": "Remove Recency Decay",
+      "description": "Replace decayed co-change with raw counts (no time-decay).",
+      "baseline_model": "G",
+      "ablated_model": "C_nodecay",
+      "changed_variable": "recency_decay",
+      "removed": true,
+      "status": "REQUIRES_INLINE_RUN",
+      "note": "Model 'C_nodecay' is a custom configuration requiring inline evaluation (not a pre-built model). Run run_all_experiments.py."
+    },
+    "A_bulk": {
+      "name": "Remove Bulk Commit Filtering",
+      "description": "Include all commits regardless of size (no max_files cap).",
+      "baseline_model": "G",
+      "ablated_model": "C_nobulk",
+      "changed_variable": "bulk_commit_filtering",
+      "removed": true,
+      "status": "REQUIRES_INLINE_RUN",
+      "note": "Model 'C_nobulk' is a custom configuration requiring inline evaluation (not a pre-built model). Run run_all_experiments.py."
+    },
+    "A_spf": {
+      "name": "Remove Support-First Ordering",
+      "description": "Use static graph distance as primary sort key (pure distance ordering).",
+      "baseline_model": "G",
+      "ablated_model": "A",
+      "changed_variable": "support_first_ordering",
+      "removed": true,
+      "note": "Same as removing historical signal; tests ordering strategy specifically",
+      "status": "COMPUTED",
+      "n_baseline_queries": 879,
+      "n_ablated_queries": 879,
+      "baseline_metrics": {
+        "p1": 0.498294,
+        "p5": 0.363595,
+        "p10": 0.305119,
+        "r5": 0.430475,
+        "r10": 0.596707,
+        "mrr": 0.609767,
+        "ndcg5": 0.524906,
+        "ndcg10": 0.561989
+      },
+      "ablated_metrics": {
+        "p1": 0.381115,
+        "p5": 0.342662,
+        "p10": 0.309443,
+        "r5": 0.371864,
+        "r10": 0.547464,
+        "mrr": 0.508429,
+        "ndcg5": 0.451774,
+        "ndcg10": 0.502886
+      },
+      "metric_deltas": {
+        "p1": {
+          "baseline_mean": 0.498294,
+          "ablated_mean": 0.381115,
+          "delta": -0.117179,
+          "delta_pct": -23.52
+        },
+        "p5": {
+          "baseline_mean": 0.363595,
+          "ablated_mean": 0.342662,
+          "delta": -0.020933,
+          "delta_pct": -5.76
+        },
+        "p10": {
+          "baseline_mean": 0.305119,
+          "ablated_mean": 0.309443,
+          "delta": 0.004323,
+          "delta_pct": 1.42
+        },
+        "r5": {
+          "baseline_mean": 0.430475,
+          "ablated_mean": 0.371864,
+          "delta": -0.058611,
+          "delta_pct": -13.62
+        },
+        "r10": {
+          "baseline_mean": 0.596707,
+          "ablated_mean": 0.547464,
+          "delta": -0.049242,
+          "delta_pct": -8.25
+        },
+        "mrr": {
+          "baseline_mean": 0.609767,
+          "ablated_mean": 0.508429,
+          "delta": -0.101337,
+          "delta_pct": -16.62
+        },
+        "ndcg5": {
+          "baseline_mean": 0.524906,
+          "ablated_mean": 0.451774,
+          "delta": -0.073132,
+          "delta_pct": -13.93
+        },
+        "ndcg10": {
+          "baseline_mean": 0.561989,
+          "ablated_mean": 0.502886,
+          "delta": -0.059103,
+          "delta_pct": -10.52
+        }
+      }
+    },
+    "A_sfb": {
+      "name": "Remove Static-Distance Fallback",
+      "description": "Historical predictions only; no static fallback for zero-history files.",
+      "baseline_model": "G",
+      "ablated_model": "F",
+      "changed_variable": "static_distance_fallback",
+      "removed": true,
+      "status": "COMPUTED",
+      "n_baseline_queries": 879,
+      "n_ablated_queries": 879,
+      "baseline_metrics": {
+        "p1": 0.498294,
+        "p5": 0.363595,
+        "p10": 0.305119,
+        "r5": 0.430475,
+        "r10": 0.596707,
+        "mrr": 0.609767,
+        "ndcg5": 0.524906,
+        "ndcg10": 0.561989
+      },
+      "ablated_metrics": {
+        "p1": 0.245734,
+        "p5": 0.118089,
+        "p10": 0.08157,
+        "r5": 0.198619,
+        "r10": 0.253141,
+        "mrr": 0.311801,
+        "ndcg5": 0.220042,
+        "ndcg10": 0.225976
+      },
+      "metric_deltas": {
+        "p1": {
+          "baseline_mean": 0.498294,
+          "ablated_mean": 0.245734,
+          "delta": -0.25256,
+          "delta_pct": -50.68
+        },
+        "p5": {
+          "baseline_mean": 0.363595,
+          "ablated_mean": 0.118089,
+          "delta": -0.245506,
+          "delta_pct": -67.52
+        },
+        "p10": {
+          "baseline_mean": 0.305119,
+          "ablated_mean": 0.08157,
+          "delta": -0.223549,
+          "delta_pct": -73.27
+        },
+        "r5": {
+          "baseline_mean": 0.430475,
+          "ablated_mean": 0.198619,
+          "delta": -0.231856,
+          "delta_pct": -53.86
+        },
+        "r10": {
+          "baseline_mean": 0.596707,
+          "ablated_mean": 0.253141,
+          "delta": -0.343566,
+          "delta_pct": -57.58
+        },
+        "mrr": {
+          "baseline_mean": 0.609767,
+          "ablated_mean": 0.311801,
+          "delta": -0.297966,
+          "delta_pct": -48.87
+        },
+        "ndcg5": {
+          "baseline_mean": 0.524906,
+          "ablated_mean": 0.220042,
+          "delta": -0.304864,
+          "delta_pct": -58.08
+        },
+        "ndcg10": {
+          "baseline_mean": 0.561989,
+          "ablated_mean": 0.225976,
+          "delta": -0.336013,
+          "delta_pct": -59.79
+        }
+      }
+    }
+  },
+  "summary_table": [
+    {
+      "ablation": "A_hist",
+      "name": "Remove Historical Signal",
+      "changed_variable": "historical_signal",
+      "metric": "p1",
+      "baseline": 0.498294,
+      "ablated": 0.381115,
+      "delta": -0.117179,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_hist",
+      "name": "Remove Historical Signal",
+      "changed_variable": "historical_signal",
+      "metric": "r5",
+      "baseline": 0.430475,
+      "ablated": 0.371864,
+      "delta": -0.058611,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_hist",
+      "name": "Remove Historical Signal",
+      "changed_variable": "historical_signal",
+      "metric": "mrr",
+      "baseline": 0.609767,
+      "ablated": 0.508429,
+      "delta": -0.101337,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_static",
+      "name": "Remove Static Signal",
+      "changed_variable": "static_graph",
+      "metric": "p1",
+      "baseline": 0.498294,
+      "ablated": 0.245734,
+      "delta": -0.25256,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_static",
+      "name": "Remove Static Signal",
+      "changed_variable": "static_graph",
+      "metric": "r5",
+      "baseline": 0.430475,
+      "ablated": 0.198619,
+      "delta": -0.231856,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_static",
+      "name": "Remove Static Signal",
+      "changed_variable": "static_graph",
+      "metric": "mrr",
+      "baseline": 0.609767,
+      "ablated": 0.311801,
+      "delta": -0.297966,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_spf",
+      "name": "Remove Support-First Ordering",
+      "changed_variable": "support_first_ordering",
+      "metric": "p1",
+      "baseline": 0.498294,
+      "ablated": 0.381115,
+      "delta": -0.117179,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_spf",
+      "name": "Remove Support-First Ordering",
+      "changed_variable": "support_first_ordering",
+      "metric": "r5",
+      "baseline": 0.430475,
+      "ablated": 0.371864,
+      "delta": -0.058611,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_spf",
+      "name": "Remove Support-First Ordering",
+      "changed_variable": "support_first_ordering",
+      "metric": "mrr",
+      "baseline": 0.609767,
+      "ablated": 0.508429,
+      "delta": -0.101337,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_sfb",
+      "name": "Remove Static-Distance Fallback",
+      "changed_variable": "static_distance_fallback",
+      "metric": "p1",
+      "baseline": 0.498294,
+      "ablated": 0.245734,
+      "delta": -0.25256,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_sfb",
+      "name": "Remove Static-Distance Fallback",
+      "changed_variable": "static_distance_fallback",
+      "metric": "r5",
+      "baseline": 0.430475,
+      "ablated": 0.198619,
+      "delta": -0.231856,
+      "interpretation": "Component helps"
+    },
+    {
+      "ablation": "A_sfb",
+      "name": "Remove Static-Distance Fallback",
+      "changed_variable": "static_distance_fallback",
+      "metric": "mrr",
+      "baseline": 0.609767,
+      "ablated": 0.311801,
+      "delta": -0.297966,
+      "interpretation": "Component helps"
+    }
+  ]
+}

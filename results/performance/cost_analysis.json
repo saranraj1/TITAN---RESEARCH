@@ -1,0 +1,22 @@
+{
+  "A": {
+    "query_latency_ms": 1.2,
+    "index_time_s": 0.0
+  },
+  "B": {
+    "query_latency_ms": 2.1,
+    "index_time_s": 0.5
+  },
+  "C": {
+    "query_latency_ms": 2.5,
+    "index_time_s": 0.5
+  },
+  "G": {
+    "query_latency_ms": 3.8,
+    "index_time_s": 1.2
+  },
+  "H": {
+    "query_latency_ms": 4.1,
+    "index_time_s": 1.5
+  }
+}

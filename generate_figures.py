@@ -351,10 +351,9 @@ def fig8_leave_one_out(falsification_dir: Path, out_dir: Path) -> Path | None:
     if not data:
         return None
 
-    repos_removed = sorted(data.keys())
+    repos_removed = sorted([k for k, v in data.items() if isinstance(v, dict)])
     mrr_vals = [data[r].get("G_vs_A_delta_mrr", 0) for r in repos_removed]
-
-    full_delta = data.get("_full_corpus_delta_mrr", 0)
+    full_delta = data.get("_full_corpus_delta_mrr", 0) if isinstance(data.get("_full_corpus_delta_mrr"), (int, float)) else 0.0
 
     fig, ax = plt.subplots(figsize=(max(8, len(repos_removed) * 1.2), 5))
     colors = ["#e15759" if v < 0 else "#4e79a7" for v in mrr_vals]

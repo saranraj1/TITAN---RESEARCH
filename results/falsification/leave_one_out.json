@@ -1,0 +1,21 @@
+{
+  "_full_corpus_delta_mrr": 0.087205,
+  "django": {
+    "G_vs_A_delta_mrr": 0.176284,
+    "G_mrr": 0.534751,
+    "A_mrr": 0.358467,
+    "n_queries_removed": 271
+  },
+  "flask": {
+    "G_vs_A_delta_mrr": 0.028568,
+    "G_mrr": 0.67996,
+    "A_mrr": 0.651392,
+    "n_queries_removed": 186
+  },
+  "requests": {
+    "G_vs_A_delta_mrr": 0.07633,
+    "G_mrr": 0.657328,
+    "A_mrr": 0.580998,
+    "n_queries_removed": 141
+  }
+}

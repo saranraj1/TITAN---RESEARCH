@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "requests",
+    "total_commits": 481,
+    "qualifying_commits": 177,
+    "total_files": 197,
+    "mean_files_per_commit": 2.64,
+    "qualifying_ratio": 0.368
+  },
+  {
+    "repo": "flask",
+    "total_commits": 393,
+    "qualifying_commits": 218,
+    "total_files": 302,
+    "mean_files_per_commit": 5.14,
+    "qualifying_ratio": 0.5547
+  },
+  {
+    "repo": "django",
+    "total_commits": 300,
+    "qualifying_commits": 176,
+    "total_files": 7087,
+    "mean_files_per_commit": 27.91,
+    "qualifying_ratio": 0.5867
+  }
+]

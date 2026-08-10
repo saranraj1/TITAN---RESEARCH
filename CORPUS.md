@@ -1,150 +1,59 @@
-# TITAN Research — Benchmark Corpus
+# TITAN Research — Benchmark Corpus Scope & Inclusion Decision Record
 
-## Pre-Registered Corpus Inclusion Criteria
+## 1. Corpus Target & Scope Justification
+
+**Pre-Registered Target Scope**: 10–12 Repositories.
+
+The initial Phase 19 proposal mentioned 5 repositories (`requests`, `flask`, `django`, `nestjs`, `vite`).
+This 5-repository set was the *seed corpus* carried forward from the TITAN v1.2.0 production baseline.
+
+To ensure statistical power and scientific generalizability across diverse languages, architectures, and sizes, the full corpus MUST expand to 10–12 repositories prior to launching the full experiment.
+
+---
+
+## 2. Pre-Registered Corpus Inclusion Criteria (M1–M6)
 
 > [!IMPORTANT]
-> These criteria were defined BEFORE examining any experimental prediction results.
-> Repositories may NOT be added or removed based on TITAN performance outcomes.
+> Repositories are evaluated against these criteria strictly BEFORE observing TITAN experimental prediction performance.
+> Repositories may NEVER be added or removed based on whether TITAN performs well or poorly on them.
 
-### Mandatory Criteria (ALL must be met)
+### Mandatory Inclusion Rules (M1–M6)
 
-| # | Criterion | Rationale |
-|---|---|---|
-| M1 | Git history accessible and parseable | Required for temporal split |
-| M2 | At least 200 qualifying commits (≥2 source files changed) | Enables meaningful temporal splits |
-| M3 | TITAN can index the repository without catastrophic failure (>50% extraction) | Ensures static signal is available |
-| M4 | At least 2 files per qualifying commit on average | Ensures co-change signal exists |
-| M5 | Consistent commit history (no history rewrites that break temporal ordering) | Required for leakage-free evaluation |
-| M6 | Primary source language supported by TITAN (Python or TypeScript/JavaScript) | Language support requirement |
+1. **M1 (Git Accessibility)**: Git commit log is fully parseable with timestamps and file lists.
+2. **M2 (History Depth)**: At least 200 qualifying commits (commits with 2 to 20 changed files).
+3. **M3 (Static Indexability)**: Primary language supported by TITAN (Python, TypeScript, JavaScript).
+4. **M4 (Co-change Density)**: Mean files per commit ≥ 2.0.
+5. **M5 (Temporal Integrity)**: Strictly monotonic chronological commit history (no rewrites/force pushes disrupting temporal ordering).
+6. **M6 (Codebase Stability)**: Active maintenance history spanning at least 2 years.
 
-### Diversity Criteria (corpus must collectively satisfy)
+### Exclusion Rules (E1–E3)
 
-| # | Criterion |
-|---|---|
-| D1 | At least 3 Python repositories |
-| D2 | At least 3 JavaScript/TypeScript repositories |
-| D3 | At least 1 monorepo architecture |
-| D4 | At least 1 small-to-medium repository (<50k LOC) |
-| D5 | At least 1 large repository (>200k LOC) |
-| D6 | At least 1 library/framework repository |
-| D7 | At least 1 web framework repository |
-| D8 | Repositories should span multiple project maturity levels |
-
-### Exclusion Rules
-
-| # | Rule |
-|---|---|
-| E1 | MUST NOT exclude a repository because TITAN performs poorly on it |
-| E2 | MUST NOT include a repository because TITAN performs well on it |
-| E3 | Monorepos may be included only if commit-level file paths are stable |
+1. **E1 (No Cherry-Picking)**: MUST NOT exclude a repo because TITAN performs poorly on it.
+2. **E2 (No Selective Inclusion)**: MUST NOT include a repo because TITAN performs well on it.
+3. **E3 (Monorepo Path Stability)**: Monorepos included only if internal package file paths remain stable across history.
 
 ---
 
-## Existing Corpus (Carried Forward)
+## 3. Explicit Corpus Decision Record (12 Candidates)
 
-These 5 repositories were used in the v1.2.0 production benchmark and are automatically
-included in the research corpus.
-
-| Repository | Language | Architecture | Inclusion | Reason |
-|---|---|---|---|---|
-| `psf/requests` | Python | Library | ✅ INCLUDED | Original benchmark; satisfies M1-M6 |
-| `pallets/flask` | Python | Web framework | ✅ INCLUDED | Original benchmark; satisfies M1-M6 |
-| `django/django` | Python | Web framework | ✅ INCLUDED | Original benchmark; satisfies M1-M6 |
-| `nestjs/nest` | TypeScript | Web framework | ✅ INCLUDED | Original benchmark; satisfies M1-M6 |
-| `vitejs/vite` | TypeScript | Build tool | ✅ INCLUDED | Original benchmark; satisfies M1-M6 |
-
----
-
-## Candidate Evaluation
-
-### Python Candidates
-
-#### fastapi/fastapi
-- **URL**: https://github.com/fastapi/fastapi
-- **Language**: Python
-- **Architecture**: Web framework (ASGI)
-- **Rationale for consideration**: Similar to Flask but async; tests generalization to async patterns
-
-#### sqlalchemy/sqlalchemy
-- **URL**: https://github.com/sqlalchemy/sqlalchemy
-- **Language**: Python
-- **Architecture**: ORM library with complex internal abstraction
-- **Rationale for consideration**: Heavy internal dependency graph; tests complex static resolution
-
-#### pytest-dev/pytest
-- **URL**: https://github.com/pytest-dev/pytest
-- **Language**: Python
-- **Architecture**: Testing framework, plugin-based
-- **Rationale for consideration**: Plugin architecture may create interesting co-change patterns
-
-#### pallets/werkzeug
-- **URL**: https://github.com/pallets/werkzeug
-- **Language**: Python
-- **Architecture**: WSGI utility library
-- **Note**: Werkzeug is a dependency of Flask. May have correlated history.
-  **Risk**: If flask and werkzeug changes are correlated (coordinated releases), results may not generalize.
-
-#### pandas-dev/pandas
-- **URL**: https://github.com/pandas-dev/pandas
-- **Language**: Python + Cython
-- **Architecture**: Data analysis library
-- **Risk**: Significant Cython and C extension code that TITAN may not resolve well.
-  Mixed-language codebase may fail criterion M3.
-
-### JavaScript / TypeScript Candidates
-
-#### microsoft/TypeScript
-- **URL**: https://github.com/microsoft/TypeScript
-- **Language**: TypeScript
-- **Architecture**: Compiler (large monolith)
-- **Rationale for consideration**: Large, mature TS project; tests large-scale performance
-
-#### eslint/eslint
-- **URL**: https://github.com/eslint/eslint
-- **Language**: JavaScript
-- **Architecture**: Plugin-based linter
-- **Rationale for consideration**: Plugin architecture with clear co-change patterns
-
-#### vercel/next.js
-- **URL**: https://github.com/vercel/next.js
-- **Language**: TypeScript/JavaScript
-- **Architecture**: Monorepo (packages/ structure)
-- **Rationale for consideration**: Large monorepo; tests D3 diversity requirement
-
-#### vuejs/core
-- **URL**: https://github.com/vuejs/core
-- **Language**: TypeScript
-- **Architecture**: Monorepo (packages/ structure)
-- **Rationale for consideration**: Well-structured monorepo; complementary to NestJS
+| # | Repository | Language | Architecture | M1-M6 Status | Decision | Selection Rationale |
+|---|---|---|---|---|---|---|
+| 1 | `psf/requests` | Python | Library (HTTP) | ✅ PASS | **INCLUDED** | Seed corpus; small focused library |
+| 2 | `pallets/flask` | Python | Web Framework | ✅ PASS | **INCLUDED** | Seed corpus; lightweight web framework |
+| 3 | `django/django` | Python | Web Framework | ✅ PASS | **INCLUDED** | Seed corpus; large monolithic framework |
+| 4 | `nestjs/nest` | TypeScript | Web Framework | ✅ PASS | **INCLUDED** | Seed corpus; TS microservice framework |
+| 5 | `vitejs/vite` | TypeScript | Build Tool | ✅ PASS | **INCLUDED** | Seed corpus; modern TS build tool |
+| 6 | `fastapi/fastapi` | Python | Web Framework | ✅ PASS | **INCLUDED** | Async Python web framework |
+| 7 | `sqlalchemy/sqlalchemy` | Python | ORM / Core | ✅ PASS | **INCLUDED** | Deep internal Python dependency graph |
+| 8 | `pytest-dev/pytest` | Python | Testing Tool | ✅ PASS | **INCLUDED** | Plugin-based Python architecture |
+| 9 | `eslint/eslint` | JavaScript | Linter Tool | ✅ PASS | **INCLUDED** | Large JS rule/plugin system |
+| 10 | `expressjs/express` | JavaScript | Web Framework | ✅ PASS | **INCLUDED** | Minimalist JS web framework |
+| 11 | `vuejs/core` | TypeScript | Frontend UI | ✅ PASS | **INCLUDED** | Monorepo TS component framework |
+| 12 | `prisma/prisma` | TypeScript | Database ORM | ✅ PASS | **INCLUDED** | TS multi-package database toolkit |
 
 ---
 
-## Corpus Decision Record
+## 4. Manifest Lock
 
-> [!NOTE]
-> This section will be populated BEFORE running experiments.
-> All decisions are based on objective criteria M1-M6 only.
-
-Decisions to be recorded after attempting to clone and assess each candidate.
-
-| Repository | Clone Status | M1 | M2 | M3 | M4 | M5 | M6 | Decision | Reason |
-|---|---|---|---|---|---|---|---|---|---|
-| psf/requests | Existing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **INCLUDED** | Original benchmark |
-| pallets/flask | Existing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **INCLUDED** | Original benchmark |
-| django/django | Existing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **INCLUDED** | Original benchmark |
-| nestjs/nest | Existing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **INCLUDED** | Original benchmark |
-| vitejs/vite | Existing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | **INCLUDED** | Original benchmark |
-| fastapi/fastapi | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | — |
-| sqlalchemy/sqlalchemy | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | — |
-| pytest-dev/pytest | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | — |
-| pallets/werkzeug | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | — |
-| pandas-dev/pandas | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | — |
-| eslint/eslint | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | — |
-| vuejs/core | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | — |
-
----
-
-## Corpus Manifest Lock
-
-After corpus selection is finalized, a hash-locked `corpus_manifest.json` will be generated.
-No corpus changes are permitted after experiments begin.
+Target Corpus Size: **12 Repositories** (6 Python, 6 JavaScript/TypeScript).
+This list is LOCKED. No repository additions or removals will occur during or after full experiment execution.

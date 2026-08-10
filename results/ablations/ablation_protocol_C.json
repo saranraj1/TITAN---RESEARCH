@@ -1,0 +1,67 @@
+{
+  "protocol": "C",
+  "repos": null,
+  "ablations": {
+    "A_hist": {
+      "name": "Remove Historical Signal",
+      "description": "Use static graph only (no co-change information).",
+      "baseline_model": "G",
+      "ablated_model": "A",
+      "changed_variable": "historical_signal",
+      "removed": true,
+      "status": "NO_DATA",
+      "note": "No per-query data found for model A"
+    },
+    "A_static": {
+      "name": "Remove Static Signal",
+      "description": "Use historical + recency + bulk filtering only (no static graph).",
+      "baseline_model": "G",
+      "ablated_model": "F",
+      "changed_variable": "static_graph",
+      "removed": true,
+      "status": "NO_DATA",
+      "note": "No per-query data found for model F"
+    },
+    "A_decay": {
+      "name": "Remove Recency Decay",
+      "description": "Replace decayed co-change with raw counts (no time-decay).",
+      "baseline_model": "G",
+      "ablated_model": "C_nodecay",
+      "changed_variable": "recency_decay",
+      "removed": true,
+      "status": "REQUIRES_INLINE_RUN",
+      "note": "Model 'C_nodecay' is a custom configuration requiring inline evaluation (not a pre-built model). Run run_all_experiments.py."
+    },
+    "A_bulk": {
+      "name": "Remove Bulk Commit Filtering",
+      "description": "Include all commits regardless of size (no max_files cap).",
+      "baseline_model": "G",
+      "ablated_model": "C_nobulk",
+      "changed_variable": "bulk_commit_filtering",
+      "removed": true,
+      "status": "REQUIRES_INLINE_RUN",
+      "note": "Model 'C_nobulk' is a custom configuration requiring inline evaluation (not a pre-built model). Run run_all_experiments.py."
+    },
+    "A_spf": {
+      "name": "Remove Support-First Ordering",
+      "description": "Use static graph distance as primary sort key (pure distance ordering).",
+      "baseline_model": "G",
+      "ablated_model": "A",
+      "changed_variable": "support_first_ordering",
+      "removed": true,
+      "note": "No per-query data found for model A",
+      "status": "NO_DATA"
+    },
+    "A_sfb": {
+      "name": "Remove Static-Distance Fallback",
+      "description": "Historical predictions only; no static fallback for zero-history files.",
+      "baseline_model": "G",
+      "ablated_model": "F",
+      "changed_variable": "static_distance_fallback",
+      "removed": true,
+      "status": "NO_DATA",
+      "note": "No per-query data found for model F"
+    }
+  },
+  "summary_table": []
+}
