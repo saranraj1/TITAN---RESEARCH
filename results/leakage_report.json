@@ -1,0 +1,1281 @@
+{
+  "titan_version": "1.2.0",
+  "titan_tag": "v1.2.0",
+  "verification_type": "temporal_leakage",
+  "status": "PASSED",
+  "repositories": [
+    {
+      "repo": "django",
+      "total_commits": 300,
+      "status": "PASSED",
+      "protocol_audits": {
+        "A": [
+          {
+            "repo": "django",
+            "protocol": "A",
+            "split_index": 0,
+            "n_train": 240,
+            "n_test": 60,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "240 train / 60 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1784755181 <= min_test=1784811310"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 285 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1784755181 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 7078 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 240 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1784755181,
+            "min_test_ts": 1784811310,
+            "n_test_only_pairs": 285,
+            "n_train_pairs": 1382,
+            "recency_ref_time": 1784755181,
+            "n_test_only_files": 9
+          }
+        ],
+        "B": [
+          {
+            "repo": "django",
+            "protocol": "B",
+            "split_index": 0,
+            "n_train": 210,
+            "n_test": 90,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "210 train / 90 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1783678156 <= min_test=1783678334"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 423 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1783678156 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 7073 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 210 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1783678156,
+            "min_test_ts": 1783678334,
+            "n_test_only_pairs": 423,
+            "n_train_pairs": 1244,
+            "recency_ref_time": 1783678156,
+            "n_test_only_files": 14
+          }
+        ],
+        "C": [
+          {
+            "repo": "django",
+            "protocol": "C",
+            "split_index": 0,
+            "n_train": 270,
+            "n_test": 30,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "270 train / 30 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1785443905 <= min_test=1785483426"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 219 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1785443905 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 7080 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 270 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1785443905,
+            "min_test_ts": 1785483426,
+            "n_test_only_pairs": 219,
+            "n_train_pairs": 1448,
+            "recency_ref_time": 1785443905,
+            "n_test_only_files": 7
+          }
+        ],
+        "D": [
+          {
+            "repo": "django",
+            "protocol": "D",
+            "split_index": 1,
+            "n_train": 60,
+            "n_test": 60,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "60 train / 60 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1779738736 <= min_test=1779810727"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 495 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1779738736 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 7052 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 60 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1779738736,
+            "min_test_ts": 1779810727,
+            "n_test_only_pairs": 495,
+            "n_train_pairs": 458,
+            "recency_ref_time": 1779738736,
+            "n_test_only_files": 14
+          },
+          {
+            "repo": "django",
+            "protocol": "D",
+            "split_index": 2,
+            "n_train": 120,
+            "n_test": 60,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "120 train / 60 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1781123513 <= min_test=1781123730"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 144 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1781123513 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 7066 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 120 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1781123513,
+            "min_test_ts": 1781123730,
+            "n_test_only_pairs": 144,
+            "n_train_pairs": 953,
+            "recency_ref_time": 1781123513,
+            "n_test_only_files": 4
+          },
+          {
+            "repo": "django",
+            "protocol": "D",
+            "split_index": 3,
+            "n_train": 180,
+            "n_test": 60,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "180 train / 60 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1782526239 <= min_test=1782754482"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 285 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1782526239 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 7070 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 180 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1782526239,
+            "min_test_ts": 1782754482,
+            "n_test_only_pairs": 285,
+            "n_train_pairs": 1097,
+            "recency_ref_time": 1782526239,
+            "n_test_only_files": 8
+          },
+          {
+            "repo": "django",
+            "protocol": "D",
+            "split_index": 4,
+            "n_train": 240,
+            "n_test": 60,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "240 train / 60 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1784755181 <= min_test=1784811310"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 285 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1784755181 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 7078 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 240 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1784755181,
+            "min_test_ts": 1784811310,
+            "n_test_only_pairs": 285,
+            "n_train_pairs": 1382,
+            "recency_ref_time": 1784755181,
+            "n_test_only_files": 9
+          }
+        ],
+        "E": {
+          "status": "SKIPPED",
+          "reason": "No qualifying splits for this protocol"
+        }
+      }
+    },
+    {
+      "repo": "flask",
+      "total_commits": 393,
+      "status": "PASSED",
+      "protocol_audits": {
+        "A": [
+          {
+            "repo": "flask",
+            "protocol": "A",
+            "split_index": 0,
+            "n_train": 314,
+            "n_test": 79,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "314 train / 79 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1743288178 <= min_test=1743289036"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 284 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1743288178 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 293 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 314 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1743288178,
+            "min_test_ts": 1743289036,
+            "n_test_only_pairs": 284,
+            "n_train_pairs": 1111,
+            "recency_ref_time": 1743288178,
+            "n_test_only_files": 9
+          }
+        ],
+        "B": [
+          {
+            "repo": "flask",
+            "protocol": "B",
+            "split_index": 0,
+            "n_train": 275,
+            "n_test": 118,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "275 train / 118 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1729806394 <= min_test=1730403053"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 400 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1729806394 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 281 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 275 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1729806394,
+            "min_test_ts": 1730403053,
+            "n_test_only_pairs": 400,
+            "n_train_pairs": 995,
+            "recency_ref_time": 1729806394,
+            "n_test_only_files": 21
+          }
+        ],
+        "C": [
+          {
+            "repo": "flask",
+            "protocol": "C",
+            "split_index": 0,
+            "n_train": 353,
+            "n_test": 40,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "353 train / 40 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1767631852 <= min_test=1769303660"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 137 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1767631852 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 300 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 353 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1767631852,
+            "min_test_ts": 1769303660,
+            "n_test_only_pairs": 137,
+            "n_train_pairs": 1258,
+            "recency_ref_time": 1767631852,
+            "n_test_only_files": 2
+          }
+        ],
+        "D": [
+          {
+            "repo": "flask",
+            "protocol": "D",
+            "split_index": 1,
+            "n_train": 78,
+            "n_test": 78,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "78 train / 78 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1682007884 <= min_test=1682009618"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 227 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1682007884 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 261 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 78 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1682007884,
+            "min_test_ts": 1682009618,
+            "n_test_only_pairs": 227,
+            "n_train_pairs": 637,
+            "recency_ref_time": 1682007884,
+            "n_test_only_files": 9
+          },
+          {
+            "repo": "flask",
+            "protocol": "D",
+            "split_index": 2,
+            "n_train": 156,
+            "n_test": 78,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "156 train / 78 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1692466514 <= min_test=1692466515"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 102 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1692466514 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 270 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 156 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1692466514,
+            "min_test_ts": 1692466515,
+            "n_test_only_pairs": 102,
+            "n_train_pairs": 864,
+            "recency_ref_time": 1692466514,
+            "n_test_only_files": 8
+          },
+          {
+            "repo": "flask",
+            "protocol": "D",
+            "split_index": 3,
+            "n_train": 234,
+            "n_test": 78,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "234 train / 78 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1715015398 <= min_test=1715015552"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 145 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1715015398 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 278 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 234 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1715015398,
+            "min_test_ts": 1715015552,
+            "n_test_only_pairs": 145,
+            "n_train_pairs": 966,
+            "recency_ref_time": 1715015398,
+            "n_test_only_files": 15
+          },
+          {
+            "repo": "flask",
+            "protocol": "D",
+            "split_index": 4,
+            "n_train": 312,
+            "n_test": 81,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "312 train / 81 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1743287014 <= min_test=1743287456"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 284 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1743287014 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 293 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 312 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1743287014,
+            "min_test_ts": 1743287456,
+            "n_test_only_pairs": 284,
+            "n_train_pairs": 1111,
+            "recency_ref_time": 1743287014,
+            "n_test_only_files": 9
+          }
+        ],
+        "E": [
+          {
+            "repo": "flask",
+            "protocol": "E",
+            "split_index": 0,
+            "n_train": 252,
+            "n_test": 141,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "252 train / 141 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1720664046 <= min_test=1722527314"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 428 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1720664046 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 278 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 252 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1720664046,
+            "min_test_ts": 1722527314,
+            "n_test_only_pairs": 428,
+            "n_train_pairs": 967,
+            "recency_ref_time": 1720664046,
+            "n_test_only_files": 24
+          }
+        ]
+      }
+    },
+    {
+      "repo": "requests",
+      "total_commits": 481,
+      "status": "PASSED",
+      "protocol_audits": {
+        "A": [
+          {
+            "repo": "requests",
+            "protocol": "A",
+            "split_index": 0,
+            "n_train": 384,
+            "n_test": 97,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "384 train / 97 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1769827563 <= min_test=1769828034"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 172 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1769827563 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 187 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 384 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1769827563,
+            "min_test_ts": 1769828034,
+            "n_test_only_pairs": 172,
+            "n_train_pairs": 657,
+            "recency_ref_time": 1769827563,
+            "n_test_only_files": 10
+          }
+        ],
+        "B": [
+          {
+            "repo": "requests",
+            "protocol": "B",
+            "split_index": 0,
+            "n_train": 336,
+            "n_test": 145,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "336 train / 145 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1730131520 <= min_test=1730578382"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 405 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1730131520 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 180 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 336 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1730131520,
+            "min_test_ts": 1730578382,
+            "n_test_only_pairs": 405,
+            "n_train_pairs": 424,
+            "recency_ref_time": 1730131520,
+            "n_test_only_files": 17
+          }
+        ],
+        "C": [
+          {
+            "repo": "requests",
+            "protocol": "C",
+            "split_index": 0,
+            "n_train": 432,
+            "n_test": 49,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "432 train / 49 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1777027921 <= min_test=1777040365"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 137 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1777027921 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 190 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 432 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1777027921,
+            "min_test_ts": 1777040365,
+            "n_test_only_pairs": 137,
+            "n_train_pairs": 692,
+            "recency_ref_time": 1777027921,
+            "n_test_only_files": 7
+          }
+        ],
+        "D": [
+          {
+            "repo": "requests",
+            "protocol": "D",
+            "split_index": 1,
+            "n_train": 96,
+            "n_test": 96,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "96 train / 96 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1605682823 <= min_test=1606474276"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 225 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1605682823 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 115 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 96 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1605682823,
+            "min_test_ts": 1606474276,
+            "n_test_only_pairs": 225,
+            "n_train_pairs": 140,
+            "recency_ref_time": 1605682823,
+            "n_test_only_files": 6
+          },
+          {
+            "repo": "requests",
+            "protocol": "D",
+            "split_index": 2,
+            "n_train": 192,
+            "n_test": 96,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "192 train / 96 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1654711436 <= min_test=1654715471"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 34 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1654711436 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 121 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 192 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1654711436,
+            "min_test_ts": 1654715471,
+            "n_test_only_pairs": 34,
+            "n_train_pairs": 365,
+            "recency_ref_time": 1654711436,
+            "n_test_only_files": 27
+          },
+          {
+            "repo": "requests",
+            "protocol": "D",
+            "split_index": 3,
+            "n_train": 288,
+            "n_test": 96,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "288 train / 96 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1708459115 <= min_test=1708465045"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 258 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1708459115 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 148 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 288 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1708459115,
+            "min_test_ts": 1708465045,
+            "n_test_only_pairs": 258,
+            "n_train_pairs": 399,
+            "recency_ref_time": 1708459115,
+            "n_test_only_files": 39
+          },
+          {
+            "repo": "requests",
+            "protocol": "D",
+            "split_index": 4,
+            "n_train": 384,
+            "n_test": 97,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "384 train / 97 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1769827563 <= min_test=1769828034"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 172 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1769827563 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 187 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 384 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1769827563,
+            "min_test_ts": 1769828034,
+            "n_test_only_pairs": 172,
+            "n_train_pairs": 657,
+            "recency_ref_time": 1769827563,
+            "n_test_only_files": 10
+          }
+        ],
+        "E": [
+          {
+            "repo": "requests",
+            "protocol": "E",
+            "split_index": 0,
+            "n_train": 326,
+            "n_test": 155,
+            "checks": {
+              "sha_disjoint": {
+                "passed": true,
+                "detail": "326 train / 155 test SHAs are disjoint"
+              },
+              "temporal_monotonic": {
+                "passed": true,
+                "detail": "max_train=1722260957 <= min_test=1723479796"
+              },
+              "no_future_ts": {
+                "passed": true,
+                "detail": "No training commits have timestamps after test period starts"
+              },
+              "no_future_cochange_pairs": {
+                "passed": true,
+                "detail": "Training matrix contains 0 of 405 test-only pairs"
+              },
+              "no_future_recency": {
+                "passed": true,
+                "detail": "Recency reference time is max train ts = 1722260957 (no future info)"
+              },
+              "no_future_touch_counts": {
+                "passed": true,
+                "detail": "File-touch counts computed from 180 train-visible files only"
+              },
+              "static_graph_cutoff": {
+                "passed": true,
+                "detail": "Static graph must be extracted using only train-era code (assertion, not re-verified here)"
+              },
+              "historical_matrix_train_only": {
+                "passed": true,
+                "detail": "Historical matrix is built from 326 train commits only"
+              },
+              "no_future_candidate_population": {
+                "passed": true,
+                "detail": "Candidate population derived from indexed known_files (train-era ledger only)"
+              }
+            },
+            "passed": true,
+            "violations": [],
+            "max_train_ts": 1722260957,
+            "min_test_ts": 1723479796,
+            "n_test_only_pairs": 405,
+            "n_train_pairs": 424,
+            "recency_ref_time": 1722260957,
+            "n_test_only_files": 17
+          }
+        ]
+      }
+    }
+  ],
+  "violations": []
+}

@@ -1,0 +1,18 @@
+{
+  "titan_version": "1.2.0",
+  "git_commit": "dd24b5704735e0392529c024dbe721dfb686d286",
+  "git_tag": "v1.2.0",
+  "git_status_clean": false,
+  "timestamp_utc": "2026-08-10T17:19:26.179893Z",
+  "os": "Windows-10-10.0.26200-SP0",
+  "python_version": "3.11.5",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "cpu_count": "6C/12T",
+  "ram_gb": 7.3,
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.1",
+    "psutil": "7.2.2"
+  }
+}
