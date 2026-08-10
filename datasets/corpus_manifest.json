@@ -1,0 +1,49 @@
+{
+  "corpora": [
+    {
+      "name": "requests",
+      "ecosystem": "Python",
+      "repository_url": "https://github.com/psf/requests",
+      "benchmark_files": 20,
+      "benchmark_loc": 4213,
+      "full_repo_files": 37,
+      "full_repo_loc": 12032
+    },
+    {
+      "name": "flask",
+      "ecosystem": "Python",
+      "repository_url": "https://github.com/pallets/flask",
+      "benchmark_files": 26,
+      "benchmark_loc": 5096,
+      "full_repo_files": 83,
+      "full_repo_loc": 18320
+    },
+    {
+      "name": "django",
+      "ecosystem": "Python",
+      "repository_url": "https://github.com/django/django",
+      "benchmark_files": 2860,
+      "benchmark_loc": 321291,
+      "full_repo_files": 3038,
+      "full_repo_loc": 554747
+    },
+    {
+      "name": "nestjs",
+      "ecosystem": "TypeScript",
+      "repository_url": "https://github.com/nestjs/nest",
+      "benchmark_files": 734,
+      "benchmark_loc": 45772,
+      "full_repo_files": 1728,
+      "full_repo_loc": 116650
+    },
+    {
+      "name": "vite",
+      "ecosystem": "TypeScript/JavaScript",
+      "repository_url": "https://github.com/vitejs/vite",
+      "benchmark_files": 347,
+      "benchmark_loc": 58198,
+      "full_repo_files": 1526,
+      "full_repo_loc": 82140
+    }
+  ]
+}

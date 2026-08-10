@@ -1,0 +1,30 @@
+{
+  "experiment_name": "temporal_holdout_change_prediction",
+  "version": "1.2.0",
+  "split_ratio": {
+    "train": 0.80,
+    "test": 0.20
+  },
+  "temporal_mode": "strict_chronological",
+  "hyperparameters": {
+    "max_files_per_commit": 20,
+    "decay_half_life_days": 180.0,
+    "max_graph_depth": 6
+  },
+  "target_corpora": [
+    "requests",
+    "flask",
+    "django",
+    "nestjs",
+    "vite"
+  ],
+  "metrics": [
+    "precision@1",
+    "precision@5",
+    "precision@10",
+    "recall@5",
+    "recall@10",
+    "mrr",
+    "ndcg@5"
+  ]
+}
