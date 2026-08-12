@@ -1,0 +1,3235 @@
+[
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "lib/linter/code-path-analysis/code-path-analyzer.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "docs/tools/prism-eslint-hook.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "lib/linter/code-path-analysis/code-path.js",
+      "tests/lib/rules/no-useless-assignment.js",
+      "tests/fixtures/code-path-analysis/generator-yield-return-1.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js"
+    ],
+    "n_predictions": 1493,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.2222222222222222,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.36005461457723403,
+      "ndcg10": 0.33325075278164273
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "lib/linter/code-path-analysis/code-path-state.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path.js",
+      "tests/lib/rules/no-useless-assignment.js",
+      "tests/fixtures/code-path-analysis/generator-yield-return-1.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js"
+    ],
+    "n_predictions": 1493,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.639945385422766,
+      "ndcg10": 0.44349635474070687
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "lib/linter/code-path-analysis/code-path.js",
+      "tests/fixtures/code-path-analysis/generator-yield-return-1.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.4742708106036133
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/lib/rules/no-useless-assignment.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c5bc78b37e08b9054a11f0cc2d81808bb24acb85",
+    "query_file": "tests/lib/rules/no-useless-assignment.js",
+    "ground_truth": [
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "tests/fixtures/code-path-analysis/try--generator-yield-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-1.js",
+      "tests/fixtures/code-path-analysis/try--try-catch-finally-3.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-identifier-reference.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-import-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-member-expression.js",
+      "tests/fixtures/code-path-analysis/try-catch-finally-new-expression.js"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "lib/rules/no-useless-assignment.js",
+      "lib/linter/code-path-analysis/code-path-analyzer.js",
+      "lib/linter/code-path-analysis/code-path-state.js",
+      "lib/linter/code-path-analysis/code-path.js",
+      "lib/languages/js/index.js",
+      "lib/linter/linter.js",
+      "lib/types/index.d.ts",
+      "tests/lib/rules/no-undef.js",
+      "tests/lib/rules/no-unused-vars.js",
+      "tests/lib/rules/no-use-before-define.js"
+    ],
+    "n_predictions": 1493,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.2222222222222222,
+      "r10": 0.2222222222222222,
+      "mrr": 0.5,
+      "ndcg5": 0.38356636737133565,
+      "ndcg10": 0.26582000527739175
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "f4f3507460bc016b5be979c05d2969793f570cbf",
+    "query_file": "lib/rules/prefer-arrow-callback.js",
+    "ground_truth": [
+      "tests/lib/rules/prefer-arrow-callback.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/no-loop-func.js",
+      "lib/rules/no-shadow.js",
+      "lib/rules/no-use-before-define.js",
+      "lib/rules/no-var.js",
+      "lib/rules/class-methods-use-this.js",
+      "lib/rules/default-param-last.js",
+      "lib/rules/func-style.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/max-params.js",
+      "lib/rules/no-array-constructor.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "f4f3507460bc016b5be979c05d2969793f570cbf",
+    "query_file": "tests/lib/rules/prefer-arrow-callback.js",
+    "ground_truth": [
+      "lib/rules/prefer-arrow-callback.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "d4ce898796ca22c3b96aa70d3014cb85f4bac1cd",
+    "query_file": "bin/eslint.js",
+    "ground_truth": [
+      "tests/bin/eslint.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/api.js",
+      "lib/cli.js",
+      "lib/eslint/eslint.js",
+      "lib/eslint/index.js",
+      "lib/linter/file-context.js",
+      "lib/linter/linter.js",
+      "lib/options.js",
+      "lib/services/warning-service.js",
+      "lib/shared/translate-cli-options.js",
+      "lib/types/index.d.ts"
+    ],
+    "n_predictions": 1492,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "d4ce898796ca22c3b96aa70d3014cb85f4bac1cd",
+    "query_file": "tests/bin/eslint.js",
+    "ground_truth": [
+      "bin/eslint.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/cli.js",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b0e466b6ab47bfc7de43d8de0c315d8ee83aa584",
+    "query_file": "tests/lib/rules/func-names.js",
+    "ground_truth": [
+      "tests/lib/rules/max-classes-per-file.js",
+      "tests/lib/rules/no-constant-binary-expression.js",
+      "tests/lib/rules/no-object-constructor.js",
+      "tests/lib/rules/no-unused-labels.js"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b0e466b6ab47bfc7de43d8de0c315d8ee83aa584",
+    "query_file": "tests/lib/rules/max-classes-per-file.js",
+    "ground_truth": [
+      "tests/lib/rules/func-names.js",
+      "tests/lib/rules/no-constant-binary-expression.js",
+      "tests/lib/rules/no-object-constructor.js",
+      "tests/lib/rules/no-unused-labels.js"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b0e466b6ab47bfc7de43d8de0c315d8ee83aa584",
+    "query_file": "tests/lib/rules/no-constant-binary-expression.js",
+    "ground_truth": [
+      "tests/lib/rules/func-names.js",
+      "tests/lib/rules/max-classes-per-file.js",
+      "tests/lib/rules/no-object-constructor.js",
+      "tests/lib/rules/no-unused-labels.js"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b0e466b6ab47bfc7de43d8de0c315d8ee83aa584",
+    "query_file": "tests/lib/rules/no-object-constructor.js",
+    "ground_truth": [
+      "tests/lib/rules/func-names.js",
+      "tests/lib/rules/max-classes-per-file.js",
+      "tests/lib/rules/no-constant-binary-expression.js",
+      "tests/lib/rules/no-unused-labels.js"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b0e466b6ab47bfc7de43d8de0c315d8ee83aa584",
+    "query_file": "tests/lib/rules/no-unused-labels.js",
+    "ground_truth": [
+      "tests/lib/rules/func-names.js",
+      "tests/lib/rules/max-classes-per-file.js",
+      "tests/lib/rules/no-constant-binary-expression.js",
+      "tests/lib/rules/no-object-constructor.js"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7797c266977b0bc4971aa79721813d480de72cd1",
+    "query_file": "lib/rules/array-callback-return.js",
+    "ground_truth": [
+      "lib/rules/getter-return.js",
+      "lib/rules/no-fallthrough.js",
+      "lib/rules/no-unreachable-loop.js",
+      "lib/rules/no-useless-return.js",
+      "lib/rules/utils/code-path-utils.js",
+      "tests/lib/rules/utils/code-path-utils.js"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "tests/lib/rules/array-callback-return.js",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7797c266977b0bc4971aa79721813d480de72cd1",
+    "query_file": "lib/rules/getter-return.js",
+    "ground_truth": [
+      "lib/rules/array-callback-return.js",
+      "lib/rules/no-fallthrough.js",
+      "lib/rules/no-unreachable-loop.js",
+      "lib/rules/no-useless-return.js",
+      "lib/rules/utils/code-path-utils.js",
+      "tests/lib/rules/utils/code-path-utils.js"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7797c266977b0bc4971aa79721813d480de72cd1",
+    "query_file": "lib/rules/no-fallthrough.js",
+    "ground_truth": [
+      "lib/rules/array-callback-return.js",
+      "lib/rules/getter-return.js",
+      "lib/rules/no-unreachable-loop.js",
+      "lib/rules/no-useless-return.js",
+      "lib/rules/utils/code-path-utils.js",
+      "tests/lib/rules/utils/code-path-utils.js"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7797c266977b0bc4971aa79721813d480de72cd1",
+    "query_file": "lib/rules/no-unreachable-loop.js",
+    "ground_truth": [
+      "lib/rules/array-callback-return.js",
+      "lib/rules/getter-return.js",
+      "lib/rules/no-fallthrough.js",
+      "lib/rules/no-useless-return.js",
+      "lib/rules/utils/code-path-utils.js",
+      "tests/lib/rules/utils/code-path-utils.js"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7797c266977b0bc4971aa79721813d480de72cd1",
+    "query_file": "lib/rules/no-useless-return.js",
+    "ground_truth": [
+      "lib/rules/array-callback-return.js",
+      "lib/rules/getter-return.js",
+      "lib/rules/no-fallthrough.js",
+      "lib/rules/no-unreachable-loop.js",
+      "lib/rules/utils/code-path-utils.js",
+      "tests/lib/rules/utils/code-path-utils.js"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7797c266977b0bc4971aa79721813d480de72cd1",
+    "query_file": "lib/rules/utils/code-path-utils.js",
+    "ground_truth": [
+      "lib/rules/array-callback-return.js",
+      "lib/rules/getter-return.js",
+      "lib/rules/no-fallthrough.js",
+      "lib/rules/no-unreachable-loop.js",
+      "lib/rules/no-useless-return.js",
+      "tests/lib/rules/utils/code-path-utils.js"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7797c266977b0bc4971aa79721813d480de72cd1",
+    "query_file": "tests/lib/rules/utils/code-path-utils.js",
+    "ground_truth": [
+      "lib/rules/array-callback-return.js",
+      "lib/rules/getter-return.js",
+      "lib/rules/no-fallthrough.js",
+      "lib/rules/no-unreachable-loop.js",
+      "lib/rules/no-useless-return.js",
+      "lib/rules/utils/code-path-utils.js"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c29687354a7f96093f57f7d73eecb866ad5e2953",
+    "query_file": "lib/rules/max-statements.js",
+    "ground_truth": [
+      "tests/lib/rules/max-statements.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-depth.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c29687354a7f96093f57f7d73eecb866ad5e2953",
+    "query_file": "tests/lib/rules/max-statements.js",
+    "ground_truth": [
+      "lib/rules/max-statements.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "243b8c56014bbbe63771185b0731d8dd4d1316e9",
+    "query_file": "tests/fixtures/config-rule/schemas.js",
+    "ground_truth": [
+      "tests/tools/config-rule.js",
+      "tools/config-rule.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "243b8c56014bbbe63771185b0731d8dd4d1316e9",
+    "query_file": "tests/tools/config-rule.js",
+    "ground_truth": [
+      "tests/fixtures/config-rule/schemas.js",
+      "tools/config-rule.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "243b8c56014bbbe63771185b0731d8dd4d1316e9",
+    "query_file": "tools/config-rule.js",
+    "ground_truth": [
+      "tests/fixtures/config-rule/schemas.js",
+      "tests/tools/config-rule.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "lib/rules/block-scoped-var.js",
+      "lib/rules/func-names.js",
+      "lib/rules/no-console.js",
+      "lib/rules/no-dupe-args.js",
+      "lib/rules/no-else-return.js",
+      "lib/rules/no-eval.js",
+      "lib/rules/no-loop-func.js",
+      "lib/rules/no-shadow.js",
+      "lib/rules/no-undefined.js",
+      "lib/rules/no-unmodified-loop-condition.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "bdb496cc0d54b6d0a023aef9abd5f040ccff2101",
+    "query_file": "lib/rules/max-depth.js",
+    "ground_truth": [
+      "tests/lib/rules/max-depth.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js",
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "bdb496cc0d54b6d0a023aef9abd5f040ccff2101",
+    "query_file": "tests/lib/rules/max-depth.js",
+    "ground_truth": [
+      "lib/rules/max-depth.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c2d1444df77cb42e5a0b89ab70496879d180a54d",
+    "query_file": "lib/rules/consistent-return.js",
+    "ground_truth": [
+      "lib/rules/no-unreachable.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "c2d1444df77cb42e5a0b89ab70496879d180a54d",
+    "query_file": "lib/rules/no-unreachable.js",
+    "ground_truth": [
+      "lib/rules/consistent-return.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "f9c138a0ba7d8e37aed39aef4a3ff1cae8c669f7",
+    "query_file": "lib/rules/max-depth.js",
+    "ground_truth": [
+      "tests/lib/rules/max-depth.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js",
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "f9c138a0ba7d8e37aed39aef4a3ff1cae8c669f7",
+    "query_file": "tests/lib/rules/max-depth.js",
+    "ground_truth": [
+      "lib/rules/max-depth.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "732cb3e09d5b8b809b5f461d118a5d9fdcd6427f",
+    "query_file": "lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "tests/lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-depth.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "732cb3e09d5b8b809b5f461d118a5d9fdcd6427f",
+    "query_file": "tests/lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "2ce032fbc72a1a80c024c084a4f382fb6dece684",
+    "query_file": "lib/rules/max-lines-per-function.js",
+    "ground_truth": [
+      "tests/lib/rules/max-lines-per-function.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-depth.js",
+      "lib/rules/max-lines.js",
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "2ce032fbc72a1a80c024c084a4f382fb6dece684",
+    "query_file": "tests/lib/rules/max-lines-per-function.js",
+    "ground_truth": [
+      "lib/rules/max-lines-per-function.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b5657837604fa5e8cf1278074782025cadd34b6c",
+    "query_file": "lib/rules/no-with.js",
+    "ground_truth": [
+      "tests/lib/rules/no-with.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b5657837604fa5e8cf1278074782025cadd34b6c",
+    "query_file": "tests/lib/rules/no-with.js",
+    "ground_truth": [
+      "lib/rules/no-with.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "5ca8c5278edea1fd84d3ba83d8ea3f52fb3831ad",
+    "query_file": "lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "tests/lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-depth.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "5ca8c5278edea1fd84d3ba83d8ea3f52fb3831ad",
+    "query_file": "tests/lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "399a2ec81bcbcff2c67920db51d9276b20ac1025",
+    "query_file": "lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "tests/lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-depth.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "399a2ec81bcbcff2c67920db51d9276b20ac1025",
+    "query_file": "tests/lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7feaff0cfb8d6a6260d3ea56887c9161daf8c700",
+    "query_file": "lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "tests/lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-classes-per-file.js",
+      "lib/rules/max-depth.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "7feaff0cfb8d6a6260d3ea56887c9161daf8c700",
+    "query_file": "tests/lib/rules/max-nested-callbacks.js",
+    "ground_truth": [
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "63d52d28de705ec46f328d18166e8b7170b3f024",
+    "query_file": "lib/rules/max-classes-per-file.js",
+    "ground_truth": [
+      "tests/lib/rules/max-classes-per-file.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.js",
+      "lib/rules/capitalized-comments.js",
+      "lib/rules/eqeqeq.js",
+      "lib/rules/func-name-matching.js",
+      "lib/rules/init-declarations.js",
+      "lib/rules/logical-assignment-operators.js",
+      "lib/rules/max-depth.js",
+      "lib/rules/max-lines-per-function.js",
+      "lib/rules/max-lines.js",
+      "lib/rules/max-nested-callbacks.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "63d52d28de705ec46f328d18166e8b7170b3f024",
+    "query_file": "tests/lib/rules/max-classes-per-file.js",
+    "ground_truth": [
+      "lib/rules/max-classes-per-file.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "f291007cb73f55c09cf3c2aa3a405df379a5c594",
+    "query_file": "lib/rules/no-constant-binary-expression.js",
+    "ground_truth": [
+      "lib/types/rules.d.ts",
+      "tests/lib/rules/no-constant-binary-expression.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "f291007cb73f55c09cf3c2aa3a405df379a5c594",
+    "query_file": "lib/types/rules.d.ts",
+    "ground_truth": [
+      "lib/rules/no-constant-binary-expression.js",
+      "tests/lib/rules/no-constant-binary-expression.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "lib/rules/max-params.js",
+      "tests/lib/rules/max-params.js",
+      "lib/rules/radix.js",
+      "tests/lib/rules/radix.js",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "f291007cb73f55c09cf3c2aa3a405df379a5c594",
+    "query_file": "tests/lib/rules/no-constant-binary-expression.js",
+    "ground_truth": [
+      "lib/rules/no-constant-binary-expression.js",
+      "lib/types/rules.d.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "23604646db6d987d01edb8aa5f4d2a88bd4c01d0",
+    "query_file": "lib/rules/prefer-promise-reject-errors.js",
+    "ground_truth": [
+      "tests/lib/rules/prefer-promise-reject-errors.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "23604646db6d987d01edb8aa5f4d2a88bd4c01d0",
+    "query_file": "tests/lib/rules/prefer-promise-reject-errors.js",
+    "ground_truth": [
+      "lib/rules/prefer-promise-reject-errors.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "d4eb2dc95f17cdf491edca91b7d9caf05b86253f",
+    "query_file": "lib/rules/prefer-promise-reject-errors.js",
+    "ground_truth": [
+      "tests/lib/rules/prefer-promise-reject-errors.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "d4eb2dc95f17cdf491edca91b7d9caf05b86253f",
+    "query_file": "tests/lib/rules/prefer-promise-reject-errors.js",
+    "ground_truth": [
+      "lib/rules/prefer-promise-reject-errors.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "9cd1e6de5bad487a9c713bdc9fda5af7ea0babcd",
+    "query_file": "lib/rules/no-promise-executor-return.js",
+    "ground_truth": [
+      "tests/lib/rules/no-promise-executor-return.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "9cd1e6de5bad487a9c713bdc9fda5af7ea0babcd",
+    "query_file": "tests/lib/rules/no-promise-executor-return.js",
+    "ground_truth": [
+      "lib/rules/no-promise-executor-return.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "5784980ce8ba99556db98907895d82ef49cd0a27",
+    "query_file": "lib/rules/no-throw-literal.js",
+    "ground_truth": [
+      "tests/lib/rules/no-throw-literal.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "5784980ce8ba99556db98907895d82ef49cd0a27",
+    "query_file": "tests/lib/rules/no-throw-literal.js",
+    "ground_truth": [
+      "lib/rules/no-throw-literal.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "8fd8741009a3ed7845c89bfe2fb3eaa2119b2d15",
+    "query_file": "lib/rules/radix.js",
+    "ground_truth": [
+      "tests/lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/block-scoped-var.js",
+      "lib/rules/func-names.js",
+      "lib/rules/no-console.js",
+      "lib/rules/no-dupe-args.js",
+      "lib/rules/no-else-return.js",
+      "lib/rules/no-eval.js",
+      "lib/rules/no-loop-func.js",
+      "lib/rules/no-shadow.js",
+      "lib/rules/no-undefined.js",
+      "lib/rules/no-unmodified-loop-condition.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.045454545454545456,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "8fd8741009a3ed7845c89bfe2fb3eaa2119b2d15",
+    "query_file": "tests/lib/rules/radix.js",
+    "ground_truth": [
+      "lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/radix.js",
+      "lib/types/rules.d.ts",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "bb9eb2ab28daf6e6dafc62daa6b5daf9c2b7046c",
+    "query_file": "lib/rules/no-extra-boolean-cast.js",
+    "ground_truth": [
+      "tests/lib/rules/no-extra-boolean-cast.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "bb9eb2ab28daf6e6dafc62daa6b5daf9c2b7046c",
+    "query_file": "tests/lib/rules/no-extra-boolean-cast.js",
+    "ground_truth": [
+      "lib/rules/no-extra-boolean-cast.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "6b05784eb271ac98ca3e1e2a48c4b14bb588c786",
+    "query_file": "lib/rules/prefer-exponentiation-operator.js",
+    "ground_truth": [
+      "tests/lib/rules/prefer-exponentiation-operator.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "6b05784eb271ac98ca3e1e2a48c4b14bb588c786",
+    "query_file": "tests/lib/rules/prefer-exponentiation-operator.js",
+    "ground_truth": [
+      "lib/rules/prefer-exponentiation-operator.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b1f910628e29a018c860e2352bc14cd07c853d67",
+    "query_file": "lib/rules/no-constant-binary-expression.js",
+    "ground_truth": [
+      "tests/lib/rules/no-constant-binary-expression.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "b1f910628e29a018c860e2352bc14cd07c853d67",
+    "query_file": "tests/lib/rules/no-constant-binary-expression.js",
+    "ground_truth": [
+      "lib/rules/no-constant-binary-expression.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "96cdd427db5f26c6403fba92b0f7ae4556c595ec",
+    "query_file": "lib/rules/radix.js",
+    "ground_truth": [
+      "tests/lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/block-scoped-var.js",
+      "lib/rules/func-names.js",
+      "lib/rules/no-console.js",
+      "lib/rules/no-dupe-args.js",
+      "lib/rules/no-else-return.js",
+      "lib/rules/no-eval.js",
+      "lib/rules/no-loop-func.js",
+      "lib/rules/no-shadow.js",
+      "lib/rules/no-undefined.js",
+      "lib/rules/no-unmodified-loop-condition.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.045454545454545456,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "96cdd427db5f26c6403fba92b0f7ae4556c595ec",
+    "query_file": "tests/lib/rules/radix.js",
+    "ground_truth": [
+      "lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/radix.js",
+      "lib/types/rules.d.ts",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "0b4a73b65808f5a8fd192f15db2bf5e47002b9f7",
+    "query_file": "lib/rules/no-compare-neg-zero.js",
+    "ground_truth": [
+      "tests/lib/rules/no-compare-neg-zero.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "0b4a73b65808f5a8fd192f15db2bf5e47002b9f7",
+    "query_file": "tests/lib/rules/no-compare-neg-zero.js",
+    "ground_truth": [
+      "lib/rules/no-compare-neg-zero.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "8a240a76108f30f2476e61a925e4d32d378cce5e",
+    "query_file": "lib/rules/radix.js",
+    "ground_truth": [
+      "tests/lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/block-scoped-var.js",
+      "lib/rules/func-names.js",
+      "lib/rules/no-console.js",
+      "lib/rules/no-dupe-args.js",
+      "lib/rules/no-else-return.js",
+      "lib/rules/no-eval.js",
+      "lib/rules/no-loop-func.js",
+      "lib/rules/no-shadow.js",
+      "lib/rules/no-undefined.js",
+      "lib/rules/no-unmodified-loop-condition.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.045454545454545456,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "8a240a76108f30f2476e61a925e4d32d378cce5e",
+    "query_file": "tests/lib/rules/radix.js",
+    "ground_truth": [
+      "lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/radix.js",
+      "lib/types/rules.d.ts",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "557fde8bc633d26ea4fe287d4483f287e8e6080f",
+    "query_file": "lib/rules/radix.js",
+    "ground_truth": [
+      "tests/lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/block-scoped-var.js",
+      "lib/rules/func-names.js",
+      "lib/rules/no-console.js",
+      "lib/rules/no-dupe-args.js",
+      "lib/rules/no-else-return.js",
+      "lib/rules/no-eval.js",
+      "lib/rules/no-loop-func.js",
+      "lib/rules/no-shadow.js",
+      "lib/rules/no-undefined.js",
+      "lib/rules/no-unmodified-loop-condition.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.045454545454545456,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "557fde8bc633d26ea4fe287d4483f287e8e6080f",
+    "query_file": "tests/lib/rules/radix.js",
+    "ground_truth": [
+      "lib/rules/radix.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/radix.js",
+      "lib/types/rules.d.ts",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "a9e5961050676ef29dba9649dfcd7233d21760c7",
+    "query_file": "lib/rules/use-isnan.js",
+    "ground_truth": [
+      "tests/lib/rules/use-isnan.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "a9e5961050676ef29dba9649dfcd7233d21760c7",
+    "query_file": "tests/lib/rules/use-isnan.js",
+    "ground_truth": [
+      "lib/rules/use-isnan.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "8859bafb018e2b23b5110d52e491b69b94ad890a",
+    "query_file": "lib/rules/prefer-numeric-literals.js",
+    "ground_truth": [
+      "tests/lib/rules/prefer-numeric-literals.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "8859bafb018e2b23b5110d52e491b69b94ad890a",
+    "query_file": "tests/lib/rules/prefer-numeric-literals.js",
+    "ground_truth": [
+      "lib/rules/prefer-numeric-literals.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "d1f637eca27e523d613991c6bea5b8726b810e4c",
+    "query_file": "lib/rules/no-implicit-coercion.js",
+    "ground_truth": [
+      "tests/lib/rules/no-implicit-coercion.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "d1f637eca27e523d613991c6bea5b8726b810e4c",
+    "query_file": "tests/lib/rules/no-implicit-coercion.js",
+    "ground_truth": [
+      "lib/rules/no-implicit-coercion.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "a3172b69c7db63ea0321355543e3f527c7d8b76a",
+    "query_file": "lib/rules/no-control-regex.js",
+    "ground_truth": [
+      "tests/lib/rules/no-control-regex.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "a3172b69c7db63ea0321355543e3f527c7d8b76a",
+    "query_file": "tests/lib/rules/no-control-regex.js",
+    "ground_truth": [
+      "lib/rules/no-control-regex.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint.config.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "e35b05f1961dcd691611bd68b6ff8a87072d6f76",
+    "query_file": "lib/rules/no-invalid-regexp.js",
+    "ground_truth": [
+      "tests/lib/rules/no-invalid-regexp.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/lib/rules/no-invalid-regexp.js",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778941299,
+    "test_commit_sha": "e35b05f1961dcd691611bd68b6ff8a87072d6f76",
+    "query_file": "tests/lib/rules/no-invalid-regexp.js",
+    "ground_truth": [
+      "lib/rules/no-invalid-regexp.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/rules/no-invalid-regexp.js",
+      "Makefile.js",
+      "bin/eslint.js",
+      "conf/ecma-version.js",
+      "conf/globals.js",
+      "cypress.config.js",
+      "docs/.eleventy.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+      "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.test.js",
+      "docs/_examples/custom-rule-tutorial-code/eslint-plugin-example.js"
+    ],
+    "n_predictions": 1491,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

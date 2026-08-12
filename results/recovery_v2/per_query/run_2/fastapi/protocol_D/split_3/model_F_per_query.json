@@ -1,0 +1,192 @@
+[
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "eb75fd078e83aed935016bcdf0705cd58bbf0d0e",
+    "query_file": "fastapi/routing.py",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "eb75fd078e83aed935016bcdf0705cd58bbf0d0e",
+    "query_file": "tests/test_frontend.py",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "7fe315c21afb8a57a2b559772e0f7ced7e5d071a",
+    "query_file": "fastapi/routing.py",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "7fe315c21afb8a57a2b559772e0f7ced7e5d071a",
+    "query_file": "tests/test_router_include_context.py",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "7f05e26d0898e8e1491df331c2dd4368f5e35054",
+    "query_file": "scripts/contributors.py",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "7f05e26d0898e8e1491df331c2dd4368f5e35054",
+    "query_file": "scripts/people.py",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "027082950068d6e3897b5422ab6cde3168f7d8b0",
+    "query_file": "fastapi/dependencies/models.py",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "027082950068d6e3897b5422ab6cde3168f7d8b0",
+    "query_file": "fastapi/dependencies/utils.py",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "027082950068d6e3897b5422ab6cde3168f7d8b0",
+    "query_file": "fastapi/openapi/utils.py",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "027082950068d6e3897b5422ab6cde3168f7d8b0",
+    "query_file": "fastapi/routing.py",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.25,
+      "ndcg5": 0.20210734650054757,
+      "ndcg10": 0.20210734650054757
+    }
+  }
+]

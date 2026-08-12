@@ -1,0 +1,1633 @@
+[
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "7493b94647fc51d6d774f1e20f1b2f66c692182f",
+    "query_file": "packages/core/injector/module-ref.ts",
+    "ground_truth": [
+      "packages/core/test/scope/transient-scope.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/nest-application-context.ts"
+    ],
+    "n_predictions": 17,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07142857142857142,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "7493b94647fc51d6d774f1e20f1b2f66c692182f",
+    "query_file": "packages/core/test/scope/transient-scope.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/module-ref.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/injector/module-ref.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "46774340b61d8e5751b13ba95a27628267266be3",
+    "query_file": "packages/core/index.ts",
+    "ground_truth": [
+      "packages/core/nest-factory.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/nest-factory.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "46774340b61d8e5751b13ba95a27628267266be3",
+    "query_file": "packages/core/nest-factory.ts",
+    "ground_truth": [
+      "packages/core/index.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/index.ts",
+      "packages/core/injector/injector.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "9e6774bdbd2541a1ac8d216387294814046c9388",
+    "query_file": "packages/microservices/serializers/nats-record.serializer.ts",
+    "ground_truth": [
+      "packages/microservices/test/serializers/nats-record.serializer.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/test/serializers/nats-record.serializer.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "9e6774bdbd2541a1ac8d216387294814046c9388",
+    "query_file": "packages/microservices/test/serializers/nats-record.serializer.spec.ts",
+    "ground_truth": [
+      "packages/microservices/serializers/nats-record.serializer.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/serializers/nats-record.serializer.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "48fcc26a89d31b6ffd3eb2e1019f1a6266b60109",
+    "query_file": "packages/microservices/client/client-redis.ts",
+    "ground_truth": [
+      "packages/microservices/test/client/client-redis.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/server/server-redis.ts",
+      "packages/microservices/test/client/client-redis.spec.ts",
+      "packages/microservices/test/server/server-redis.spec.ts",
+      "packages/microservices/external/redis.interface.ts",
+      "sample/02-gateways/src/adapters/redis-io.adapter.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "48fcc26a89d31b6ffd3eb2e1019f1a6266b60109",
+    "query_file": "packages/microservices/test/client/client-redis.spec.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-redis.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/test/server/server-redis.spec.ts",
+      "packages/microservices/client/client-redis.ts",
+      "packages/microservices/server/server-redis.ts",
+      "packages/microservices/external/redis.interface.ts",
+      "sample/02-gateways/src/adapters/redis-io.adapter.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "368691c35fa221b68baad8d4e569d9d8685c0ea1",
+    "query_file": "packages/core/injector/injector.ts",
+    "ground_truth": [
+      "packages/core/test/injector/injector.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/test/injector/injector.spec.ts",
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/injector/e2e/injector.spec.ts",
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts"
+    ],
+    "n_predictions": 17,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "368691c35fa221b68baad8d4e569d9d8685c0ea1",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/injector.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/injector/injector.ts",
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts"
+    ],
+    "n_predictions": 16,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "3b47081e722016be7369b4ef3e43688cec30d832",
+    "query_file": "packages/platform-socket.io/adapters/io-adapter.ts",
+    "ground_truth": [
+      "packages/platform-socket.io/test/io-adapter.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/platform-socket.io/test/io-adapter.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "3b47081e722016be7369b4ef3e43688cec30d832",
+    "query_file": "packages/platform-socket.io/test/io-adapter.spec.ts",
+    "ground_truth": [
+      "packages/platform-socket.io/adapters/io-adapter.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/platform-socket.io/adapters/io-adapter.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.8,
+      "r5": 0.375,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.639945385422766,
+      "ndcg10": 0.8807346094186411
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.8,
+      "r5": 0.375,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.639945385422766,
+      "ndcg10": 0.8807346094186411
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.8,
+      "r5": 0.375,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.913852335159709
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "packages/core/router/router-execution-context.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.8,
+      "r5": 0.375,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.9249372331423045
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "packages/core/router/router-response-controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.8,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.949671989333555
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "packages/core/router/sse-stream.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/common/interfaces/http/message-event.interface.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.8,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.9672068480996276
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "packages/core/test/router/router-execution-context.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.8,
+      "r5": 0.375,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.9249372331423045
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "packages/core/test/router/router-response-controller.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/interceptors/interceptors-consumer.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/interceptors/interceptors-consumer.spec.ts",
+      "packages/core/test/router/router-execution-context.spec.ts"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.7,
+      "r5": 0.375,
+      "r10": 0.875,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.8487938924249209
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "457630a65f404ee9d96ed84f6083767ef4b8ef8c",
+    "query_file": "packages/core/test/router/sse-stream.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/common/interfaces/http/message-event.interface.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.8,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.9672068480996276
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "77063fb39a331446db4d8d8f5c4d7d6e7c4cee1a",
+    "query_file": "packages/microservices/client/client-kafka.ts",
+    "ground_truth": [
+      "packages/microservices/test/client/client-kafka.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-application-context.ts",
+      "packages/microservices/test/client/client-kafka.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "77063fb39a331446db4d8d8f5c4d7d6e7c4cee1a",
+    "query_file": "packages/microservices/test/client/client-kafka.spec.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-kafka.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/client/client-kafka.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "298857e2c2eacd6e34ceeb59db31afe321c8fc00",
+    "query_file": "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts",
+    "ground_truth": [
+      "packages/microservices/helpers/json-socket.ts",
+      "packages/microservices/test/helpers/json-socket.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/microservices/helpers/json-socket.ts",
+      "packages/microservices/test/helpers/json-socket.spec.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "298857e2c2eacd6e34ceeb59db31afe321c8fc00",
+    "query_file": "packages/microservices/helpers/json-socket.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts",
+      "packages/microservices/test/helpers/json-socket.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/microservices/client/client-tcp.ts",
+      "packages/microservices/server/server-tcp.ts",
+      "packages/microservices/test/json-socket/max-buffer-size.spec.ts",
+      "packages/microservices/interfaces/client-metadata.interface.ts",
+      "packages/microservices/interfaces/microservice-configuration.interface.ts",
+      "packages/microservices/test/client/client-tcp.spec.ts",
+      "packages/microservices/test/server/server-tcp.spec.ts",
+      "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts",
+      "packages/microservices/test/helpers/json-socket.spec.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.37800210039683896
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "298857e2c2eacd6e34ceeb59db31afe321c8fc00",
+    "query_file": "packages/microservices/test/helpers/json-socket.spec.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts",
+      "packages/microservices/helpers/json-socket.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts",
+      "packages/microservices/helpers/json-socket.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "d3deafe1e9cdf3537de86df83e4c3605b3bd8a63",
+    "query_file": "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts",
+    "ground_truth": [
+      "packages/microservices/test/helpers/json-socket.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/helpers/json-socket.ts",
+      "packages/microservices/test/helpers/json-socket.spec.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "d3deafe1e9cdf3537de86df83e4c3605b3bd8a63",
+    "query_file": "packages/microservices/test/helpers/json-socket.spec.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/microservices/e2e/tcp-json-socket-pipeline.spec.ts",
+      "packages/microservices/helpers/json-socket.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "895fdf321e7089f0dcf24d73ce929e2f346c5bb3",
+    "query_file": "packages/core/router/sse-stream.ts",
+    "ground_truth": [
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/common/interfaces/http/message-event.interface.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "895fdf321e7089f0dcf24d73ce929e2f346c5bb3",
+    "query_file": "packages/core/test/router/sse-stream.spec.ts",
+    "ground_truth": [
+      "packages/core/router/sse-stream.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/common/interfaces/http/message-event.interface.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "0935d09364916375c8326e4b7a70c380bfbbc783",
+    "query_file": "packages/microservices/client/client-rmq.ts",
+    "ground_truth": [
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "0935d09364916375c8326e4b7a70c380bfbbc783",
+    "query_file": "packages/microservices/constants.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "0935d09364916375c8326e4b7a70c380bfbbc783",
+    "query_file": "packages/microservices/events/rmq.events.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "0935d09364916375c8326e4b7a70c380bfbbc783",
+    "query_file": "packages/microservices/server/server-rmq.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "0935d09364916375c8326e4b7a70c380bfbbc783",
+    "query_file": "packages/microservices/test/client/client-rmq.spec.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "0935d09364916375c8326e4b7a70c380bfbbc783",
+    "query_file": "packages/microservices/test/server/server-rmq.spec.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "1501bc0600fa88a9d0d5b03ec8105f00e582bb48",
+    "query_file": "packages/common/pipes/parse-date.pipe.ts",
+    "ground_truth": [
+      "packages/common/test/pipes/parse-date.pipe.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/common/pipes/parse-array.pipe.ts",
+      "packages/common/test/pipes/parse-date.pipe.spec.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "1501bc0600fa88a9d0d5b03ec8105f00e582bb48",
+    "query_file": "packages/common/test/pipes/parse-date.pipe.spec.ts",
+    "ground_truth": [
+      "packages/common/pipes/parse-date.pipe.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/common/pipes/parse-date.pipe.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "09bc94f9d9b3f6f1dce6ebba39250f6df17d8e88",
+    "query_file": "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "09bc94f9d9b3f6f1dce6ebba39250f6df17d8e88",
+    "query_file": "integration/microservices/e2e/sum-rmq.spec.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "09bc94f9d9b3f6f1dce6ebba39250f6df17d8e88",
+    "query_file": "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "09bc94f9d9b3f6f1dce6ebba39250f6df17d8e88",
+    "query_file": "integration/microservices/src/rmq/rmq-broadcast.controller.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq.controller.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "09bc94f9d9b3f6f1dce6ebba39250f6df17d8e88",
+    "query_file": "integration/microservices/src/rmq/rmq.controller.ts",
+    "ground_truth": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/microservices/e2e/fanout-exchange-rmq.spec.ts",
+      "integration/microservices/e2e/sum-rmq.spec.ts",
+      "integration/microservices/e2e/topic-exchange-rmq.spec.ts",
+      "integration/microservices/src/rmq/rmq-broadcast.controller.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "9591915e6bfde5c2024b8cebabb0ea176e9fe55f",
+    "query_file": "packages/microservices/server/server-rmq.ts",
+    "ground_truth": [
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts",
+      "packages/microservices/test/server/server-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "9591915e6bfde5c2024b8cebabb0ea176e9fe55f",
+    "query_file": "packages/microservices/test/server/server-rmq.spec.ts",
+    "ground_truth": [
+      "packages/microservices/server/server-rmq.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/client/client-rmq.ts",
+      "packages/microservices/constants.ts",
+      "packages/microservices/events/rmq.events.ts",
+      "packages/microservices/server/server-rmq.ts",
+      "packages/microservices/test/client/client-rmq.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "43ede52a0a5aa6afae0ac5a434789ae93c73f5d2",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9197207891481876,
+      "ndcg10": 0.9197207891481876
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "43ede52a0a5aa6afae0ac5a434789ae93c73f5d2",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9197207891481876,
+      "ndcg10": 0.9197207891481876
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1774270806,
+    "test_commit_sha": "43ede52a0a5aa6afae0ac5a434789ae93c73f5d2",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

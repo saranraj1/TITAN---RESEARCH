@@ -1,0 +1,363 @@
+[
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "e0c40e4a1b19ad89fe876cf7e1a4ce81076a9c5a",
+    "query_file": "packages/microservices/interfaces/microservice-configuration.interface.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "e0c40e4a1b19ad89fe876cf7e1a4ce81076a9c5a",
+    "query_file": "packages/microservices/test/server/server-kafka.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "d74e9a8c5f3f1785445fd0dd37ea4818127b1f1c",
+    "query_file": "integration/hello-world/e2e/middleware-fastify.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "d74e9a8c5f3f1785445fd0dd37ea4818127b1f1c",
+    "query_file": "packages/platform-fastify/adapters/fastify-adapter.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "d74e9a8c5f3f1785445fd0dd37ea4818127b1f1c",
+    "query_file": "packages/platform-fastify/adapters/middie/fastify-middie.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "e099625a338f61e880ea75920ede3fe8f2be0070",
+    "query_file": "packages/microservices/test/utils/transform-pattern.utils.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "e099625a338f61e880ea75920ede3fe8f2be0070",
+    "query_file": "packages/microservices/utils/transform-pattern.utils.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "ca7d95a2197d371950e97b9b83814727058cff0d",
+    "query_file": "packages/microservices/test/utils/transform-pattern.utils.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "ca7d95a2197d371950e97b9b83814727058cff0d",
+    "query_file": "packages/microservices/utils/transform-pattern.utils.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "e5fc97476a537cd4cba4b78ffd3c5a4daa33e34b",
+    "query_file": "integration/injector/e2e/optional-factory-provider-dep.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "e5fc97476a537cd4cba4b78ffd3c5a4daa33e34b",
+    "query_file": "packages/core/errors/messages.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "e5fc97476a537cd4cba4b78ffd3c5a4daa33e34b",
+    "query_file": "packages/core/test/errors/test/messages.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "b80791e420b1ba807e770ab64f6ef77b7dd0adaa",
+    "query_file": "packages/microservices/client/client-redis.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "b80791e420b1ba807e770ab64f6ef77b7dd0adaa",
+    "query_file": "packages/microservices/external/redis.interface.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "b80791e420b1ba807e770ab64f6ef77b7dd0adaa",
+    "query_file": "packages/microservices/server/server-redis.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "b80791e420b1ba807e770ab64f6ef77b7dd0adaa",
+    "query_file": "packages/microservices/test/client/client-redis.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "b80791e420b1ba807e770ab64f6ef77b7dd0adaa",
+    "query_file": "packages/microservices/test/server/server-redis.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "cbdf737cd6e7cefa52d05ecea2ae4af95c464614",
+    "query_file": "integration/hello-world/e2e/middleware-fastify.spec.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 1,
+    "test_commit_sha": "cbdf737cd6e7cefa52d05ecea2ae4af95c464614",
+    "query_file": "packages/core/middleware/middleware-module.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

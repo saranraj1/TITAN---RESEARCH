@@ -1,0 +1,32 @@
+{
+  "django": {
+    "n_queries": 345,
+    "G_mrr": 0.763984,
+    "A_mrr": 0.787346,
+    "delta_mrr": -0.023362,
+    "ci_95_lower": -0.052216,
+    "ci_95_upper": 0.005704,
+    "p_value": 0.038851,
+    "classification": "HARMFUL"
+  },
+  "flask": {
+    "n_queries": 564,
+    "G_mrr": 0.573769,
+    "A_mrr": 0.372039,
+    "delta_mrr": 0.20173,
+    "ci_95_lower": 0.169889,
+    "ci_95_upper": 0.23452,
+    "p_value": 0.0,
+    "classification": "STRONGLY_BENEFICIAL"
+  },
+  "requests": {
+    "n_queries": 397,
+    "G_mrr": 0.530076,
+    "A_mrr": 0.419381,
+    "delta_mrr": 0.110695,
+    "ci_95_lower": 0.081666,
+    "ci_95_upper": 0.141402,
+    "p_value": 0.001475,
+    "classification": "BENEFICIAL"
+  }
+}

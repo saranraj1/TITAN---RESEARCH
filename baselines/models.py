@@ -20,6 +20,7 @@ NOTE: G and H are behaviorally verified to be equivalent in TITAN v1.2.0.
 
 from __future__ import annotations
 
+import heapq
 import math
 from collections import defaultdict
 from typing import Any
@@ -57,21 +58,23 @@ def rank_model_A(
     """Model A: Static dependency graph only."""
     distances = static_graph.get(query, {})
     reachable = [(d, f) for f, d in distances.items() if f in known_files and f != query]
-    unreachable = [f for f in known_files if f != query and f not in distances]
     reachable.sort(key=lambda x: (x[0], x[1]))
-    return [f for _, f in reachable] + sorted(unreachable)
+    res = [f for _, f in reachable]
+    if len(res) < 50:
+        sorted_known = kwargs.get("sorted_known")
+        if sorted_known is None:
+            sorted_known = sorted(known_files)
+        for f in sorted_known:
+            if f != query and f not in distances:
+                res.append(f)
+                if len(res) >= 50:
+                    break
+    return res[:50]
 
 
 # ---------------------------------------------------------------------------
 # Model B — Historical Only (raw, no decay, no filtering)
 # ---------------------------------------------------------------------------
-# Available information: Co-change matrix from train commits (no decay, no cap).
-# Training information: All qualifying train commits with ≥2 files.
-# Score: score_B(f) = sum of raw co-occurrence counts.
-# Ties broken: lexicographic filename.
-# Files with zero co-change: unranked (excluded or appended).
-# ---------------------------------------------------------------------------
-
 def rank_model_B(
     query: str,
     static_graph: StaticGraph,
@@ -81,20 +84,18 @@ def rank_model_B(
 ) -> list[str]:
     """Model B: Historical co-change only, no decay, no filtering."""
     scores = cochange_matrix.get(query, {})
-    ranked = [(s, f) for f, s in scores.items() if f in known_files and f != query and s > 0]
-    ranked.sort(key=lambda x: (-x[0], x[1]))
-    return [f for _, f in ranked]
+    if not scores:
+        return []
+    candidates = [(s, f) for f, s in scores.items() if f in known_files and f != query and s > 0]
+    if not candidates:
+        return []
+    top50 = heapq.nsmallest(50, candidates, key=lambda x: (-x[0], x[1]))
+    return [f for _, f in top50]
 
 
 # ---------------------------------------------------------------------------
 # Model C — Static + Historical Composite (naive)
 # ---------------------------------------------------------------------------
-# Available information: Static graph + co-change matrix (no decay, no cap).
-# Ranking: support-first priority: (-cochange_score, static_distance, filename).
-# Historical entries promoted first by co-change strength.
-# Static fallback for files with no co-change history.
-# ---------------------------------------------------------------------------
-
 def rank_model_C(
     query: str,
     static_graph: StaticGraph,
@@ -113,19 +114,12 @@ def rank_model_C(
         dist = distances.get(f, 999999)
         ranked.append((f, supp, dist))
     ranked.sort(key=lambda x: (-x[1], x[2], x[0]))
-    return [f for f, _, _ in ranked]
+    return [f for f, _, _ in ranked[:50]]
 
 
 # ---------------------------------------------------------------------------
 # Model D — Historical + Recency Decay
 # ---------------------------------------------------------------------------
-# Available information: Co-change matrix with exponential time decay.
-# Decay: w(c) = exp(-lambda * delta_t), half_life_days=180d by default.
-# Ranking: decreasing decayed co-change score.
-# ---------------------------------------------------------------------------
-# NOTE: Recency decay is applied DURING matrix construction (see build_cochange_matrix).
-# Model D uses the pre-built decayed matrix without bulk filtering.
-
 def rank_model_D(
     query: str,
     static_graph: StaticGraph,
@@ -134,21 +128,15 @@ def rank_model_D(
     **kwargs: Any,
 ) -> list[str]:
     """Model D: Historical only with recency decay (no bulk filtering)."""
-    # cochange_matrix must be pre-built with decay applied
     scores = cochange_matrix.get(query, {})
     ranked = [(s, f) for f, s in scores.items() if f in known_files and f != query and s > 0]
     ranked.sort(key=lambda x: (-x[0], x[1]))
-    return [f for _, f in ranked]
+    return [f for _, f in ranked[:50]]
 
 
 # ---------------------------------------------------------------------------
 # Model E — Historical + Bulk Commit Filtering
 # ---------------------------------------------------------------------------
-# Available information: Co-change matrix with bulk commit filtering (max_files=20).
-# Bulk filtering: commits touching >20 files are excluded from training.
-# No recency decay.
-# ---------------------------------------------------------------------------
-
 def rank_model_E(
     query: str,
     static_graph: StaticGraph,
@@ -157,18 +145,15 @@ def rank_model_E(
     **kwargs: Any,
 ) -> list[str]:
     """Model E: Historical only with bulk commit filtering (no decay)."""
-    # cochange_matrix must be pre-built with bulk filtering applied
     scores = cochange_matrix.get(query, {})
     ranked = [(s, f) for f, s in scores.items() if f in known_files and f != query and s > 0]
     ranked.sort(key=lambda x: (-x[0], x[1]))
-    return [f for _, f in ranked]
+    return [f for _, f in ranked[:50]]
 
 
 # ---------------------------------------------------------------------------
 # Model F — Historical + Recency + Bulk Filtering
 # ---------------------------------------------------------------------------
-# Combines decay (Model D) and bulk filtering (Model E).
-
 def rank_model_F(
     query: str,
     static_graph: StaticGraph,
@@ -177,20 +162,15 @@ def rank_model_F(
     **kwargs: Any,
 ) -> list[str]:
     """Model F: Historical + recency decay + bulk commit filtering."""
-    # cochange_matrix pre-built with both decay and bulk filtering
     scores = cochange_matrix.get(query, {})
     ranked = [(s, f) for f, s in scores.items() if f in known_files and f != query and s > 0]
     ranked.sort(key=lambda x: (-x[0], x[1]))
-    return [f for _, f in ranked]
+    return [f for _, f in ranked[:50]]
 
 
 # ---------------------------------------------------------------------------
 # Model G — Static + Historical + Recency + Bulk Filtering (Formal Research Composite)
 # ---------------------------------------------------------------------------
-# Ranking key: (-decayed_cochange_score, static_distance, filename)
-# This is the formal research definition of the composite model.
-# ---------------------------------------------------------------------------
-
 def rank_model_G(
     query: str,
     static_graph: StaticGraph,
@@ -198,8 +178,7 @@ def rank_model_G(
     known_files: set[str],
     **kwargs: Any,
 ) -> list[str]:
-    """Model G: Formal composite = Static + Historical + recency + bulk filtering."""
-    # cochange_matrix pre-built with decay + bulk filtering (same as F)
+    """Model G: Composite model."""
     scores = cochange_matrix.get(query, {})
     distances = static_graph.get(query, {})
     all_candidates = (set(distances.keys()) | set(scores.keys())) & known_files
@@ -210,7 +189,8 @@ def rank_model_G(
         dist = distances.get(f, 999999)
         ranked.append((f, supp, dist))
     ranked.sort(key=lambda x: (-x[1], x[2], x[0]))
-    return [f for f, _, _ in ranked]
+    return [f for f, _, _ in ranked[:50]]
+
 
 
 # ---------------------------------------------------------------------------

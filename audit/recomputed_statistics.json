@@ -1,0 +1,93 @@
+{
+  "n_samples": 1306,
+  "metrics": {
+    "p1": {
+      "mean_G": 0.493109,
+      "mean_A": 0.353752,
+      "delta": 0.139357,
+      "ci_95_lower": 0.113323,
+      "ci_95_upper": 0.164625,
+      "p_raw": 0.0,
+      "cohens_d": 0.295296,
+      "p_adjusted": 0.0,
+      "significant": true
+    },
+    "p5": {
+      "mean_G": 0.369066,
+      "mean_A": 0.34441,
+      "delta": 0.024655,
+      "ci_95_lower": 0.014089,
+      "ci_95_upper": 0.034763,
+      "p_raw": 0.0,
+      "cohens_d": 0.129689,
+      "p_adjusted": 0.0,
+      "significant": true
+    },
+    "p10": {
+      "mean_G": 0.320138,
+      "mean_A": 0.321363,
+      "delta": -0.001225,
+      "ci_95_lower": -0.005972,
+      "ci_95_upper": 0.003369,
+      "p_raw": 0.02037,
+      "cohens_d": -0.014081,
+      "p_adjusted": 0.040653,
+      "significant": false
+    },
+    "r5": {
+      "mean_G": 0.396449,
+      "mean_A": 0.340797,
+      "delta": 0.055652,
+      "ci_95_lower": 0.037928,
+      "ci_95_upper": 0.073135,
+      "p_raw": 0.0,
+      "cohens_d": 0.173688,
+      "p_adjusted": 0.0,
+      "significant": true
+    },
+    "r10": {
+      "mean_G": 0.570194,
+      "mean_A": 0.528591,
+      "delta": 0.041603,
+      "ci_95_lower": 0.024947,
+      "ci_95_upper": 0.05809,
+      "p_raw": 0.020326,
+      "cohens_d": 0.135997,
+      "p_adjusted": 0.040653,
+      "significant": true
+    },
+    "mrr": {
+      "mean_G": 0.610735,
+      "mean_A": 0.49614,
+      "delta": 0.114596,
+      "ci_95_lower": 0.095523,
+      "ci_95_upper": 0.133276,
+      "p_raw": 0.0,
+      "cohens_d": 0.332435,
+      "p_adjusted": 0.0,
+      "significant": true
+    },
+    "ndcg5": {
+      "mean_G": 0.510302,
+      "mean_A": 0.434986,
+      "delta": 0.075315,
+      "ci_95_lower": 0.058912,
+      "ci_95_upper": 0.091584,
+      "p_raw": 0.0,
+      "cohens_d": 0.251445,
+      "p_adjusted": 0.0,
+      "significant": true
+    },
+    "ndcg10": {
+      "mean_G": 0.54836,
+      "mean_A": 0.48928,
+      "delta": 0.05908,
+      "ci_95_lower": 0.045426,
+      "ci_95_upper": 0.072602,
+      "p_raw": 8.9e-05,
+      "cohens_d": 0.238901,
+      "p_adjusted": 0.000266,
+      "significant": true
+    }
+  }
+}

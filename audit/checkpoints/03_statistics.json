@@ -1,0 +1,9 @@
+{
+  "stage": "03_statistics",
+  "timestamp_utc": "2026-08-10T18:14:00Z",
+  "n_samples": 1306,
+  "mrr_delta": 0.114596,
+  "mrr_p_raw": 0.0,
+  "mrr_p_adjusted": 0.0,
+  "mrr_significant": true
+}

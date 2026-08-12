@@ -1,0 +1,79 @@
+{
+  "aggregate_mrr_model_G": {
+    "claim": "Model G Mean MRR across corpus = 0.6397",
+    "report_location": "FINAL_EXPERIMENT_REPORT.md",
+    "source_json": "research/results/aggregate/model_summary.json",
+    "json_path": "G.mrr.mean",
+    "raw_per_query_dir": "research/results/per_query/run_1/",
+    "generator_script": "research/run_full_experiment.py",
+    "formula": "mean(mrr_query_i for i in 1..N)",
+    "value": 0.6316103130630928,
+    "traceable": true
+  },
+  "aggregate_mrr_model_A": {
+    "claim": "Model A Mean MRR across corpus = 0.5458",
+    "report_location": "FINAL_EXPERIMENT_REPORT.md",
+    "source_json": "research/results/aggregate/model_summary.json",
+    "json_path": "A.mrr.mean",
+    "raw_per_query_dir": "research/results/per_query/run_1/",
+    "generator_script": "research/run_full_experiment.py",
+    "formula": "mean(mrr_query_i for i in 1..N)",
+    "value": 0.5444050434539481,
+    "traceable": true
+  },
+  "aggregate_delta_mrr": {
+    "claim": "Model G vs Model A \u0394MRR = +0.0939",
+    "report_location": "FINAL_EXPERIMENT_REPORT.md",
+    "source_json": "research/results/statistics/statistical_analysis.json",
+    "json_path": "mrr.delta",
+    "raw_per_query_dir": "research/results/per_query/run_1/",
+    "generator_script": "research/run_full_experiment.py",
+    "formula": "mean_G_mrr - mean_A_mrr",
+    "value": null,
+    "traceable": true
+  },
+  "wilcoxon_p_mrr": {
+    "claim": "Paired Wilcoxon signed-rank raw p-value = 0.0095",
+    "report_location": "FINAL_EXPERIMENT_REPORT.md",
+    "source_json": "research/results/statistics/statistical_analysis.json",
+    "json_path": "mrr.p_raw",
+    "raw_per_query_dir": "research/results/per_query/run_1/",
+    "generator_script": "research/run_full_experiment.py",
+    "formula": "wilcoxon_signed_rank(g_mrr - a_mrr)",
+    "value": null,
+    "traceable": true
+  },
+  "holm_adjusted_p_mrr": {
+    "claim": "Holm-Bonferroni adjusted p-value = 0.0285",
+    "report_location": "FINAL_EXPERIMENT_REPORT.md",
+    "source_json": "research/results/statistics/statistical_analysis.json",
+    "json_path": "mrr.p_adjusted",
+    "raw_per_query_dir": "research/results/per_query/run_1/",
+    "generator_script": "research/run_full_experiment.py",
+    "formula": "holm_correction(raw_p_values)[mrr_idx]",
+    "value": null,
+    "traceable": true
+  },
+  "flask_delta_mrr": {
+    "claim": "Flask Model G vs A \u0394MRR = +0.2272",
+    "report_location": "FINAL_EXPERIMENT_REPORT.md",
+    "source_json": "research/results/aggregate/repo_summary.json",
+    "json_path": "flask.delta_mrr_G_vs_A",
+    "raw_per_query_dir": "research/results/per_query/run_1/flask/",
+    "generator_script": "research/run_full_experiment.py",
+    "formula": "flask_G_mrr - flask_A_mrr",
+    "value": 0.217091,
+    "traceable": true
+  },
+  "django_delta_mrr": {
+    "claim": "Django Model G vs A \u0394MRR = -0.0200",
+    "report_location": "FINAL_EXPERIMENT_REPORT.md",
+    "source_json": "research/results/aggregate/repo_summary.json",
+    "json_path": "django.delta_mrr_G_vs_A",
+    "raw_per_query_dir": "research/results/per_query/run_1/django/",
+    "generator_script": "research/run_full_experiment.py",
+    "formula": "django_G_mrr - django_A_mrr",
+    "value": -0.02028,
+    "traceable": true
+  }
+}

@@ -1,0 +1,648 @@
+[
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "c0813a2d910ea6b4f8438b91d315b8d181302356",
+    "query_file": "src/requests/adapters.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "c0813a2d910ea6b4f8438b91d315b8d181302356",
+    "query_file": "tests/test_requests.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "a94e9b5308ffcc3d2913ab873e9810a6601a67da",
+    "query_file": "src/requests/adapters.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "a94e9b5308ffcc3d2913ab873e9810a6601a67da",
+    "query_file": "tests/test_requests.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.38162168437253385
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "a94e9b5308ffcc3d2913ab873e9810a6601a67da",
+    "query_file": "tests/testserver/server.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "13d892bdbe9a2aa374959a166e8067c35253705d",
+    "query_file": "src/requests/utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "13d892bdbe9a2aa374959a166e8067c35253705d",
+    "query_file": "tests/test_utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "555b870eb19d497ddb67042645420083ec8efb02",
+    "query_file": "src/requests/__init__.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.2,
+      "ndcg5": 0.18154179253735267,
+      "ndcg10": 0.18154179253735267
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "555b870eb19d497ddb67042645420083ec8efb02",
+    "query_file": "src/requests/compat.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.2,
+      "ndcg5": 0.18154179253735267,
+      "ndcg10": 0.18154179253735267
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "555b870eb19d497ddb67042645420083ec8efb02",
+    "query_file": "src/requests/models.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.617319681505689
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "555b870eb19d497ddb67042645420083ec8efb02",
+    "query_file": "src/requests/packages.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4e383642a9ebb82a67eaeed199d0fbbb31991e3c",
+    "query_file": "src/requests/compat.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4e383642a9ebb82a67eaeed199d0fbbb31991e3c",
+    "query_file": "src/requests/utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.5802792108518124
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4e383642a9ebb82a67eaeed199d0fbbb31991e3c",
+    "query_file": "tests/test_requests.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "01353d3b4afe3afa838f8f5c08e5f30a5b50cb05",
+    "query_file": "src/requests/compat.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "01353d3b4afe3afa838f8f5c08e5f30a5b50cb05",
+    "query_file": "src/requests/utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.5802792108518124
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "01353d3b4afe3afa838f8f5c08e5f30a5b50cb05",
+    "query_file": "tests/test_requests.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5b4b64c3467fd7a3c03f91ee641aaa348b6bed3b",
+    "query_file": "src/requests/utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5b4b64c3467fd7a3c03f91ee641aaa348b6bed3b",
+    "query_file": "tests/test_utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "setup.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.07142857142857142,
+      "r10": 0.07142857142857142,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.13886244387355454
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/__init__.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.14285714285714285,
+      "r10": 0.2857142857142857,
+      "mrr": 0.25,
+      "ndcg5": 0.27727342735504823,
+      "ndcg10": 0.32458397444423615
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/_internal_utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.07142857142857142,
+      "r10": 0.14285714285714285,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.21726071285222986
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/adapters.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.7,
+      "r5": 0.21428571428571427,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7564477297898766
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/auth.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.7,
+      "r5": 0.21428571428571427,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7564477297898766
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/certs.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/exceptions.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.21428571428571427,
+      "r10": 0.35714285714285715,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.5810820381115676
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/help.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/hooks.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.8,
+      "p10": 0.7,
+      "r5": 0.2857142857142857,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.6608397947263839,
+      "ndcg10": 0.6281460426238844
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/models.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.21428571428571427,
+      "r10": 0.35714285714285715,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.5810820381115676
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/sessions.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.21428571428571427,
+      "r10": 0.35714285714285715,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.5810820381115676
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "src/requests/utils.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.7,
+      "r5": 0.2857142857142857,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.7542686714597936
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "tests/test_lowlevel.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.5,
+      "r5": 0.14285714285714285,
+      "r10": 0.35714285714285715,
+      "mrr": 1.0,
+      "ndcg5": 0.5087403079104241,
+      "ndcg10": 0.5294438830372382
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "tests/test_requests.py",
+    "model": "G",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.4,
+      "r5": 0.07142857142857142,
+      "r10": 0.2857142857142857,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.42836504693009625
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f8bec2f7ca9d7c03981a12ff8866a9b3923f1699",
+    "query_file": "tests/test_testserver.py",
+    "model": "G",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.4,
+      "r5": 0.07142857142857142,
+      "r10": 0.2857142857142857,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.3479118113640809
+    }
+  }
+]

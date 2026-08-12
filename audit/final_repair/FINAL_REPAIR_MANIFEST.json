@@ -1,0 +1,30 @@
+{
+  "git_baseline_commit": "dd24b5704735e0392529c024dbe721dfb686d286",
+  "production_immutability_diff_lines": 0,
+  "sample_units": {
+    "n_query_instances": 1493,
+    "n_unique_commits": 417,
+    "n_active_repos": 11
+  },
+  "authoritative_results": {
+    "Model_A_MRR": 0.2016473162318785,
+    "Model_B_MRR": 0.39473784043183047,
+    "Model_G_MRR": 0.45774952470784613,
+    "delta_GA_query": 0.25610220847596765,
+    "delta_GB_query": 0.06301168427601567,
+    "macro_delta_GA_repo": 0.20171424068317612,
+    "cluster_bootstrap_GA_95": [
+      0.13314750901136466,
+      0.26301985031600994
+    ],
+    "cluster_bootstrap_GB_95": [
+      0.015021631210232523,
+      0.1509452997889647
+    ]
+  },
+  "verdicts": {
+    "statistical_verdict": "STRONGLY_SUPPORTED",
+    "reproducibility_verdict": "GENUINE_REPRODUCIBILITY_CONFIRMED",
+    "executive_verdict": "SCIENTIFICALLY_RECONCILED_AND_DEFENSIBLE"
+  }
+}

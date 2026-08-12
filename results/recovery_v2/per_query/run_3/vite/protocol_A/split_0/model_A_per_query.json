@@ -1,0 +1,876 @@
+[
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets-sanitize/__tests__/assets-sanitize.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/assets.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/encoded-base/assets-encoded-base.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/relative-base/assets-relative-base.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/url-base/assets-url-base.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "vitest.config.e2e.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css-lightningcss-root/__tests__/css-lightningcss-root.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css/__tests__/css.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css/__tests__/sass-tests.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.3391602052736161
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css/__tests__/tests.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.3391602052736161
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "vitest.config.e2e.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "23b8a088dec9dcc3f1c1353f2074f8644b3cc21f",
+    "query_file": "packages/vite/src/client/bundledDevClient.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "23b8a088dec9dcc3f1c1353f2074f8644b3cc21f",
+    "query_file": "packages/vite/src/node/server/bundledDev.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.022222222222222223,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "23b8a088dec9dcc3f1c1353f2074f8644b3cc21f",
+    "query_file": "packages/vite/src/node/server/middlewares/indexHtml.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "eac0cc84aa2472a85a19ee84561c1ba71e381a55",
+    "query_file": "packages/vite/src/node/constants.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "eac0cc84aa2472a85a19ee84561c1ba71e381a55",
+    "query_file": "packages/vite/src/node/plugins/html.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.02857142857142857,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "eac0cc84aa2472a85a19ee84561c1ba71e381a55",
+    "query_file": "packages/vite/src/node/server/bundledDev.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.058823529411764705,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ad55e344217ad86c1572567e10ba5f40002a13a3",
+    "query_file": "playground/html/__tests__/html.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ad55e344217ad86c1572567e10ba5f40002a13a3",
+    "query_file": "playground/html/vite.config.js",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "ad55e344217ad86c1572567e10ba5f40002a13a3",
+    "query_file": "vitest.config.e2e.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.1111111111111111,
+      "r10": 0.1111111111111111,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.11752277470724268
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/js-sourcemap/vite.config.js",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.1111111111111111,
+      "r10": 0.1111111111111111,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.11752277470724268
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/js-sourcemap/zoo-with-sourcemap-plugin.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.1111111111111111,
+      "r10": 0.1111111111111111,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.1482972305701491
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/js-sourcemap/zoo.js",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/test-utils.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/worker/__tests__/iife/worker-iife.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "vitest.config.e2e.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/plugin-legacy/src/index.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.038461538461538464,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/__tests__/build.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.30260241349881345
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/build.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.30260241349881345
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/asset.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.329865324074273
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/css.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 0.2,
+      "ndcg5": 0.13120507751234178,
+      "ndcg10": 0.11706259313796354
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/html.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.329865324074273
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.5,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.316876602223296
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "de041a79b05a0be965c874592fe2c1505bcd48df",
+    "query_file": "packages/vite/src/node/plugins/css.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "de041a79b05a0be965c874592fe2c1505bcd48df",
+    "query_file": "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "de041a79b05a0be965c874592fe2c1505bcd48df",
+    "query_file": "playground/css-lightningcss/vite.config.js",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.045454545454545456,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "16944824fd5fae014101737ec0029ab6a58e774b",
+    "query_file": "playground/css/__tests__/tests.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "16944824fd5fae014101737ec0029ab6a58e774b",
+    "query_file": "playground/hmr/__tests__/hmr.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "fddf4ea41de5f7889037a2f957438857ac12a260",
+    "query_file": "packages/vite/src/node/__tests__/http.spec.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05555555555555555,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "fddf4ea41de5f7889037a2f957438857ac12a260",
+    "query_file": "packages/vite/src/node/http.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.2640681225725909
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "A",
+    "split_index": 0,
+    "test_commit_sha": "fddf4ea41de5f7889037a2f957438857ac12a260",
+    "query_file": "packages/vite/src/node/server/index.ts",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

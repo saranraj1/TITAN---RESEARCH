@@ -1,0 +1,204 @@
+[
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "15585909c3dd3014e4083961c8a404709450151c",
+    "query_file": "tests/__init__.py",
+    "ground_truth": [
+      "tests/test_requests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "15585909c3dd3014e4083961c8a404709450151c",
+    "query_file": "tests/test_requests.py",
+    "ground_truth": [
+      "tests/__init__.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "setup.py",
+      "tests/compat.py",
+      "tests/test_utils.py",
+      "tests/testserver/server.py",
+      "tests/conftest.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "005571d1180835eb5266a3fdbdbe8fdae57d90c2",
+    "query_file": "tests/test_help.py",
+    "ground_truth": [
+      "tests/test_requests.py",
+      "tests/test_utils.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "005571d1180835eb5266a3fdbdbe8fdae57d90c2",
+    "query_file": "tests/test_requests.py",
+    "ground_truth": [
+      "tests/test_help.py",
+      "tests/test_utils.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "setup.py",
+      "tests/compat.py",
+      "tests/test_utils.py",
+      "tests/testserver/server.py",
+      "tests/conftest.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "005571d1180835eb5266a3fdbdbe8fdae57d90c2",
+    "query_file": "tests/test_utils.py",
+    "ground_truth": [
+      "tests/test_help.py",
+      "tests/test_requests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "setup.py",
+      "tests/compat.py",
+      "tests/test_requests.py",
+      "tests/testserver/server.py",
+      "tests/test_testserver.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "3ff3ff21dd45957c9e143cd500291959bb15f690",
+    "query_file": "src/requests/exceptions.py",
+    "ground_truth": [
+      "tests/test_requests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "3ff3ff21dd45957c9e143cd500291959bb15f690",
+    "query_file": "tests/test_requests.py",
+    "ground_truth": [
+      "src/requests/exceptions.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "setup.py",
+      "tests/compat.py",
+      "tests/test_utils.py",
+      "tests/testserver/server.py",
+      "tests/conftest.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

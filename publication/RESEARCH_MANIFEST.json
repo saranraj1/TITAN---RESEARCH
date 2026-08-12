@@ -1,0 +1,34 @@
+{
+  "baseline_commit": "dd24b5704735e0392529c024dbe721dfb686d286",
+  "titan_version": "v1.2.0",
+  "corpus_count": 12,
+  "protocols": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "models": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "determinism": "PASS (0 violations across 3 runs)",
+  "temporal_leakage": "PASS (0 violations across 9 checks)",
+  "publication_artifacts": {
+    "manuscript": "research/publication/TITAN_RESEARCH_PAPER.md",
+    "authoritative_results": "research/publication/AUTHORITATIVE_RESULTS.json",
+    "bibtex": "research/publication/references.bib",
+    "query_accounting": "research/publication/QUERY_ACCOUNTING.md",
+    "evidence_inventory": "research/publication/RESEARCH_EVIDENCE_INVENTORY.md",
+    "figure_provenance": "research/publication/FIGURE_PROVENANCE.md",
+    "claim_register": "research/publication/FINAL_CLAIM_REGISTER.md",
+    "reproducibility_guide": "research/publication/REPRODUCIBILITY_GUIDE.md"
+  }
+}

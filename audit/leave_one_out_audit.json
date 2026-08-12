@@ -1,0 +1,34 @@
+{
+  "_full_corpus": {
+    "n_queries": 1306,
+    "delta_mrr": 0.114596,
+    "p_value": 0.0
+  },
+  "django": {
+    "n_queries_remaining": 961,
+    "delta_mrr": 0.164123,
+    "ci_95_lower": 0.141585,
+    "ci_95_upper": 0.186027,
+    "p_value": 0.0,
+    "significant": true,
+    "conclusion_changes": false
+  },
+  "flask": {
+    "n_queries_remaining": 742,
+    "delta_mrr": 0.048364,
+    "ci_95_lower": 0.026975,
+    "ci_95_upper": 0.068963,
+    "p_value": 0.05804,
+    "significant": false,
+    "conclusion_changes": true
+  },
+  "requests": {
+    "n_queries_remaining": 909,
+    "delta_mrr": 0.116299,
+    "ci_95_lower": 0.093506,
+    "ci_95_upper": 0.139746,
+    "p_value": 0.0,
+    "significant": true,
+    "conclusion_changes": false
+  }
+}

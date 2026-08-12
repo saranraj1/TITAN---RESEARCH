@@ -1,0 +1,6 @@
+{
+  "n_runs": 3,
+  "execution_mode": "GENUINE_INDEPENDENT_EXECUTION",
+  "determinism_violations": 0,
+  "verdict": "GENUINE_REPRODUCIBILITY_CONFIRMED"
+}

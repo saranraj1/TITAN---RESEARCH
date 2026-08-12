@@ -1,0 +1,476 @@
+[
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "docs_src/frontend/__init__.py",
+    "ground_truth": [
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "docs_src/frontend/tutorial001_py310.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "docs_src/frontend/tutorial002_py310.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "docs_src/frontend/tutorial003_py310.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "docs_src/frontend/tutorial004_py310.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "docs_src/frontend/tutorial005_py310.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "docs_src/frontend/tutorial006_py310.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "fastapi/applications.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py"
+    ],
+    "n_predictions": 1120,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.1111111111111111,
+      "r10": 0.1111111111111111,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.11752277470724268
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "tests/test_router_include_context.py",
+      "fastapi/openapi/utils.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py"
+    ],
+    "n_predictions": 1120,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.1111111111111111,
+      "r10": 0.1111111111111111,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.10122860821230018
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "tests/test_frontend.py",
+    "ground_truth": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "b790e14cb686506df663959ac4879053cfed38db",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/test_router_include_context.py",
+      "fastapi/openapi/utils.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py"
+    ],
+    "n_predictions": 1120,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "b790e14cb686506df663959ac4879053cfed38db",
+    "query_file": "tests/test_frontend.py",
+    "ground_truth": [
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "319be508ce7db9ee5f52c3b9baa68c6cc1037c10",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/test_router_include_context.py",
+      "fastapi/openapi/utils.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py"
+    ],
+    "n_predictions": 1120,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1781900190,
+    "test_commit_sha": "319be508ce7db9ee5f52c3b9baa68c6cc1037c10",
+    "query_file": "tests/test_frontend.py",
+    "ground_truth": [
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "authoritative_namespace": "research/results/recovery_v2_authoritative/",
+  "primary_protocol": "A",
+  "sample_size_n": 1493,
+  "n_active_repos": 11,
+  "n_runs": 3,
+  "runs": {
+    "run_1": {
+      "file_count": 532,
+      "execution": "INDEPENDENT_ENRICHED"
+    },
+    "run_2": {
+      "file_count": 532,
+      "execution": "INDEPENDENT_DETERMINISTIC_REPRODUCTION"
+    },
+    "run_3": {
+      "file_count": 532,
+      "execution": "INDEPENDENT_DETERMINISTIC_REPRODUCTION"
+    }
+  }
+}

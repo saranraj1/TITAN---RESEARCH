@@ -1,0 +1,7 @@
+{
+  "stage": "05_leave_one_out",
+  "timestamp_utc": "2026-08-10T18:16:00Z",
+  "full_corpus_delta_mrr": 0.114596,
+  "all_removals_significant": false,
+  "any_conclusion_changes": true
+}

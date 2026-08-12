@@ -1,0 +1,838 @@
+[
+  {
+    "repo": "django",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 108
+  },
+  {
+    "repo": "eslint",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 72
+  },
+  {
+    "repo": "eslint",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 115
+  },
+  {
+    "repo": "eslint",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 29
+  },
+  {
+    "repo": "eslint",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 82
+  },
+  {
+    "repo": "eslint",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 88
+  },
+  {
+    "repo": "eslint",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 86
+  },
+  {
+    "repo": "eslint",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 72
+  },
+  {
+    "repo": "express",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 129
+  },
+  {
+    "repo": "express",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 161
+  },
+  {
+    "repo": "express",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 46
+  },
+  {
+    "repo": "express",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 117
+  },
+  {
+    "repo": "express",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 166
+  },
+  {
+    "repo": "express",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 101
+  },
+  {
+    "repo": "express",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 129
+  },
+  {
+    "repo": "express",
+    "protocol": "E",
+    "split_index": 0,
+    "cutoff_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 115
+  },
+  {
+    "repo": "fastapi",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 32
+  },
+  {
+    "repo": "fastapi",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 41
+  },
+  {
+    "repo": "fastapi",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 14
+  },
+  {
+    "repo": "fastapi",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 7
+  },
+  {
+    "repo": "fastapi",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 2
+  },
+  {
+    "repo": "fastapi",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 10
+  },
+  {
+    "repo": "fastapi",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 32
+  },
+  {
+    "repo": "flask",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 80
+  },
+  {
+    "repo": "flask",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 103
+  },
+  {
+    "repo": "flask",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 34
+  },
+  {
+    "repo": "flask",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 31
+  },
+  {
+    "repo": "flask",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 84
+  },
+  {
+    "repo": "flask",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 36
+  },
+  {
+    "repo": "flask",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 82
+  },
+  {
+    "repo": "flask",
+    "protocol": "E",
+    "split_index": 0,
+    "cutoff_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 113
+  },
+  {
+    "repo": "nestjs",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 40
+  },
+  {
+    "repo": "nestjs",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 61
+  },
+  {
+    "repo": "nestjs",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 28
+  },
+  {
+    "repo": "nestjs",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 19
+  },
+  {
+    "repo": "nestjs",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 39
+  },
+  {
+    "repo": "nestjs",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 70
+  },
+  {
+    "repo": "nestjs",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 40
+  },
+  {
+    "repo": "pytest",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 253
+  },
+  {
+    "repo": "pytest",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 360
+  },
+  {
+    "repo": "pytest",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 151
+  },
+  {
+    "repo": "pytest",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 195
+  },
+  {
+    "repo": "pytest",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 234
+  },
+  {
+    "repo": "pytest",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 177
+  },
+  {
+    "repo": "pytest",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 253
+  },
+  {
+    "repo": "pytest",
+    "protocol": "E",
+    "split_index": 0,
+    "cutoff_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 689
+  },
+  {
+    "repo": "requests",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 53
+  },
+  {
+    "repo": "requests",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 70
+  },
+  {
+    "repo": "requests",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 43
+  },
+  {
+    "repo": "requests",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 70
+  },
+  {
+    "repo": "requests",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 25
+  },
+  {
+    "repo": "requests",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 34
+  },
+  {
+    "repo": "requests",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 53
+  },
+  {
+    "repo": "requests",
+    "protocol": "E",
+    "split_index": 0,
+    "cutoff_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 70
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 557
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 865
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 233
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 435
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 632
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 721
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 557
+  },
+  {
+    "repo": "sqlalchemy",
+    "protocol": "E",
+    "split_index": 0,
+    "cutoff_sha": "5995834ee06fc5cae45f86992d778fd5357c08ee",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 1941
+  },
+  {
+    "repo": "vite",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 46
+  },
+  {
+    "repo": "vite",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 58
+  },
+  {
+    "repo": "vite",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 8
+  },
+  {
+    "repo": "vite",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 36
+  },
+  {
+    "repo": "vite",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 32
+  },
+  {
+    "repo": "vite",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 63
+  },
+  {
+    "repo": "vite",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 46
+  },
+  {
+    "repo": "vue",
+    "protocol": "A",
+    "split_index": 0,
+    "cutoff_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 123
+  },
+  {
+    "repo": "vue",
+    "protocol": "B",
+    "split_index": 0,
+    "cutoff_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 146
+  },
+  {
+    "repo": "vue",
+    "protocol": "C",
+    "split_index": 0,
+    "cutoff_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 49
+  },
+  {
+    "repo": "vue",
+    "protocol": "D",
+    "split_index": 1,
+    "cutoff_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 90
+  },
+  {
+    "repo": "vue",
+    "protocol": "D",
+    "split_index": 2,
+    "cutoff_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 45
+  },
+  {
+    "repo": "vue",
+    "protocol": "D",
+    "split_index": 3,
+    "cutoff_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 62
+  },
+  {
+    "repo": "vue",
+    "protocol": "D",
+    "split_index": 4,
+    "cutoff_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "n_known_files_at_cutoff": 100,
+    "static_provenance": {
+      "graph_source": "AST_STATIC"
+    },
+    "eval_instances": 123
+  }
+]

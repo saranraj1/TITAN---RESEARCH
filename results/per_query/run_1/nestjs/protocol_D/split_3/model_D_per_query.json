@@ -1,0 +1,2998 @@
+[
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "9226a6f6134741976144b967585967f3823f755a",
+    "query_file": "packages/common/decorators/core/use-pipes.decorator.ts",
+    "ground_truth": [
+      "packages/common/test/decorators/use-pipes.decorator.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "9226a6f6134741976144b967585967f3823f755a",
+    "query_file": "packages/common/test/decorators/use-pipes.decorator.spec.ts",
+    "ground_truth": [
+      "packages/common/decorators/core/use-pipes.decorator.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "33515ed0576ed47bf7c9fe1cba85cf5b9bfe52de",
+    "query_file": "packages/common/pipes/file/file-type.validator.ts",
+    "ground_truth": [
+      "packages/common/test/pipes/file/file-type.validator.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "33515ed0576ed47bf7c9fe1cba85cf5b9bfe52de",
+    "query_file": "packages/common/test/pipes/file/file-type.validator.spec.ts",
+    "ground_truth": [
+      "packages/common/pipes/file/file-type.validator.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/_support/register-local-packages.ts",
+    "ground_truth": [
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/lazy-modules/src/eager.module.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/nest-application/get-url/e2e/express.spec.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/nest-application/get-url/e2e/fastify.spec.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/nest-application/get-url/e2e/utils.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/repl/e2e/repl-process.spec.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/scopes/e2e/transient-scope.spec.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/injector/injector.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "packages/core/test/injector/injector.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.07142857142857142,
+      "r10": 0.07142857142857142,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.22009176629808017
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/injector/module-ref.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1693,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/nest-factory.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "packages/core/index.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "packages/core/injector/injector.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.07142857142857142,
+      "r10": 0.07142857142857142,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.22009176629808017
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/test/injector/nested-transient-isolation.spec.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/testing/testing-injector.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/testing/testing-injector.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-module.builder.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/testing/testing-module.builder.ts",
+    "ground_truth": [
+      "integration/_support/register-local-packages.ts",
+      "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+      "integration/lazy-modules/src/eager.module.ts",
+      "integration/nest-application/get-url/e2e/express.spec.ts",
+      "integration/nest-application/get-url/e2e/fastify.spec.ts",
+      "integration/nest-application/get-url/e2e/utils.ts",
+      "integration/repl/e2e/repl-process.spec.ts",
+      "integration/scopes/e2e/transient-scope.spec.ts",
+      "packages/core/injector/injector.ts",
+      "packages/core/injector/module-ref.ts",
+      "packages/core/nest-factory.ts",
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/injector/nested-transient-isolation.spec.ts",
+      "packages/testing/testing-injector.ts"
+    ],
+    "n_ground_truth": 14,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d48f21d4a9c29340b20411c459c3d4cc340596da",
+    "query_file": "integration/injector/e2e/injector.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/injector.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d48f21d4a9c29340b20411c459c3d4cc340596da",
+    "query_file": "packages/core/injector/injector.ts",
+    "ground_truth": [
+      "integration/injector/e2e/injector.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/test/injector/injector.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/errors/exceptions/invalid-class-module.exception.ts",
+    "ground_truth": [
+      "packages/core/errors/messages.ts",
+      "packages/core/scanner.ts",
+      "packages/core/test/errors/test/messages.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/errors/messages.ts",
+    "ground_truth": [
+      "packages/core/errors/exceptions/invalid-class-module.exception.ts",
+      "packages/core/scanner.ts",
+      "packages/core/test/errors/test/messages.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "integration/injector/e2e/optional-factory-provider-dep.spec.ts",
+      "packages/core/test/errors/test/messages.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/scanner.ts",
+    "ground_truth": [
+      "packages/core/errors/exceptions/invalid-class-module.exception.ts",
+      "packages/core/errors/messages.ts",
+      "packages/core/test/errors/test/messages.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/test/errors/test/messages.spec.ts",
+    "ground_truth": [
+      "packages/core/errors/exceptions/invalid-class-module.exception.ts",
+      "packages/core/errors/messages.ts",
+      "packages/core/scanner.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "integration/injector/e2e/optional-factory-provider-dep.spec.ts",
+      "packages/core/errors/messages.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/errors/exceptions/invalid-module.exception.ts",
+    "ground_truth": [
+      "packages/core/errors/messages.ts",
+      "packages/core/scanner.ts",
+      "packages/core/test/errors/test/messages.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/errors/messages.ts",
+    "ground_truth": [
+      "packages/core/errors/exceptions/invalid-module.exception.ts",
+      "packages/core/scanner.ts",
+      "packages/core/test/errors/test/messages.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "integration/injector/e2e/optional-factory-provider-dep.spec.ts",
+      "packages/core/test/errors/test/messages.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/scanner.ts",
+    "ground_truth": [
+      "packages/core/errors/exceptions/invalid-module.exception.ts",
+      "packages/core/errors/messages.ts",
+      "packages/core/test/errors/test/messages.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/test/errors/test/messages.spec.ts",
+    "ground_truth": [
+      "packages/core/errors/exceptions/invalid-module.exception.ts",
+      "packages/core/errors/messages.ts",
+      "packages/core/scanner.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "integration/injector/e2e/optional-factory-provider-dep.spec.ts",
+      "packages/core/errors/messages.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "260b8ece26ad772e112c955e9d97ae973b866b3c",
+    "query_file": "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/injector.ts",
+      "packages/core/test/injector/injector.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "260b8ece26ad772e112c955e9d97ae973b866b3c",
+    "query_file": "packages/core/injector/injector.ts",
+    "ground_truth": [
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "packages/core/test/injector/injector.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/core/test/injector/injector.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "260b8ece26ad772e112c955e9d97ae973b866b3c",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "packages/core/injector/injector.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/core/injector/injector.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d956db4c104c22172c3466344b50c017267aca23",
+    "query_file": "packages/core/nest-application.ts",
+    "ground_truth": [
+      "packages/core/test/nest-application.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/nest-microservice.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d956db4c104c22172c3466344b50c017267aca23",
+    "query_file": "packages/core/test/nest-application.spec.ts",
+    "ground_truth": [
+      "packages/core/nest-application.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/injector/e2e/parallel-request-scoped-resolution.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/injector/e2e/scoped-instances.spec.ts",
+      "integration/microservices/e2e/math-grpc.spec.ts",
+      "integration/scopes/e2e/durable-providers.spec.ts",
+      "integration/scopes/e2e/request-modules-scope.spec.ts",
+      "integration/scopes/e2e/request-scope.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/parallel-request-scoped-resolution.spec.ts",
+      "integration/injector/e2e/scoped-instances.spec.ts",
+      "integration/microservices/e2e/math-grpc.spec.ts",
+      "integration/scopes/e2e/durable-providers.spec.ts",
+      "integration/scopes/e2e/request-modules-scope.spec.ts",
+      "integration/scopes/e2e/request-scope.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/injector/e2e/scoped-instances.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/parallel-request-scoped-resolution.spec.ts",
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/microservices/e2e/math-grpc.spec.ts",
+      "integration/scopes/e2e/durable-providers.spec.ts",
+      "integration/scopes/e2e/request-modules-scope.spec.ts",
+      "integration/scopes/e2e/request-scope.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/microservices/e2e/math-grpc.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/parallel-request-scoped-resolution.spec.ts",
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/injector/e2e/scoped-instances.spec.ts",
+      "integration/scopes/e2e/durable-providers.spec.ts",
+      "integration/scopes/e2e/request-modules-scope.spec.ts",
+      "integration/scopes/e2e/request-scope.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/scopes/e2e/durable-providers.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/parallel-request-scoped-resolution.spec.ts",
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/injector/e2e/scoped-instances.spec.ts",
+      "integration/microservices/e2e/math-grpc.spec.ts",
+      "integration/scopes/e2e/request-modules-scope.spec.ts",
+      "integration/scopes/e2e/request-scope.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/scopes/e2e/request-modules-scope.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/parallel-request-scoped-resolution.spec.ts",
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/injector/e2e/scoped-instances.spec.ts",
+      "integration/microservices/e2e/math-grpc.spec.ts",
+      "integration/scopes/e2e/durable-providers.spec.ts",
+      "integration/scopes/e2e/request-scope.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/scopes/e2e/request-scope.spec.ts",
+    "ground_truth": [
+      "integration/injector/e2e/parallel-request-scoped-resolution.spec.ts",
+      "integration/injector/e2e/request-scoped-factory-provider.spec.ts",
+      "integration/injector/e2e/scoped-instances.spec.ts",
+      "integration/microservices/e2e/math-grpc.spec.ts",
+      "integration/scopes/e2e/durable-providers.spec.ts",
+      "integration/scopes/e2e/request-modules-scope.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5de10dfb5d46057d9fde73b8f62e58783db0addb",
+    "query_file": "packages/core/injector/injector.ts",
+    "ground_truth": [
+      "packages/core/test/injector/injector.spec.ts",
+      "packages/core/test/nest-application-context.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/core/test/injector/injector.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5de10dfb5d46057d9fde73b8f62e58783db0addb",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/injector.ts",
+      "packages/core/test/nest-application-context.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/core/injector/injector.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5de10dfb5d46057d9fde73b8f62e58783db0addb",
+    "query_file": "packages/core/test/nest-application-context.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/injector.ts",
+      "packages/core/test/injector/injector.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "4c07009fce4bd4997bee50a4f5de1c7a312a5dfe",
+    "query_file": "packages/core/injector/instance-wrapper.ts",
+    "ground_truth": [
+      "packages/core/test/injector/instance-wrapper.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "4c07009fce4bd4997bee50a4f5de1c7a312a5dfe",
+    "query_file": "packages/core/test/injector/instance-wrapper.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/instance-wrapper.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "1b8c8b00f738c756e917bad6470b3f0b566c50b3",
+    "query_file": "packages/core/injector/instance-wrapper.ts",
+    "ground_truth": [
+      "packages/core/test/injector/instance-wrapper.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "1b8c8b00f738c756e917bad6470b3f0b566c50b3",
+    "query_file": "packages/core/test/injector/instance-wrapper.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/instance-wrapper.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "7b5ca835a6ea449476107595416c93cf775c5786",
+    "query_file": "packages/core/router/router-response-controller.ts",
+    "ground_truth": [
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "7b5ca835a6ea449476107595416c93cf775c5786",
+    "query_file": "packages/core/test/router/router-response-controller.spec.ts",
+    "ground_truth": [
+      "packages/core/router/router-response-controller.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "134f6ab4a77133001cb406a707b0f04ca4c91540",
+    "query_file": "packages/microservices/client/client-redis.ts",
+    "ground_truth": [
+      "packages/microservices/test/client/client-redis.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/test/client/client-redis.spec.ts",
+      "packages/microservices/server/server-redis.ts",
+      "packages/microservices/test/server/server-redis.spec.ts",
+      "packages/microservices/external/redis.interface.ts",
+      "sample/02-gateways/src/adapters/redis-io.adapter.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "134f6ab4a77133001cb406a707b0f04ca4c91540",
+    "query_file": "packages/microservices/test/client/client-redis.spec.ts",
+    "ground_truth": [
+      "packages/microservices/client/client-redis.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/microservices/client/client-redis.ts",
+      "packages/microservices/test/server/server-redis.spec.ts",
+      "packages/microservices/server/server-redis.ts",
+      "packages/microservices/external/redis.interface.ts",
+      "sample/02-gateways/src/adapters/redis-io.adapter.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/test/router/router-execution-context.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.5,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7526136409516659
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/test/router/router-execution-context.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.5,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7526136409516659
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "integration/nest-application/sse/e2e/utils.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/test/router/router-execution-context.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/test/router/router-execution-context.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.5,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7526136409516659
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "packages/core/helpers/handler-metadata-storage.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/test/router/router-execution-context.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts",
+      "integration/cors/src/app.module.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "packages/core/router/router-execution-context.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/test/router/router-execution-context.spec.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.5,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7526136409516659
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "packages/core/test/router/router-execution-context.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/helpers/handler-metadata-storage.ts",
+      "packages/core/router/router-execution-context.ts"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.8687949224876582,
+      "ndcg10": 0.7751482523375255
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "149229c1b484133e5e53f345926eb434a52786c7",
+    "query_file": "integration/hello-world/e2e/middleware-fastify.spec.ts",
+    "ground_truth": [
+      "packages/platform-fastify/adapters/fastify-adapter.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/platform-fastify/adapters/fastify-adapter.ts",
+      "packages/core/middleware/middleware-module.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts"
+    ],
+    "n_predictions": 1693,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "149229c1b484133e5e53f345926eb434a52786c7",
+    "query_file": "packages/platform-fastify/adapters/fastify-adapter.ts",
+    "ground_truth": [
+      "integration/hello-world/e2e/middleware-fastify.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/hello-world/e2e/middleware-fastify.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1693,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "packages/core/router/router-response-controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8318724637288826,
+      "ndcg10": 0.9619991470595832
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "packages/core/test/router/router-response-controller.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9828920819566879,
+      "ndcg10": 0.9828920819566879
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.8122682216087223
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.8122682216087223
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "integration/nest-application/sse/e2e/utils.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.8122682216087223
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "packages/core/router/router-response-controller.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/test/router/router-response-controller.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/router-response-controller.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.8357799744028239
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "packages/core/test/router/router-response-controller.spec.ts",
+    "ground_truth": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/e2e/utils.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-response-controller.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "integration/nest-application/sse/e2e/express.spec.ts",
+      "integration/nest-application/sse/e2e/fastify.spec.ts",
+      "integration/nest-application/sse/src/app.controller.ts",
+      "packages/core/router/router-execution-context.ts",
+      "packages/core/router/router-response-controller.ts",
+      "packages/core/router/sse-stream.ts",
+      "packages/core/test/router/router-execution-context.spec.ts",
+      "packages/core/test/router/sse-stream.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.8,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.8539316501572937
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "eccf5b2547103cb6e87d275746a354fa5cdf165b",
+    "query_file": "packages/core/injector/injector.ts",
+    "ground_truth": [
+      "packages/core/test/injector/injector.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/test/injector/injector.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "eccf5b2547103cb6e87d275746a354fa5cdf165b",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "ground_truth": [
+      "packages/core/injector/injector.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/core/injector/injector.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1692,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2f286d82b3f1acc4718174d27ce9396c21fde136",
+    "query_file": "integration/hello-world/e2e/middleware-fastify.spec.ts",
+    "ground_truth": [
+      "packages/platform-fastify/adapters/fastify-adapter.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/platform-fastify/adapters/fastify-adapter.ts",
+      "packages/core/middleware/middleware-module.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts"
+    ],
+    "n_predictions": 1693,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "train_cutoff_ts": 1778053884,
+    "test_commit_sha": "2f286d82b3f1acc4718174d27ce9396c21fde136",
+    "query_file": "packages/platform-fastify/adapters/fastify-adapter.ts",
+    "ground_truth": [
+      "integration/hello-world/e2e/middleware-fastify.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "integration/hello-world/e2e/middleware-fastify.spec.ts",
+      "eslint.config.mjs",
+      "gulpfile.js",
+      "hooks/mocha-init-hook.ts",
+      "integration/auto-mock/src/bar.service.ts",
+      "integration/auto-mock/src/foo.service.ts",
+      "integration/auto-mock/test/bar.service.spec.ts",
+      "integration/cors/e2e/express.spec.ts",
+      "integration/cors/e2e/fastify.spec.ts",
+      "integration/cors/src/app.controller.ts"
+    ],
+    "n_predictions": 1693,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

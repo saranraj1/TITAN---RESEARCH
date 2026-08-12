@@ -245,7 +245,7 @@ def run_full_experiment() -> dict:
 
     # 5. Build Aggregates & Statistics
     print("\n--- BUILDING AGGREGATES & STATISTICAL TESTS ---")
-    from scratch.build_aggregate import aggregate_per_query
+    from research.run_metrics import aggregate_per_query
     all_rows = defaultdict(list)
     for mid in RESEARCH_MODELS:
         for p in sorted((PER_QUERY_DIR / "run_1").rglob(f"model_{mid}_per_query.json")):
@@ -287,6 +287,8 @@ def run_full_experiment() -> dict:
     stat_report = {}
     for mk in METRIC_KEYS:
         diffs = diffs_by_metric[mk]
+        g_mean = sum(g_map[k]["metrics"][mk] for k in common_keys) / len(common_keys) if common_keys else 0.0
+        a_mean = sum(a_map[k]["metrics"][mk] for k in common_keys) / len(common_keys) if common_keys else 0.0
         m_diff, ci_lo, ci_hi = bootstrap_ci(diffs)
         p_val = wilcoxon_signed_rank(diffs)
         raw_p_values.append(p_val if not math.isnan(p_val) else 1.0)

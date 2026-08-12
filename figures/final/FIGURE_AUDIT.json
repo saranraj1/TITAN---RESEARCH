@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "numerical_drift": 0.0,
+  "figures_verified_count": 5,
+  "f06_omitted_verified": true,
+  "provenance_sha256": "a00fc9baad96d2434bd5103d3a36e762696a0298d3112041ad08e31f8b520d92",
+  "timestamp": "2026-08-12T07:47:28Z"
+}

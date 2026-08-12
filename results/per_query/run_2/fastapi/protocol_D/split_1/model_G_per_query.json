@@ -1,0 +1,396 @@
+[
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "8e1d774cef03ab9e2552c26e850cbfc0c63974c3",
+    "query_file": "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+    "ground_truth": [
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "8e1d774cef03ab9e2552c26e850cbfc0c63974c3",
+    "query_file": "fastapi/applications.py",
+    "ground_truth": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.3,
+      "r5": 0.0,
+      "r10": 0.6,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.30712981332153244
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "8e1d774cef03ab9e2552c26e850cbfc0c63974c3",
+    "query_file": "fastapi/openapi/utils.py",
+    "ground_truth": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_dependency_models.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.6,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.9121559825872436
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "8e1d774cef03ab9e2552c26e850cbfc0c63974c3",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/dependencies/models.py"
+    ],
+    "n_predictions": 20,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.4,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2090905274901754
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "8e1d774cef03ab9e2552c26e850cbfc0c63974c3",
+    "query_file": "tests/test_custom_route_class.py",
+    "ground_truth": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "8e1d774cef03ab9e2552c26e850cbfc0c63974c3",
+    "query_file": "tests/test_router_include_context.py",
+    "ground_truth": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "d8aad201eba558b20419a832e51a026b0e6ede0e",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/dependencies/models.py"
+    ],
+    "n_predictions": 20,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0625,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "d8aad201eba558b20419a832e51a026b0e6ede0e",
+    "query_file": "tests/test_router_include_context.py",
+    "ground_truth": [
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "6ac122071d2c9e6add587e1271eb010dd6acbed0",
+    "query_file": "fastapi/openapi/utils.py",
+    "ground_truth": [
+      "fastapi/routing.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_dependency_models.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.23719771276929622,
+      "ndcg10": 0.430624116386567
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "6ac122071d2c9e6add587e1271eb010dd6acbed0",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "fastapi/openapi/utils.py",
+      "tests/test_router_include_context.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/dependencies/models.py"
+    ],
+    "n_predictions": 20,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1780569487,
+    "test_commit_sha": "6ac122071d2c9e6add587e1271eb010dd6acbed0",
+    "query_file": "tests/test_router_include_context.py",
+    "ground_truth": [
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5706417189553201,
+      "ndcg10": 0.5706417189553201
+    }
+  }
+]

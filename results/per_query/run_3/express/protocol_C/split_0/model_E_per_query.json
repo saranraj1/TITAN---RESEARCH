@@ -1,0 +1,1817 @@
+[
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "f9954dd317a1b534e62a5ae3aa7f52f3582b8881",
+    "query_file": "test/app.router.js",
+    "ground_truth": [
+      "test/res.format.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "test/Router.js",
+      "test/res.send.js",
+      "test/app.param.js",
+      "test/app.use.js",
+      "lib/application.js",
+      "test/app.options.js",
+      "test/res.cookie.js",
+      "test/res.download.js",
+      "test/res.format.js",
+      "examples/downloads/index.js"
+    ],
+    "n_predictions": 54,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "f9954dd317a1b534e62a5ae3aa7f52f3582b8881",
+    "query_file": "test/res.format.js",
+    "ground_truth": [
+      "test/app.router.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/app.router.js",
+      "test/Router.js",
+      "test/app.param.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/res.vary.js",
+      "examples/auth/index.js",
+      "examples/cookies/index.js",
+      "examples/error-pages/index.js"
+    ],
+    "n_predictions": 35,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.json.js",
+    "ground_truth": [
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.raw.js",
+    "ground_truth": [
+      "test/express.json.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "test/express.json.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.text.js",
+    "ground_truth": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.urlencoded.js",
+    "ground_truth": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/res.download.js",
+      "test/res.sendFile.js"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 16,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.5,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/res.download.js",
+    "ground_truth": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.sendFile.js"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "test/res.sendFile.js",
+      "test/res.send.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/app.router.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/express.static.js"
+    ],
+    "n_predictions": 28,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.5,
+      "r5": 0.2,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.7821154372211577
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/res.sendFile.js",
+    "ground_truth": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/support/utils.js",
+      "test/Route.js"
+    ],
+    "n_predictions": 43,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.5,
+      "r5": 0.4,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.34519134224686937,
+      "ndcg10": 0.6860491790714993
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "lib/response.js",
+    "ground_truth": [
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "lib/utils.js",
+      "test/res.location.js",
+      "test/res.jsonp.js",
+      "test/res.redirect.js",
+      "lib/application.js",
+      "test/res.attachment.js",
+      "test/res.json.js",
+      "test/utils.js"
+    ],
+    "n_predictions": 39,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.25,
+      "r10": 0.4166666666666667,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.6020521034564038
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "lib/utils.js",
+    "ground_truth": [
+      "lib/response.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/utils.js",
+      "test/res.send.js",
+      "lib/application.js",
+      "test/res.attachment.js",
+      "lib/request.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/express.js",
+      "lib/view.js"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.6,
+      "r5": 0.3333333333333333,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.6969383549984332
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.json.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 1.0,
+      "r5": 0.4166666666666667,
+      "r10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.raw.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/express.json.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 1.0,
+      "r5": 0.4166666666666667,
+      "r10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.static.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/support/utils.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 1.0,
+      "r5": 0.4166666666666667,
+      "r10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.text.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 1.0,
+      "r5": 0.4166666666666667,
+      "r10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.urlencoded.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.static.js",
+      "test/res.attachment.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 16,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 1.0,
+      "r5": 0.4166666666666667,
+      "r10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.attachment.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/res.send.js",
+      "test/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 1.0,
+      "r5": 0.4166666666666667,
+      "r10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.download.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/res.sendFile.js",
+      "test/res.send.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/app.router.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/express.static.js"
+    ],
+    "n_predictions": 28,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.9,
+      "r5": 0.3333333333333333,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 0.8687949224876582,
+      "ndcg10": 0.914856882358379
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.send.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/utils.js",
+      "lib/utils.js",
+      "test/app.router.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/res.download.js",
+      "test/res.attachment.js",
+      "test/Route.js",
+      "test/app.locals.js"
+    ],
+    "n_predictions": 43,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.7,
+      "r5": 0.3333333333333333,
+      "r10": 0.5833333333333334,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.7753366239771086
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.sendFile.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/support/utils.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/support/utils.js",
+      "test/Route.js"
+    ],
+    "n_predictions": 43,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.9,
+      "r5": 0.4166666666666667,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 0.9363792118010483
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/support/utils.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "test/res.send.js",
+      "test/express.static.js",
+      "test/res.sendFile.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/app.router.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js"
+    ],
+    "n_predictions": 21,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 0.9,
+      "r5": 0.4166666666666667,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 0.9216017310213247
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/utils.js",
+    "ground_truth": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.attachment.js",
+      "test/res.download.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js"
+    ],
+    "n_ground_truth": 12,
+    "predictions_top10": [
+      "lib/utils.js",
+      "test/res.send.js",
+      "lib/response.js",
+      "test/res.attachment.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js"
+    ],
+    "n_predictions": 24,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 1.0,
+      "p10": 1.0,
+      "r5": 0.4166666666666667,
+      "r10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "89f198c6a50ab0cb65b741767791dd1b647e3b2c",
+    "query_file": "lib/request.js",
+    "ground_truth": [
+      "test/req.protocol.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/express.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/req.fresh.js",
+      "index.js",
+      "lib/application.js",
+      "lib/view.js",
+      "test/req.host.js",
+      "test/req.stale.js",
+      "test/req.get.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "89f198c6a50ab0cb65b741767791dd1b647e3b2c",
+    "query_file": "test/req.protocol.js",
+    "ground_truth": [
+      "lib/request.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/request.js",
+      "test/req.secure.js"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "2f64f68c37c64ae333e41ff38032d21860f22255",
+    "query_file": "lib/utils.js",
+    "ground_truth": [
+      "test/req.query.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/utils.js",
+      "test/res.send.js",
+      "lib/application.js",
+      "test/res.attachment.js",
+      "lib/request.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/express.js",
+      "lib/view.js"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.038461538461538464,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "2f64f68c37c64ae333e41ff38032d21860f22255",
+    "query_file": "test/req.query.js",
+    "ground_truth": [
+      "lib/utils.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "test/app.router.js",
+      "lib/application.js",
+      "lib/utils.js",
+      "test/app.engine.js",
+      "test/app.js",
+      "test/app.locals.js",
+      "test/app.param.js",
+      "test/app.render.js",
+      "test/app.routes.error.js",
+      "test/app.use.js"
+    ],
+    "n_predictions": 18,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "697547cde621d8b0a47b4fff6e98b29337f8c980",
+    "query_file": "lib/utils.js",
+    "ground_truth": [
+      "test/req.query.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/utils.js",
+      "test/res.send.js",
+      "lib/application.js",
+      "test/res.attachment.js",
+      "lib/request.js",
+      "test/res.download.js",
+      "test/res.sendFile.js",
+      "lib/express.js",
+      "lib/view.js"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.038461538461538464,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "697547cde621d8b0a47b4fff6e98b29337f8c980",
+    "query_file": "test/req.query.js",
+    "ground_truth": [
+      "lib/utils.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "test/app.router.js",
+      "lib/application.js",
+      "lib/utils.js",
+      "test/app.engine.js",
+      "test/app.js",
+      "test/app.locals.js",
+      "test/app.param.js",
+      "test/app.render.js",
+      "test/app.routes.error.js",
+      "test/app.use.js"
+    ],
+    "n_predictions": 18,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "6cd404eb28ff861180f435b3015f8d0c8c0b44d4",
+    "query_file": "lib/request.js",
+    "ground_truth": [
+      "test/req.acceptsCharsets.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/express.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/req.fresh.js",
+      "index.js",
+      "lib/application.js",
+      "lib/view.js",
+      "test/req.host.js",
+      "test/req.stale.js",
+      "test/req.get.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "6cd404eb28ff861180f435b3015f8d0c8c0b44d4",
+    "query_file": "test/req.acceptsCharsets.js",
+    "ground_truth": [
+      "lib/request.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "test/app.router.js",
+      "test/req.acceptsEncodings.js",
+      "test/req.query.js",
+      "test/res.download.js"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "9a3f7ff4120d7920a2d13809ff5ae78648c8a3d6",
+    "query_file": "lib/response.js",
+    "ground_truth": [
+      "test/res.redirect.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "lib/utils.js",
+      "test/res.location.js",
+      "test/res.jsonp.js",
+      "test/res.redirect.js",
+      "lib/application.js",
+      "test/res.attachment.js",
+      "test/res.json.js",
+      "test/utils.js"
+    ],
+    "n_predictions": 39,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "9a3f7ff4120d7920a2d13809ff5ae78648c8a3d6",
+    "query_file": "test/res.redirect.js",
+    "ground_truth": [
+      "lib/response.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/res.location.js",
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "test/acceptance/cookies.js",
+      "test/acceptance/downloads.js",
+      "test/app.router.js",
+      "test/middleware.basic.js",
+      "test/res.download.js",
+      "test/res.jsonp.js"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "c9ecf7b658388ccaa2b8470aabad92aabde458a2",
+    "query_file": "lib/application.js",
+    "ground_truth": [
+      "test/app.render.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/express.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/Router.js",
+      "test/app.router.js",
+      "test/app.use.js",
+      "lib/request.js",
+      "lib/view.js",
+      "test/app.listen.js",
+      "test/app.options.js"
+    ],
+    "n_predictions": 21,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0625,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "c9ecf7b658388ccaa2b8470aabad92aabde458a2",
+    "query_file": "test/app.render.js",
+    "ground_truth": [
+      "lib/application.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "test/res.render.js",
+      "test/app.engine.js",
+      "test/app.js",
+      "test/app.param.js",
+      "test/app.routes.error.js",
+      "test/req.xhr.js",
+      "test/res.sendFile.js",
+      "test/support/tmpl.js",
+      "lib/application.js",
+      "lib/view.js"
+    ],
+    "n_predictions": 23,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "9c85a25c02e83ad16e1561d02c8ede652f0ef15b",
+    "query_file": "test/res.jsonp.js",
+    "ground_truth": [
+      "test/res.location.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/res.json.js",
+      "examples/auth/index.js",
+      "examples/cookies/index.js",
+      "examples/error-pages/index.js",
+      "examples/error/index.js",
+      "examples/route-map/index.js",
+      "examples/route-middleware/index.js",
+      "examples/search/public/client.js",
+      "examples/view-locals/index.js"
+    ],
+    "n_predictions": 24,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05263157894736842,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "9c85a25c02e83ad16e1561d02c8ede652f0ef15b",
+    "query_file": "test/res.location.js",
+    "ground_truth": [
+      "test/res.jsonp.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/res.redirect.js",
+      "examples/auth/index.js",
+      "examples/cookies/index.js",
+      "examples/route-separation/user.js",
+      "test/acceptance/cookies.js",
+      "test/acceptance/downloads.js",
+      "test/middleware.basic.js",
+      "test/res.jsonp.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "6c4249feec8ab40631817c8e7001baf2ed022224",
+    "query_file": "examples/auth/index.js",
+    "ground_truth": [
+      "examples/ejs/index.js",
+      "examples/route-middleware/index.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "examples/cookies/index.js",
+      "examples/error-pages/index.js",
+      "examples/mvc/index.js",
+      "examples/route-separation/index.js",
+      "examples/downloads/index.js",
+      "examples/ejs/index.js",
+      "examples/error/index.js",
+      "examples/markdown/index.js",
+      "examples/mvc/lib/boot.js",
+      "examples/route-map/index.js"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.21840743681816419
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "6c4249feec8ab40631817c8e7001baf2ed022224",
+    "query_file": "examples/ejs/index.js",
+    "ground_truth": [
+      "examples/auth/index.js",
+      "examples/route-middleware/index.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "examples/auth/index.js",
+      "examples/downloads/index.js",
+      "examples/error-pages/index.js",
+      "examples/markdown/index.js",
+      "examples/mvc/index.js",
+      "examples/mvc/lib/boot.js",
+      "examples/route-separation/index.js",
+      "examples/search/index.js"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "6c4249feec8ab40631817c8e7001baf2ed022224",
+    "query_file": "examples/route-middleware/index.js",
+    "ground_truth": [
+      "examples/auth/index.js",
+      "examples/ejs/index.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "examples/auth/index.js",
+      "examples/cookies/index.js",
+      "examples/error-pages/index.js",
+      "examples/error/index.js",
+      "examples/params/index.js",
+      "examples/resource/index.js",
+      "examples/route-map/index.js",
+      "examples/search/public/client.js",
+      "examples/view-locals/index.js",
+      "examples/web-service/index.js"
+    ],
+    "n_predictions": 18,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "lib/response.js",
+    "ground_truth": [
+      "test/acceptance/downloads.js",
+      "test/res.attachment.js",
+      "test/res.download.js"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "lib/utils.js",
+      "test/res.location.js",
+      "test/res.jsonp.js",
+      "test/res.redirect.js",
+      "lib/application.js",
+      "test/res.attachment.js",
+      "test/res.json.js",
+      "test/utils.js"
+    ],
+    "n_predictions": 39,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.1480409554829326
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "test/acceptance/downloads.js",
+    "ground_truth": [
+      "lib/response.js",
+      "test/res.attachment.js",
+      "test/res.download.js"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "examples/downloads/index.js",
+      "test/acceptance/cookies.js",
+      "test/acceptance/auth.js",
+      "test/acceptance/params.js",
+      "test/acceptance/resource.js",
+      "test/middleware.basic.js",
+      "test/res.jsonp.js",
+      "test/res.location.js",
+      "test/res.redirect.js",
+      "test/res.send.js"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "test/res.attachment.js",
+    "ground_truth": [
+      "lib/response.js",
+      "test/acceptance/downloads.js",
+      "test/res.download.js"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "lib/response.js",
+      "lib/utils.js",
+      "test/res.send.js",
+      "test/utils.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.static.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/res.download.js"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.6049306994552042
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "test/res.download.js",
+    "ground_truth": [
+      "lib/response.js",
+      "test/acceptance/downloads.js",
+      "test/res.attachment.js"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "test/res.sendFile.js",
+      "test/res.send.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/app.router.js",
+      "test/express.json.js",
+      "test/express.raw.js",
+      "test/express.text.js",
+      "test/express.urlencoded.js",
+      "test/express.static.js"
+    ],
+    "n_predictions": 28,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.23463936301137822,
+      "ndcg10": 0.23463936301137822
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "18e5985b8a9d5e8423db0a9121f22bdaecd5b120",
+    "query_file": "lib/response.js",
+    "ground_truth": [
+      "test/res.send.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "test/res.send.js",
+      "test/res.sendFile.js",
+      "lib/utils.js",
+      "test/res.location.js",
+      "test/res.jsonp.js",
+      "test/res.redirect.js",
+      "lib/application.js",
+      "test/res.attachment.js",
+      "test/res.json.js",
+      "test/utils.js"
+    ],
+    "n_predictions": 39,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "18e5985b8a9d5e8423db0a9121f22bdaecd5b120",
+    "query_file": "test/res.send.js",
+    "ground_truth": [
+      "lib/response.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/response.js",
+      "test/utils.js",
+      "lib/utils.js",
+      "test/app.router.js",
+      "test/res.sendFile.js",
+      "test/support/utils.js",
+      "test/res.download.js",
+      "test/res.attachment.js",
+      "test/Route.js",
+      "test/app.locals.js"
+    ],
+    "n_predictions": 43,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "ae6dd37680e3a00618d6c8a3e522f0ee4eeba1a4",
+    "query_file": "lib/request.js",
+    "ground_truth": [
+      "test/req.fresh.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/express.js",
+      "lib/response.js",
+      "lib/utils.js",
+      "test/req.fresh.js",
+      "index.js",
+      "lib/application.js",
+      "lib/view.js",
+      "test/req.host.js",
+      "test/req.stale.js",
+      "test/req.get.js"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1742165097,
+    "test_commit_sha": "ae6dd37680e3a00618d6c8a3e522f0ee4eeba1a4",
+    "query_file": "test/req.fresh.js",
+    "ground_truth": [
+      "lib/request.js"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "lib/request.js",
+      "test/req.stale.js",
+      "test/res.format.js",
+      "test/res.get.js",
+      "test/res.links.js",
+      "test/res.set.js",
+      "test/res.vary.js"
+    ],
+    "n_predictions": 7,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

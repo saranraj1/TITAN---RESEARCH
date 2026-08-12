@@ -1,0 +1,1440 @@
+[
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "23e4a10434cf61438c4508d94404680bdcd8bf59",
+    "query_file": "fastapi/dependencies/utils.py",
+    "ground_truth": [
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "fastapi/dependencies/models.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_query_cookie_header_model_extra_params.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py"
+    ],
+    "n_predictions": 1120,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "23e4a10434cf61438c4508d94404680bdcd8bf59",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "fastapi/openapi/utils.py",
+      "tests/test_frontend.py",
+      "tests/test_router_include_context.py",
+      "fastapi/applications.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js"
+    ],
+    "n_predictions": 1129,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "3d3c6913e8967cc99168ecdaa7fefccf2e9cefc0",
+    "query_file": "tests/benchmarks/test_openapi.py",
+    "ground_truth": [
+      "tests/benchmarks/utils.py",
+      "tests/memory_benchmarks/test_openapi.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "3d3c6913e8967cc99168ecdaa7fefccf2e9cefc0",
+    "query_file": "tests/benchmarks/utils.py",
+    "ground_truth": [
+      "tests/benchmarks/test_openapi.py",
+      "tests/memory_benchmarks/test_openapi.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "3d3c6913e8967cc99168ecdaa7fefccf2e9cefc0",
+    "query_file": "tests/memory_benchmarks/test_openapi.py",
+    "ground_truth": [
+      "tests/benchmarks/test_openapi.py",
+      "tests/benchmarks/utils.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "7bcb78d10d818b05791a34b41d6e84f0e8871013",
+    "query_file": "fastapi/dependencies/models.py",
+    "ground_truth": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/openapi/utils.py",
+      "tests/test_dependency_models.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_dependency_models.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py"
+    ],
+    "n_predictions": 1120,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9674679834891693,
+      "ndcg10": 0.9674679834891693
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "7bcb78d10d818b05791a34b41d6e84f0e8871013",
+    "query_file": "fastapi/dependencies/utils.py",
+    "ground_truth": [
+      "fastapi/dependencies/models.py",
+      "fastapi/openapi/utils.py",
+      "tests/test_dependency_models.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "fastapi/dependencies/models.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py",
+      "tests/test_query_cookie_header_model_extra_params.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py"
+    ],
+    "n_predictions": 1120,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "7bcb78d10d818b05791a34b41d6e84f0e8871013",
+    "query_file": "fastapi/openapi/utils.py",
+    "ground_truth": [
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_dependency_models.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "fastapi/routing.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js"
+    ],
+    "n_predictions": 1121,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.25,
+      "ndcg5": 0.38364913903790027,
+      "ndcg10": 0.38364913903790027
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "7bcb78d10d818b05791a34b41d6e84f0e8871013",
+    "query_file": "tests/test_dependency_models.py",
+    "ground_truth": [
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/openapi/utils.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "ad03e117c0010a563067740c97cb7ab011cb5174",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "tests/test_sse.py",
+      "tests/test_stream_bare_type.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "fastapi/openapi/utils.py",
+      "tests/test_frontend.py",
+      "tests/test_router_include_context.py",
+      "fastapi/applications.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js"
+    ],
+    "n_predictions": 1129,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "ad03e117c0010a563067740c97cb7ab011cb5174",
+    "query_file": "tests/test_sse.py",
+    "ground_truth": [
+      "fastapi/routing.py",
+      "tests/test_stream_bare_type.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "fastapi/sse.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "ad03e117c0010a563067740c97cb7ab011cb5174",
+    "query_file": "tests/test_stream_bare_type.py",
+    "ground_truth": [
+      "fastapi/routing.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py",
+      "docs_src/additional_responses/tutorial003_py310.py",
+      "docs_src/additional_responses/tutorial004_py310.py",
+      "docs_src/additional_status_codes/__init__.py",
+      "docs_src/additional_status_codes/tutorial001_an_py310.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "aadfcce76380ab169fe172d5cda21722e53c4924",
+    "query_file": "fastapi/encoders.py",
+    "ground_truth": [
+      "tests/test_jsonable_encoder.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py",
+      "docs_src/additional_responses/tutorial003_py310.py",
+      "docs_src/additional_responses/tutorial004_py310.py",
+      "docs_src/additional_status_codes/__init__.py",
+      "docs_src/additional_status_codes/tutorial001_an_py310.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "aadfcce76380ab169fe172d5cda21722e53c4924",
+    "query_file": "tests/test_jsonable_encoder.py",
+    "ground_truth": [
+      "fastapi/encoders.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "65e42bd5eca657daf97c6762b9632e7c2cb3317a",
+    "query_file": "fastapi/_compat/shared.py",
+    "ground_truth": [
+      "tests/test_nested_annotated_in_sequence.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py",
+      "docs_src/additional_responses/tutorial003_py310.py",
+      "docs_src/additional_responses/tutorial004_py310.py",
+      "docs_src/additional_status_codes/__init__.py",
+      "docs_src/additional_status_codes/tutorial001_an_py310.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "65e42bd5eca657daf97c6762b9632e7c2cb3317a",
+    "query_file": "tests/test_nested_annotated_in_sequence.py",
+    "ground_truth": [
+      "fastapi/_compat/shared.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "d6537f774b0e80e376e2cf4e0fa998a38c6d0c09",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "tests/test_skip_defaults.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "fastapi/openapi/utils.py",
+      "tests/test_frontend.py",
+      "tests/test_router_include_context.py",
+      "fastapi/applications.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js"
+    ],
+    "n_predictions": 1129,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "d6537f774b0e80e376e2cf4e0fa998a38c6d0c09",
+    "query_file": "tests/test_skip_defaults.py",
+    "ground_truth": [
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "0f3e7bd682a81488919227f2b5f1f7de1718ecdd",
+    "query_file": "fastapi/sse.py",
+    "ground_truth": [
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/test_sse.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py",
+      "docs_src/additional_responses/tutorial003_py310.py",
+      "docs_src/additional_responses/tutorial004_py310.py",
+      "docs_src/additional_status_codes/__init__.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "0f3e7bd682a81488919227f2b5f1f7de1718ecdd",
+    "query_file": "tests/test_sse.py",
+    "ground_truth": [
+      "fastapi/sse.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "fastapi/sse.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "e92a0dc3ce5ecbebb8655dbe5465cb61d48f9fc0",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "tests/test_stream_status_code.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "fastapi/openapi/utils.py",
+      "tests/test_frontend.py",
+      "tests/test_router_include_context.py",
+      "fastapi/applications.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js"
+    ],
+    "n_predictions": 1129,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "e92a0dc3ce5ecbebb8655dbe5465cb61d48f9fc0",
+    "query_file": "tests/test_stream_status_code.py",
+    "ground_truth": [
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "5429fed84e84e32672c25a953eca3429b841ce90",
+    "query_file": "fastapi/applications.py",
+    "ground_truth": [
+      "fastapi/routing.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "fastapi/routing.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/openapi/utils.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py"
+    ],
+    "n_predictions": 1128,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "5429fed84e84e32672c25a953eca3429b841ce90",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "fastapi/applications.py",
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "fastapi/openapi/utils.py",
+      "tests/test_frontend.py",
+      "tests/test_router_include_context.py",
+      "fastapi/applications.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js"
+    ],
+    "n_predictions": 1129,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6509209298071326,
+      "ndcg10": 0.6509209298071326
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "5429fed84e84e32672c25a953eca3429b841ce90",
+    "query_file": "tests/test_frontend.py",
+    "ground_truth": [
+      "fastapi/applications.py",
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "fastapi/routing.py",
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.7977228895450266
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "d62354434b2e508fe89024213b220ca8e67dea5e",
+    "query_file": "fastapi/routing.py",
+    "ground_truth": [
+      "tests/test_frontend.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "fastapi/openapi/utils.py",
+      "tests/test_frontend.py",
+      "tests/test_router_include_context.py",
+      "fastapi/applications.py",
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "tests/test_custom_route_class.py",
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js"
+    ],
+    "n_predictions": 1129,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "d62354434b2e508fe89024213b220ca8e67dea5e",
+    "query_file": "tests/test_frontend.py",
+    "ground_truth": [
+      "fastapi/routing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "fastapi/routing.py",
+      "docs_src/frontend/__init__.py",
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "fastapi/security/api_key.py",
+    "ground_truth": [
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "docs/en/docs/js/custom.js",
+      "docs/en/docs/js/init_kapa_widget.js",
+      "docs/en/docs/js/termynal.js",
+      "docs_src/additional_responses/__init__.py",
+      "docs_src/additional_responses/tutorial001_py310.py",
+      "docs_src/additional_responses/tutorial002_py310.py",
+      "docs_src/additional_responses/tutorial003_py310.py",
+      "docs_src/additional_responses/tutorial004_py310.py",
+      "docs_src/additional_status_codes/__init__.py",
+      "docs_src/additional_status_codes/tutorial001_an_py310.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "scripts/deploy_docs_status.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py",
+      "tests/test_default_response_class.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.4444444444444444,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.39340432753771515
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "scripts/label_approved.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py",
+      "tests/test_default_response_class.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.4444444444444444,
+      "mrr": 1.0,
+      "ndcg5": 0.6164336326286644,
+      "ndcg10": 0.5109271022449579
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "scripts/notify_translations.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py",
+      "tests/test_default_response_class.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.4444444444444444,
+      "mrr": 1.0,
+      "ndcg5": 0.6164336326286644,
+      "ndcg10": 0.5109271022449579
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "scripts/sponsors.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py",
+      "tests/test_default_response_class.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.4444444444444444,
+      "mrr": 1.0,
+      "ndcg5": 0.6164336326286644,
+      "ndcg10": 0.5109271022449579
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "scripts/topic_repos.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py",
+      "tests/test_default_response_class.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.4444444444444444,
+      "mrr": 1.0,
+      "ndcg5": 0.6164336326286644,
+      "ndcg10": 0.5109271022449579
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "tests/test_jsonable_encoder.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 1.0,
+      "ndcg5": 0.6164336326286644,
+      "ndcg10": 0.589275618716453
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "tests/test_serialize_response_model.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_skip_defaults.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 1.0,
+      "ndcg5": 0.6164336326286644,
+      "ndcg10": 0.589275618716453
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "tests/test_skip_defaults.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_sse.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 1.0,
+      "ndcg5": 0.6164336326286644,
+      "ndcg10": 0.589275618716453
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "84fc3860b7cd24ff661840acc0f2112579d92b42",
+    "query_file": "tests/test_sse.py",
+    "ground_truth": [
+      "fastapi/security/api_key.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_jsonable_encoder.py",
+      "tests/test_serialize_response_model.py",
+      "tests/test_skip_defaults.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "fastapi/sse.py",
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.5,
+      "r5": 0.2222222222222222,
+      "r10": 0.5555555555555556,
+      "mrr": 0.5,
+      "ndcg5": 0.34519134224686937,
+      "ndcg10": 0.475447306944891
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "591a4f819ca264314f4c8044c15c1f935d93708d",
+    "query_file": "scripts/sponsors.py",
+    "ground_truth": [
+      "scripts/topic_repos.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/topic_repos.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py",
+      "tests/test_default_response_class.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 4,
+    "train_cutoff_ts": 1785166567,
+    "test_commit_sha": "591a4f819ca264314f4c8044c15c1f935d93708d",
+    "query_file": "scripts/topic_repos.py",
+    "ground_truth": [
+      "scripts/sponsors.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "scripts/deploy_docs_status.py",
+      "scripts/doc_parsing_utils.py",
+      "scripts/docs.py",
+      "scripts/label_approved.py",
+      "scripts/notify_translations.py",
+      "scripts/sponsors.py",
+      "tests/test_compat.py",
+      "tests/test_custom_middleware_exception.py",
+      "tests/test_datastructures.py",
+      "tests/test_default_response_class.py"
+    ],
+    "n_predictions": 1119,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  }
+]

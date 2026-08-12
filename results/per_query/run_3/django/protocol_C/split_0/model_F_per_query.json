@@ -1,0 +1,2429 @@
+[
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "ca14173f968cf36115f22d6c6785f738de4391ed",
+    "query_file": "django/urls/utils.py",
+    "ground_truth": [
+      "tests/urlpatterns/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/urlpatterns/tests.py",
+      "django/contrib/admindocs/utils.py",
+      "django/contrib/admindocs/views.py",
+      "tests/admin_docs/test_views.py"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "ca14173f968cf36115f22d6c6785f738de4391ed",
+    "query_file": "tests/urlpatterns/tests.py",
+    "ground_truth": [
+      "django/urls/utils.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "django/urls/utils.py",
+      "django/contrib/admindocs/utils.py",
+      "django/contrib/admindocs/views.py",
+      "tests/admin_docs/test_views.py"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "9465349120ef8a0b0689e12bcbfd05f3d173ebdf",
+    "query_file": "django/db/models/base.py",
+    "ground_truth": [
+      "tests/field_defaults/models.py",
+      "tests/field_defaults/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "9465349120ef8a0b0689e12bcbfd05f3d173ebdf",
+    "query_file": "tests/field_defaults/models.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/field_defaults/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "9465349120ef8a0b0689e12bcbfd05f3d173ebdf",
+    "query_file": "tests/field_defaults/tests.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/field_defaults/models.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "06463d3c11b3ce132075283d5f9368a269d66343",
+    "query_file": "django/test/runner.py",
+    "ground_truth": [
+      "tests/test_runner/test_parallel.py",
+      "tests/test_runner/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "06463d3c11b3ce132075283d5f9368a269d66343",
+    "query_file": "tests/test_runner/test_parallel.py",
+    "ground_truth": [
+      "django/test/runner.py",
+      "tests/test_runner/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "06463d3c11b3ce132075283d5f9368a269d66343",
+    "query_file": "tests/test_runner/tests.py",
+    "ground_truth": [
+      "django/test/runner.py",
+      "tests/test_runner/test_parallel.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "ea303dee45f4b703b31f73ceb235f11742d3c518",
+    "query_file": "django/contrib/gis/db/backends/postgis/schema.py",
+    "ground_truth": [
+      "tests/gis_tests/gis_migrations/test_operations.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/gis_tests/geoapp/test_indexes.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "ea303dee45f4b703b31f73ceb235f11742d3c518",
+    "query_file": "tests/gis_tests/gis_migrations/test_operations.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/postgis/schema.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "60121939f6b225c7a719dd561e372e1d8e5e2c4a",
+    "query_file": "django/contrib/gis/gdal/field.py",
+    "ground_truth": [
+      "django/contrib/gis/gdal/prototypes/ds.py",
+      "tests/gis_tests/gdal_tests/test_ds.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "60121939f6b225c7a719dd561e372e1d8e5e2c4a",
+    "query_file": "django/contrib/gis/gdal/prototypes/ds.py",
+    "ground_truth": [
+      "django/contrib/gis/gdal/field.py",
+      "tests/gis_tests/gdal_tests/test_ds.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "60121939f6b225c7a719dd561e372e1d8e5e2c4a",
+    "query_file": "tests/gis_tests/gdal_tests/test_ds.py",
+    "ground_truth": [
+      "django/contrib/gis/gdal/field.py",
+      "django/contrib/gis/gdal/prototypes/ds.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "2cace96be6d64b7dde7eb66d3ffc2c7f08ef644f",
+    "query_file": "django/contrib/gis/gdal/field.py",
+    "ground_truth": [
+      "tests/gis_tests/gdal_tests/test_ds.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "2cace96be6d64b7dde7eb66d3ffc2c7f08ef644f",
+    "query_file": "tests/gis_tests/gdal_tests/test_ds.py",
+    "ground_truth": [
+      "django/contrib/gis/gdal/field.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "5637bec7a033d67407694316bdda74304449488e",
+    "query_file": "tests/servers/tests.py",
+    "ground_truth": [
+      "tests/test_runner/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "5637bec7a033d67407694316bdda74304449488e",
+    "query_file": "tests/test_runner/tests.py",
+    "ground_truth": [
+      "tests/servers/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "django/db/models/__init__.py",
+    "ground_truth": [
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "django/db/models/fetch_modes.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/basic/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "django/db/models/base.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/defer/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "tests/gis_tests/relatedapp/tests.py",
+      "tests/model_inheritance_regress/tests.py",
+      "tests/queries/tests.py",
+      "tests/select_related/tests.py",
+      "django/db/models/query.py",
+      "tests/aggregation_regress/tests.py",
+      "tests/defer_regress/tests.py",
+      "tests/m2m_intermediary/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/model_fields/test_booleanfield.py"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.1111111111111111,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.07075576072108061
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/generic_relations/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/many_to_one/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "tests/defer/tests.py",
+      "tests/defer_regress/tests.py",
+      "tests/gis_tests/relatedapp/tests.py",
+      "tests/m2m_intermediary/tests.py",
+      "tests/model_inheritance_regress/tests.py",
+      "tests/null_fk/tests.py",
+      "tests/proxy_models/tests.py",
+      "tests/queries/tests.py",
+      "tests/select_related/tests.py",
+      "tests/select_related_regress/tests.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.1111111111111111,
+      "r10": 0.1111111111111111,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.23504554941448536
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/one_to_one/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/prefetch_related/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/queryset_pickle/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/queryset_pickle/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/raw_query/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "7dee35f5eea131ddf807788c533da1264e571c61",
+    "query_file": "tests/raw_query/tests.py",
+    "ground_truth": [
+      "django/db/models/__init__.py",
+      "django/db/models/fetch_modes.py",
+      "tests/basic/tests.py",
+      "tests/defer/tests.py",
+      "tests/generic_relations/tests.py",
+      "tests/many_to_one/tests.py",
+      "tests/one_to_one/tests.py",
+      "tests/prefetch_related/tests.py",
+      "tests/queryset_pickle/tests.py"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f1949c1f9758947ade984c895ff16bef46f56520",
+    "query_file": "django/contrib/gis/db/models/fields.py",
+    "ground_truth": [
+      "django/contrib/gis/gdal/raster/source.py",
+      "tests/gis_tests/geoadmin/tests.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f1949c1f9758947ade984c895ff16bef46f56520",
+    "query_file": "django/contrib/gis/gdal/raster/source.py",
+    "ground_truth": [
+      "django/contrib/gis/db/models/fields.py",
+      "tests/gis_tests/geoadmin/tests.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "tests/gis_tests/gdal_tests/test_raster.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f1949c1f9758947ade984c895ff16bef46f56520",
+    "query_file": "tests/gis_tests/geoadmin/tests.py",
+    "ground_truth": [
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/gdal/raster/source.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f1949c1f9758947ade984c895ff16bef46f56520",
+    "query_file": "tests/gis_tests/geoapp/tests.py",
+    "ground_truth": [
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/gdal/raster/source.py",
+      "tests/gis_tests/geoadmin/tests.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f1949c1f9758947ade984c895ff16bef46f56520",
+    "query_file": "tests/gis_tests/rasterapp/test_rasterfield.py",
+    "ground_truth": [
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/gdal/raster/source.py",
+      "tests/gis_tests/geoadmin/tests.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f1949c1f9758947ade984c895ff16bef46f56520",
+    "query_file": "tests/gis_tests/test_geoforms.py",
+    "ground_truth": [
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/gdal/raster/source.py",
+      "tests/gis_tests/geoadmin/tests.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "27137e655e442e81095f1f8f77ff3870d9fdf169",
+    "query_file": "django/test/signals.py",
+    "ground_truth": [
+      "django/utils/translation/trans_real.py",
+      "tests/i18n/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "27137e655e442e81095f1f8f77ff3870d9fdf169",
+    "query_file": "django/utils/translation/trans_real.py",
+    "ground_truth": [
+      "django/test/signals.py",
+      "tests/i18n/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "27137e655e442e81095f1f8f77ff3870d9fdf169",
+    "query_file": "tests/i18n/tests.py",
+    "ground_truth": [
+      "django/test/signals.py",
+      "django/utils/translation/trans_real.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/backends/mysql/features.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/backends/mysql/operations.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/backends/oracle/features.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/backends/oracle/operations.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/backends/postgis/operations.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/backends/spatialite/operations.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/models/fields.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/db/models/proxy.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/forms/fields.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/forms/widgets.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/geos/geometry.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "django/contrib/gis/geos/prototypes/io.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "tests/gis_tests/geoapp/models.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "tests/gis_tests/geoapp/tests.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "tests/gis_tests/geos_tests/test_geos_limit.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "tests/gis_tests/rasterapp/test_rasterfield.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/test_fields.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "tests/gis_tests/test_fields.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_geoforms.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "d2e59b77fe18de318a8272c2a7bbc798d84d1d0d",
+    "query_file": "tests/gis_tests/test_geoforms.py",
+    "ground_truth": [
+      "django/contrib/gis/db/backends/mysql/features.py",
+      "django/contrib/gis/db/backends/mysql/operations.py",
+      "django/contrib/gis/db/backends/oracle/features.py",
+      "django/contrib/gis/db/backends/oracle/operations.py",
+      "django/contrib/gis/db/backends/postgis/operations.py",
+      "django/contrib/gis/db/backends/spatialite/operations.py",
+      "django/contrib/gis/db/models/fields.py",
+      "django/contrib/gis/db/models/proxy.py",
+      "django/contrib/gis/forms/fields.py",
+      "django/contrib/gis/forms/widgets.py",
+      "django/contrib/gis/geos/geometry.py",
+      "django/contrib/gis/geos/prototypes/io.py",
+      "tests/gis_tests/geoapp/models.py",
+      "tests/gis_tests/geoapp/tests.py",
+      "tests/gis_tests/geos_tests/test_geos_limit.py",
+      "tests/gis_tests/rasterapp/test_rasterfield.py",
+      "tests/gis_tests/test_fields.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "47511a21026cdd721d8fbf8571cc079bc38bb46d",
+    "query_file": "django/contrib/admin/utils.py",
+    "ground_truth": [
+      "tests/admin_utils/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/admin_utils/tests.py",
+      "tests/admin_utils/models.py",
+      "django/contrib/admin/views/main.py",
+      "tests/admin_views/models.py",
+      "tests/admin_views/tests.py",
+      "django/contrib/admin/templatetags/admin_list.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "47511a21026cdd721d8fbf8571cc079bc38bb46d",
+    "query_file": "tests/admin_utils/tests.py",
+    "ground_truth": [
+      "django/contrib/admin/utils.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "django/contrib/admin/utils.py",
+      "tests/admin_utils/models.py",
+      "django/contrib/admin/views/main.py",
+      "tests/admin_views/models.py",
+      "tests/admin_views/tests.py",
+      "django/contrib/admin/templatetags/admin_list.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f00270d05e3510f2edc8ae012418d1dfe34d99f5",
+    "query_file": "django/db/backends/base/features.py",
+    "ground_truth": [
+      "django/db/backends/mysql/features.py",
+      "django/db/backends/oracle/features.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/backends/sqlite3/features.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/models/lookups.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.13032376591037062
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f00270d05e3510f2edc8ae012418d1dfe34d99f5",
+    "query_file": "django/db/backends/mysql/features.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/oracle/features.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/backends/sqlite3/features.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f00270d05e3510f2edc8ae012418d1dfe34d99f5",
+    "query_file": "django/db/backends/oracle/features.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/mysql/features.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/backends/sqlite3/features.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "django/db/models/sql/compiler.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f00270d05e3510f2edc8ae012418d1dfe34d99f5",
+    "query_file": "django/db/backends/postgresql/features.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/mysql/features.py",
+      "django/db/backends/oracle/features.py",
+      "django/db/backends/sqlite3/features.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/models/lookups.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.30260241349881345
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f00270d05e3510f2edc8ae012418d1dfe34d99f5",
+    "query_file": "django/db/backends/sqlite3/features.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/mysql/features.py",
+      "django/db/backends/oracle/features.py",
+      "django/db/backends/postgresql/features.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f00270d05e3510f2edc8ae012418d1dfe34d99f5",
+    "query_file": "tests/inline_formsets/models.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/mysql/features.py",
+      "django/db/backends/oracle/features.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/backends/sqlite3/features.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "django/db/models/base.py",
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.16666666666666666,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.10778915452451093
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "f00270d05e3510f2edc8ae012418d1dfe34d99f5",
+    "query_file": "tests/inline_formsets/tests.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/mysql/features.py",
+      "django/db/backends/oracle/features.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/backends/sqlite3/features.py",
+      "tests/inline_formsets/models.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "django/db/models/base.py",
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.16666666666666666,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.10778915452451093
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "cef2346abf8d6e9e61a5a3599fbcf72163e6a6e5",
+    "query_file": "django/db/models/base.py",
+    "ground_truth": [
+      "tests/field_defaults/models.py",
+      "tests/field_defaults/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "cef2346abf8d6e9e61a5a3599fbcf72163e6a6e5",
+    "query_file": "tests/field_defaults/models.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/field_defaults/tests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "cef2346abf8d6e9e61a5a3599fbcf72163e6a6e5",
+    "query_file": "tests/field_defaults/tests.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/field_defaults/models.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "6baaf6a87706265446c4c7f2e3b96e3c49385b27",
+    "query_file": "tests/async/tests.py",
+    "ground_truth": [
+      "tests/decorators/test_common.py",
+      "tests/decorators/test_csrf.py",
+      "tests/decorators/test_http.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "6baaf6a87706265446c4c7f2e3b96e3c49385b27",
+    "query_file": "tests/decorators/test_common.py",
+    "ground_truth": [
+      "tests/async/tests.py",
+      "tests/decorators/test_csrf.py",
+      "tests/decorators/test_http.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "6baaf6a87706265446c4c7f2e3b96e3c49385b27",
+    "query_file": "tests/decorators/test_csrf.py",
+    "ground_truth": [
+      "tests/async/tests.py",
+      "tests/decorators/test_common.py",
+      "tests/decorators/test_http.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "6baaf6a87706265446c4c7f2e3b96e3c49385b27",
+    "query_file": "tests/decorators/test_http.py",
+    "ground_truth": [
+      "tests/async/tests.py",
+      "tests/decorators/test_common.py",
+      "tests/decorators/test_csrf.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "8f52e9199b260cdacc5ad372692cddf2dcf76558",
+    "query_file": "django/db/migrations/autodetector.py",
+    "ground_truth": [
+      "tests/migrations/test_autodetector.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/migrations/test_autodetector.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "8f52e9199b260cdacc5ad372692cddf2dcf76558",
+    "query_file": "tests/migrations/test_autodetector.py",
+    "ground_truth": [
+      "django/db/migrations/autodetector.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "django/db/migrations/autodetector.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "89e82866dc2746383c336c7b10e050b9da3ae1ef",
+    "query_file": "django/contrib/admin/options.py",
+    "ground_truth": [
+      "tests/admin_views/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/admin_views/test_actions.py",
+      "django/contrib/admin/checks.py",
+      "tests/admin_views/tests.py",
+      "tests/modeladmin/tests.py",
+      "tests/modeladmin/test_checks.py",
+      "tests/admin_views/admin.py",
+      "tests/admin_views/models.py",
+      "django/contrib/admin/sites.py",
+      "tests/admin_inlines/admin.py",
+      "tests/admin_inlines/models.py"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1785443905,
+    "test_commit_sha": "89e82866dc2746383c336c7b10e050b9da3ae1ef",
+    "query_file": "tests/admin_views/tests.py",
+    "ground_truth": [
+      "django/contrib/admin/options.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/admin_views/models.py",
+      "tests/admin_changelist/tests.py",
+      "tests/admin_views/admin.py",
+      "django/contrib/admin/options.py",
+      "django/contrib/admin/views/main.py",
+      "django/contrib/admin/utils.py",
+      "tests/admin_utils/models.py",
+      "tests/admin_utils/tests.py",
+      "django/contrib/admin/templatetags/admin_list.py",
+      "django/contrib/admin/sites.py"
+    ],
+    "n_predictions": 21,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  }
+]

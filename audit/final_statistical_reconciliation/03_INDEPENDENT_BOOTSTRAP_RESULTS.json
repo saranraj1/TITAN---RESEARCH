@@ -1,0 +1,12 @@
+{
+  "classification": "INDEXING_REPORTING_BUG",
+  "underlying_sampling_algorithm": "METHODOLOGICALLY_VALID",
+  "query_level_GA": {
+    "mean_delta": 0.256102208475967,
+    "correct_ci_lower_2_5": 0.2358560101120085,
+    "correct_ci_upper_97_5": 0.2768227567277102,
+    "misformatted_reported_bound": 0.256102208475967,
+    "independent_reproduced_lower": 0.2358560101120085,
+    "independent_reproduced_upper": 0.2768407845194731
+  }
+}

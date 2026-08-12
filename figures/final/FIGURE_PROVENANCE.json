@@ -1,0 +1,58 @@
+{
+  "authoritative_source_json": "research/results/recovery_v2_authoritative_final/FINAL_AUTHORITATIVE_RESULTS.json",
+  "authoritative_source_sha256": "a00fc9baad96d2434bd5103d3a36e762696a0298d3112041ad08e31f8b520d92",
+  "generation_timestamp": "2026-08-12T07:47:28Z",
+  "figures": [
+    {
+      "id": "F01",
+      "name": "F01_titan_architecture",
+      "type": "conceptual",
+      "status": "GENERATED"
+    },
+    {
+      "id": "F02",
+      "name": "F02_temporal_evaluation",
+      "type": "protocol",
+      "status": "GENERATED"
+    },
+    {
+      "id": "F03",
+      "name": "F03_model_comparison_mrr",
+      "type": "quantitative",
+      "status": "GENERATED",
+      "fields": [
+        "Model_A_MRR",
+        "Model_B_MRR",
+        "Model_G_MRR",
+        "delta_GA_query"
+      ]
+    },
+    {
+      "id": "F04",
+      "name": "F04_repository_effects_forest",
+      "type": "quantitative",
+      "status": "GENERATED",
+      "fields": [
+        "per_repository_results"
+      ]
+    },
+    {
+      "id": "F05",
+      "name": "F05_effect_summary",
+      "type": "quantitative",
+      "status": "GENERATED",
+      "fields": [
+        "query_bootstrap_ci_GA_95",
+        "query_bootstrap_ci_GB_95",
+        "cluster_ci_GA_95",
+        "cluster_ci_GB_95"
+      ]
+    },
+    {
+      "id": "F06",
+      "name": "F06_ablation_channels",
+      "type": "omitted",
+      "status": "OMITTED_INSUFFICIENT_AUTHORITATIVE_DATA"
+    }
+  ]
+}

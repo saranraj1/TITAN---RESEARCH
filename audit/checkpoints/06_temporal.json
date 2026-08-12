@@ -1,0 +1,55 @@
+{
+  "stage": "06_temporal",
+  "protocols": {
+    "A": {
+      "n_queries": 251,
+      "G_mrr": 0.639704,
+      "A_mrr": 0.545824,
+      "delta_mrr": 0.093879,
+      "ci_95_lower": 0.052079,
+      "ci_95_upper": 0.134666,
+      "p_value": 0.017613,
+      "direction": "POSITIVE"
+    },
+    "B": {
+      "n_queries": 347,
+      "G_mrr": 0.625756,
+      "A_mrr": 0.543378,
+      "delta_mrr": 0.082378,
+      "ci_95_lower": 0.048177,
+      "ci_95_upper": 0.117028,
+      "p_value": 0.000655,
+      "direction": "POSITIVE"
+    },
+    "C": {
+      "n_queries": 160,
+      "G_mrr": 0.662232,
+      "A_mrr": 0.585752,
+      "delta_mrr": 0.07648,
+      "ci_95_lower": 0.026347,
+      "ci_95_upper": 0.128248,
+      "p_value": 0.052125,
+      "direction": "POSITIVE"
+    },
+    "D": {
+      "n_queries": 353,
+      "G_mrr": 0.575452,
+      "A_mrr": 0.439181,
+      "delta_mrr": 0.136272,
+      "ci_95_lower": 0.098759,
+      "ci_95_upper": 0.173409,
+      "p_value": 5e-06,
+      "direction": "POSITIVE"
+    },
+    "E": {
+      "n_queries": 195,
+      "G_mrr": 0.568337,
+      "A_mrr": 0.377708,
+      "delta_mrr": 0.190629,
+      "ci_95_lower": 0.139768,
+      "ci_95_upper": 0.241647,
+      "p_value": 4e-06,
+      "direction": "POSITIVE"
+    }
+  }
+}

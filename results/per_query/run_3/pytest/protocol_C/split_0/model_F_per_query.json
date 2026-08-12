@@ -1,0 +1,5475 @@
+[
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "c24de8840a0a3c1fd9ecbe334b05d0d496b25014",
+    "query_file": "src/_pytest/raises.py",
+    "ground_truth": [
+      "testing/python/raises_group.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/python/raises.py",
+      "testing/python/raises_group.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/recwarn.py",
+      "testing/code/test_excinfo.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py"
+    ],
+    "n_predictions": 20,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "c24de8840a0a3c1fd9ecbe334b05d0d496b25014",
+    "query_file": "testing/python/raises_group.py",
+    "ground_truth": [
+      "src/_pytest/raises.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/raises.py",
+      "testing/python/raises.py",
+      "src/_pytest/_code/code.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_monkeypatch.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f36b07a432100b55e4c0fd768b1d9339dd7c3415",
+    "query_file": "src/_pytest/config/__init__.py",
+    "ground_truth": [
+      "testing/test_conftest.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_warnings.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_mark.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_predictions": 67,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.023255813953488372,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f36b07a432100b55e4c0fd768b1d9339dd7c3415",
+    "query_file": "testing/test_conftest.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/main.py",
+      "src/_pytest/pathlib.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py",
+      "testing/code/test_source.py",
+      "testing/test_pathlib.py",
+      "testing/test_pluginmanager.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d2466e3a9655f75d25719bcc4510cdbcb39cf10d",
+    "query_file": "src/_pytest/_io/pprint.py",
+    "ground_truth": [
+      "testing/io/test_pprint.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/_io/saferepr.py",
+      "testing/test_assertion.py",
+      "testing/io/test_saferepr.py",
+      "src/_pytest/pytester_assertions.py",
+      "src/_pytest/assertion/util.py",
+      "testing/io/test_pprint.py",
+      "testing/test_error_diffs.py"
+    ],
+    "n_predictions": 7,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d2466e3a9655f75d25719bcc4510cdbcb39cf10d",
+    "query_file": "testing/io/test_pprint.py",
+    "ground_truth": [
+      "src/_pytest/_io/pprint.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/_io/pprint.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "testing/test_error_diffs.py",
+      "src/_pytest/_io/saferepr.py",
+      "testing/io/test_saferepr.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "913e58644d279f7afc37a06461803aa7ce9dcce0",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "ground_truth": [
+      "src/pytest/__init__.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "913e58644d279f7afc37a06461803aa7ce9dcce0",
+    "query_file": "src/pytest/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_any.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/python.py",
+      "doc/en/conf.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/warning_types.py",
+      "src/_pytest/warnings.py",
+      "testing/test_warnings.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/deprecated.py",
+      "testing/deprecated_test.py"
+    ],
+    "n_predictions": 20,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "ground_truth": [
+      "src/_pytest/doctest.py",
+      "src/pytest/__init__.py",
+      "testing/python/approx.py",
+      "testing/test_reports.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "src/_pytest/doctest.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/pytest/__init__.py",
+      "testing/python/approx.py",
+      "testing/test_reports.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/main.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/python.py",
+      "src/_pytest/unittest.py",
+      "testing/test_collection.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "src/pytest/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/doctest.py",
+      "testing/python/approx.py",
+      "testing/test_reports.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/python.py",
+      "doc/en/conf.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/warning_types.py",
+      "src/_pytest/warnings.py",
+      "testing/test_warnings.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/deprecated.py",
+      "testing/deprecated_test.py"
+    ],
+    "n_predictions": 20,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "testing/python/approx.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/doctest.py",
+      "src/pytest/__init__.py",
+      "testing/test_reports.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/timing.py",
+      "testing/conftest.py",
+      "testing/test_faulthandler.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "testing/test_reports.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/doctest.py",
+      "src/pytest/__init__.py",
+      "testing/python/approx.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/reports.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "9db664649af9b24d496fb7ad482b66c0c341a28c",
+    "query_file": "src/_pytest/assertion/_guards.py",
+    "ground_truth": [
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "9db664649af9b24d496fb7ad482b66c0c341a28c",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_guards.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "7660d7d5ce47cc4fcf3f5672954484744c9b59c8",
+    "query_file": "src/_pytest/config/findpaths.py",
+    "ground_truth": [
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "testing/test_findpaths.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_terminal.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "7660d7d5ce47cc4fcf3f5672954484744c9b59c8",
+    "query_file": "testing/test_config.py",
+    "ground_truth": [
+      "src/_pytest/config/findpaths.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_mark.py",
+      "testing/test_findpaths.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__main__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/main.py",
+      "src/_pytest/mark/structures.py"
+    ],
+    "n_predictions": 38,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "3fa8d9b15b733aadb8a043cca3e98447804e1f28",
+    "query_file": "src/_pytest/assertion/compare_text.py",
+    "ground_truth": [
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/highlight.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "3fa8d9b15b733aadb8a043cca3e98447804e1f28",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/compare_text.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ed7672b9312318b3b90ffb743e2b145185fc21e3",
+    "query_file": "src/_pytest/assertion/_typing.py",
+    "ground_truth": [
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17723928678404774
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ed7672b9312318b3b90ffb743e2b145185fc21e3",
+    "query_file": "src/_pytest/assertion/truncate.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_typing.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/terminal.py",
+      "testing/test_collection.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/config/__init__.py",
+      "scripts/release.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/pytester.py"
+    ],
+    "n_predictions": 19,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ed7672b9312318b3b90ffb743e2b145185fc21e3",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/truncate.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17723928678404774
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ac40b39e12c888a1d5d71a3980e4b7033f21a210",
+    "query_file": "src/_pytest/fixtures.py",
+    "ground_truth": [
+      "testing/test_conftest.py",
+      "testing/test_doctest.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/python/fixtures.py",
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/_code/code.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 45,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17723928678404774
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ac40b39e12c888a1d5d71a3980e4b7033f21a210",
+    "query_file": "testing/test_conftest.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "testing/test_doctest.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/main.py",
+      "src/_pytest/pathlib.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py",
+      "testing/code/test_source.py",
+      "testing/test_pathlib.py",
+      "testing/test_pluginmanager.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ac40b39e12c888a1d5d71a3980e4b7033f21a210",
+    "query_file": "testing/test_doctest.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "testing/test_conftest.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/_py/test_local.py",
+      "testing/test_mark_expression.py",
+      "testing/test_assertion.py",
+      "src/_pytest/doctest.py",
+      "src/_pytest/_code/code.py",
+      "src/_pytest/_py/path.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py"
+    ],
+    "n_predictions": 19,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "47d7c14b45262ac9184d8151b7034add2226094b",
+    "query_file": "src/_pytest/doctest.py",
+    "ground_truth": [
+      "testing/test_doctest.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/main.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/python.py",
+      "src/_pytest/unittest.py",
+      "testing/test_collection.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "47d7c14b45262ac9184d8151b7034add2226094b",
+    "query_file": "testing/test_doctest.py",
+    "ground_truth": [
+      "src/_pytest/doctest.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/_py/test_local.py",
+      "testing/test_mark_expression.py",
+      "testing/test_assertion.py",
+      "src/_pytest/doctest.py",
+      "src/_pytest/_code/code.py",
+      "src/_pytest/_py/path.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py"
+    ],
+    "n_predictions": 19,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "bd2e53ed1721c51d6e91ca814eb34831bf62cad4",
+    "query_file": "testing/freeze/tox_run.py",
+    "ground_truth": [
+      "testing/test_monkeypatch.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "bd2e53ed1721c51d6e91ca814eb34831bf62cad4",
+    "query_file": "testing/test_monkeypatch.py",
+    "ground_truth": [
+      "testing/freeze/tox_run.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/monkeypatch.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/raises.py",
+      "testing/python/raises_group.py",
+      "testing/acceptance_test.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "c8f590ec9182480930a60391c7af15ccada1ba65",
+    "query_file": "testing/conftest.py",
+    "ground_truth": [
+      "testing/test_debugging.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/python/approx.py",
+      "testing/test_faulthandler.py",
+      "src/_pytest/_io/terminalwriter.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "c8f590ec9182480930a60391c7af15ccada1ba65",
+    "query_file": "testing/test_debugging.py",
+    "ground_truth": [
+      "testing/conftest.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/pastebin.py",
+      "testing/python/raises.py",
+      "testing/test_parseopt.py",
+      "testing/test_pastebin.py",
+      "testing/test_unraisableexception.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "8aa5a932c53814e47f6bf029e353d28f6a08a28f",
+    "query_file": "src/_pytest/pathlib.py",
+    "ground_truth": [
+      "testing/test_tmpdir.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_pathlib.py",
+      "testing/test_tmpdir.py",
+      "testing/test_collection.py",
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/main.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "8aa5a932c53814e47f6bf029e353d28f6a08a28f",
+    "query_file": "testing/test_tmpdir.py",
+    "ground_truth": [
+      "src/_pytest/pathlib.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/pathlib.py",
+      "testing/test_collection.py",
+      "testing/test_pathlib.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/recwarn.py",
+      "testing/deprecated_test.py",
+      "testing/test_recwarn.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "b124f8696e4b5486c45ff80521fde9090b640804",
+    "query_file": "src/_pytest/pathlib.py",
+    "ground_truth": [
+      "testing/test_tmpdir.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_pathlib.py",
+      "testing/test_tmpdir.py",
+      "testing/test_collection.py",
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/main.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "b124f8696e4b5486c45ff80521fde9090b640804",
+    "query_file": "testing/test_tmpdir.py",
+    "ground_truth": [
+      "src/_pytest/pathlib.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/pathlib.py",
+      "testing/test_collection.py",
+      "testing/test_pathlib.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/recwarn.py",
+      "testing/deprecated_test.py",
+      "testing/test_recwarn.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d525f62aa3f57235ec6d1793ef87d06eda1483e7",
+    "query_file": "src/_pytest/pathlib.py",
+    "ground_truth": [
+      "testing/test_tmpdir.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_pathlib.py",
+      "testing/test_tmpdir.py",
+      "testing/test_collection.py",
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/main.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d525f62aa3f57235ec6d1793ef87d06eda1483e7",
+    "query_file": "testing/test_tmpdir.py",
+    "ground_truth": [
+      "src/_pytest/pathlib.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/pathlib.py",
+      "testing/test_collection.py",
+      "testing/test_pathlib.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/recwarn.py",
+      "testing/deprecated_test.py",
+      "testing/test_recwarn.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fc8f56bd211128db4dd33b1a9ad42f50d9c8a3f8",
+    "query_file": "src/_pytest/main.py",
+    "ground_truth": [
+      "testing/test_conftest.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "testing/test_collection.py",
+      "testing/test_main.py",
+      "testing/test_mark.py",
+      "src/_pytest/mark/structures.py",
+      "testing/test_config.py",
+      "src/_pytest/terminal.py",
+      "testing/test_warnings.py",
+      "src/_pytest/python.py",
+      "src/_pytest/deprecated.py"
+    ],
+    "n_predictions": 46,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.037037037037037035,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fc8f56bd211128db4dd33b1a9ad42f50d9c8a3f8",
+    "query_file": "testing/test_conftest.py",
+    "ground_truth": [
+      "src/_pytest/main.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/main.py",
+      "src/_pytest/pathlib.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py",
+      "testing/code/test_source.py",
+      "testing/test_pathlib.py",
+      "testing/test_pluginmanager.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "530f9852d5e7fe96c89a7d58a2fdde8637863a03",
+    "query_file": "src/_pytest/pathlib.py",
+    "ground_truth": [
+      "testing/test_tmpdir.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_pathlib.py",
+      "testing/test_tmpdir.py",
+      "testing/test_collection.py",
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/main.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "530f9852d5e7fe96c89a7d58a2fdde8637863a03",
+    "query_file": "testing/test_tmpdir.py",
+    "ground_truth": [
+      "src/_pytest/pathlib.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/pathlib.py",
+      "testing/test_collection.py",
+      "testing/test_pathlib.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/recwarn.py",
+      "testing/deprecated_test.py",
+      "testing/test_recwarn.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "33ebdb1ab1e795a4943eda4f8f6c08c2acf166dd",
+    "query_file": "src/_pytest/python.py",
+    "ground_truth": [
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/unittest.py",
+      "src/pytest/__init__.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/mark/structures.py",
+      "testing/typing_checks.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 49,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "33ebdb1ab1e795a4943eda4f8f6c08c2acf166dd",
+    "query_file": "testing/python/metafunc.py",
+    "ground_truth": [
+      "src/_pytest/python.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/python.py",
+      "src/_pytest/mark/structures.py",
+      "testing/python/fixtures.py",
+      "testing/test_unittest.py",
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "testing/typing_checks.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "8c565f65fe0dd5aa5ed20c52a6746b565891612c",
+    "query_file": "src/_pytest/fixtures.py",
+    "ground_truth": [
+      "src/_pytest/python.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/python/fixtures.py",
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/_code/code.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 45,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "8c565f65fe0dd5aa5ed20c52a6746b565891612c",
+    "query_file": "src/_pytest/python.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/unittest.py",
+      "src/pytest/__init__.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/mark/structures.py",
+      "testing/typing_checks.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 49,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "40001ac1a1e077ebb4ae77d8880d55e84c6baa01",
+    "query_file": "src/_pytest/deprecated.py",
+    "ground_truth": [
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/python.py",
+      "testing/test_config.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/runner.py",
+      "src/pytest/__main__.py",
+      "src/_pytest/pastebin.py",
+      "testing/test_pastebin.py"
+    ],
+    "n_predictions": 41,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6509209298071326,
+      "ndcg10": 0.6509209298071326
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "40001ac1a1e077ebb4ae77d8880d55e84c6baa01",
+    "query_file": "src/_pytest/python.py",
+    "ground_truth": [
+      "src/_pytest/deprecated.py",
+      "testing/deprecated_test.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/unittest.py",
+      "src/pytest/__init__.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/mark/structures.py",
+      "testing/typing_checks.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 49,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.5249810332008933
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "40001ac1a1e077ebb4ae77d8880d55e84c6baa01",
+    "query_file": "testing/deprecated_test.py",
+    "ground_truth": [
+      "src/_pytest/deprecated.py",
+      "src/_pytest/python.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/python.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/nodes.py",
+      "testing/test_nodes.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/main.py"
+    ],
+    "n_predictions": 24,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6934264036172708,
+      "ndcg10": 0.6934264036172708
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "34b6a4e5354dbd0e169de7cd22425bc34038dbf6",
+    "query_file": "src/_pytest/_code/source.py",
+    "ground_truth": [
+      "testing/code/test_source.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/code/test_source.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "34b6a4e5354dbd0e169de7cd22425bc34038dbf6",
+    "query_file": "testing/code/test_source.py",
+    "ground_truth": [
+      "src/_pytest/_code/source.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/_code/source.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/main.py",
+      "src/_pytest/pathlib.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_conftest.py",
+      "testing/test_pathlib.py",
+      "testing/test_pluginmanager.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "198eff1604e7b649e3fdcf306306517070d19235",
+    "query_file": "src/_pytest/config/__init__.py",
+    "ground_truth": [
+      "testing/test_config.py",
+      "testing/test_pluginmanager.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_warnings.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_mark.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_predictions": 67,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "198eff1604e7b649e3fdcf306306517070d19235",
+    "query_file": "testing/test_config.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "testing/test_pluginmanager.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_mark.py",
+      "testing/test_findpaths.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__main__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/main.py",
+      "src/_pytest/mark/structures.py"
+    ],
+    "n_predictions": 38,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "198eff1604e7b649e3fdcf306306517070d19235",
+    "query_file": "testing/test_pluginmanager.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/main.py",
+      "src/_pytest/pathlib.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "testing/code/test_excinfo.py",
+      "testing/code/test_source.py",
+      "testing/test_conftest.py",
+      "testing/test_pathlib.py",
+      "testing/acceptance_test.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "1c36631c68427619646d9f12904cc513e48d472b",
+    "query_file": "src/_pytest/recwarn.py",
+    "ground_truth": [
+      "testing/test_recwarn.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/raises.py",
+      "testing/test_recwarn.py",
+      "doc/en/conf.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/fixtures.py",
+      "testing/test_junitxml.py",
+      "testing/test_collection.py",
+      "testing/python/fixtures.py",
+      "scripts/release.py"
+    ],
+    "n_predictions": 33,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "1c36631c68427619646d9f12904cc513e48d472b",
+    "query_file": "testing/test_recwarn.py",
+    "ground_truth": [
+      "src/_pytest/recwarn.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/recwarn.py",
+      "src/_pytest/deprecated.py",
+      "testing/deprecated_test.py",
+      "testing/test_tmpdir.py"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "a56281b272c5cea1c0464ab9f1a824ceea7fec1e",
+    "query_file": "src/_pytest/python.py",
+    "ground_truth": [
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/unittest.py",
+      "src/pytest/__init__.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/mark/structures.py",
+      "testing/typing_checks.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 49,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "a56281b272c5cea1c0464ab9f1a824ceea7fec1e",
+    "query_file": "testing/python/metafunc.py",
+    "ground_truth": [
+      "src/_pytest/python.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/python.py",
+      "src/_pytest/mark/structures.py",
+      "testing/python/fixtures.py",
+      "testing/test_unittest.py",
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "testing/typing_checks.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d07c5d4e3956cb6b8ff7f9f49c0bc4d819a15349",
+    "query_file": "src/_pytest/assertion/_compare_sequence.py",
+    "ground_truth": [
+      "testing/test_assertion.py",
+      "testing/test_error_diffs.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17723928678404774
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d07c5d4e3956cb6b8ff7f9f49c0bc4d819a15349",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_sequence.py",
+      "testing/test_error_diffs.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.19342640361727081
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d07c5d4e3956cb6b8ff7f9f49c0bc4d819a15349",
+    "query_file": "testing/test_error_diffs.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_sequence.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/_io/pprint.py",
+      "src/_pytest/assertion/util.py",
+      "testing/io/test_pprint.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.2640681225725909
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "532b20103ecf9972f752353f20088c5cc878003b",
+    "query_file": "src/_pytest/config/argparsing.py",
+    "ground_truth": [
+      "testing/test_parseopt.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "testing/test_parseopt.py",
+      "testing/test_config.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/monkeypatch.py",
+      "testing/test_helpconfig.py",
+      "src/_pytest/main.py",
+      "src/_pytest/mark/structures.py",
+      "testing/test_mark.py"
+    ],
+    "n_predictions": 34,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "532b20103ecf9972f752353f20088c5cc878003b",
+    "query_file": "testing/test_parseopt.py",
+    "ground_truth": [
+      "src/_pytest/config/argparsing.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/helpconfig.py",
+      "testing/test_config.py",
+      "src/_pytest/pastebin.py",
+      "testing/python/raises.py",
+      "testing/test_debugging.py",
+      "testing/test_pastebin.py",
+      "testing/test_unraisableexception.py",
+      "testing/acceptance_test.py"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "264846d02f5c19ec481fc2f0ffb8892f8f60cd2e",
+    "query_file": "src/_pytest/fixtures.py",
+    "ground_truth": [
+      "src/_pytest/legacypath.py",
+      "testing/python/fixtures.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/python/fixtures.py",
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/_code/code.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 45,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "264846d02f5c19ec481fc2f0ffb8892f8f60cd2e",
+    "query_file": "src/_pytest/legacypath.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "testing/python/fixtures.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "doc/en/conf.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py",
+      "testing/test_legacypath.py",
+      "testing/test_nodes.py",
+      "src/_pytest/tmpdir.py"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "264846d02f5c19ec481fc2f0ffb8892f8f60cd2e",
+    "query_file": "testing/python/fixtures.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/legacypath.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/python.py",
+      "src/_pytest/unittest.py",
+      "testing/python/metafunc.py",
+      "testing/test_unittest.py",
+      "src/pytest/__init__.py",
+      "testing/test_setuponly.py",
+      "testing/example_scripts/fixtures/test_getfixturevalue_dynamic.py",
+      "src/_pytest/deprecated.py"
+    ],
+    "n_predictions": 42,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "b4e846616cbb0ba74dc548f7066b09d820f5dc05",
+    "query_file": "src/_pytest/config/__init__.py",
+    "ground_truth": [
+      "src/_pytest/warnings.py",
+      "testing/test_warnings.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_warnings.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_mark.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_predictions": 67,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "b4e846616cbb0ba74dc548f7066b09d820f5dc05",
+    "query_file": "src/_pytest/warnings.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "testing/test_warnings.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/warning_types.py",
+      "src/pytest/__init__.py",
+      "testing/test_warnings.py",
+      "doc/en/conf.py",
+      "src/_pytest/deprecated.py",
+      "testing/acceptance_test.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "b4e846616cbb0ba74dc548f7066b09d820f5dc05",
+    "query_file": "testing/test_warnings.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/warnings.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/warning_types.py",
+      "src/_pytest/warnings.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_config.py",
+      "doc/en/conf.py",
+      "src/_pytest/deprecated.py",
+      "testing/acceptance_test.py"
+    ],
+    "n_predictions": 17,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9197207891481876,
+      "ndcg10": 0.9197207891481876
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "6f1b078537cf4ab14d0a7b29972c4e73f23a9011",
+    "query_file": "src/_pytest/terminal.py",
+    "ground_truth": [
+      "testing/test_terminal.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_terminal.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "src/_pytest/main.py",
+      "testing/test_warnings.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "6f1b078537cf4ab14d0a7b29972c4e73f23a9011",
+    "query_file": "testing/test_terminal.py",
+    "ground_truth": [
+      "src/_pytest/terminal.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/terminal.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/terminalprogress.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "src/_pytest/pytester.py",
+      "testing/test_faulthandler.py",
+      "src/_pytest/compat.py",
+      "testing/test_helpconfig.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 24,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ced9022c0ca87ae2a0a604c68d2e1c462f8a5c6f",
+    "query_file": "src/_pytest/deprecated.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/python.py",
+      "testing/test_config.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/runner.py",
+      "src/pytest/__main__.py",
+      "src/_pytest/pastebin.py",
+      "testing/test_pastebin.py"
+    ],
+    "n_predictions": 41,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ced9022c0ca87ae2a0a604c68d2e1c462f8a5c6f",
+    "query_file": "src/_pytest/fixtures.py",
+    "ground_truth": [
+      "src/_pytest/deprecated.py",
+      "testing/deprecated_test.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/python/fixtures.py",
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/_code/code.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 45,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5706417189553201,
+      "ndcg10": 0.5706417189553201
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "ced9022c0ca87ae2a0a604c68d2e1c462f8a5c6f",
+    "query_file": "testing/deprecated_test.py",
+    "ground_truth": [
+      "src/_pytest/deprecated.py",
+      "src/_pytest/fixtures.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/python.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/nodes.py",
+      "testing/test_nodes.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/main.py"
+    ],
+    "n_predictions": 24,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e01fcff52ebe05f0b7566c294cbe77752e61c189",
+    "query_file": "src/_pytest/config/__init__.py",
+    "ground_truth": [
+      "testing/deprecated_test.py",
+      "testing/test_warnings.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_warnings.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_mark.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_predictions": 67,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.3065735963827292
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e01fcff52ebe05f0b7566c294cbe77752e61c189",
+    "query_file": "testing/deprecated_test.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "testing/test_warnings.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/python.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/nodes.py",
+      "testing/test_nodes.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/main.py"
+    ],
+    "n_predictions": 24,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.19342640361727081
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e01fcff52ebe05f0b7566c294cbe77752e61c189",
+    "query_file": "testing/test_warnings.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "testing/deprecated_test.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/warning_types.py",
+      "src/_pytest/warnings.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_config.py",
+      "doc/en/conf.py",
+      "src/_pytest/deprecated.py",
+      "testing/acceptance_test.py"
+    ],
+    "n_predictions": 17,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "doc/en/conf.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/helpconfig.py",
+      "testing/test_config.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "src/pytest/__init__.py",
+      "src/_pytest/python.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/recwarn.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/scope.py",
+      "testing/typing_checks.py",
+      "src/_pytest/warning_types.py",
+      "src/_pytest/warnings.py"
+    ],
+    "n_predictions": 19,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "src/_pytest/config/__init__.py",
+    "ground_truth": [
+      "doc/en/conf.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/helpconfig.py",
+      "testing/test_config.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_warnings.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_mark.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_predictions": 67,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.4,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.7581788882067646
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "src/_pytest/config/argparsing.py",
+    "ground_truth": [
+      "doc/en/conf.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/helpconfig.py",
+      "testing/test_config.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "testing/test_parseopt.py",
+      "testing/test_config.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/monkeypatch.py",
+      "testing/test_helpconfig.py",
+      "src/_pytest/main.py",
+      "src/_pytest/mark/structures.py",
+      "testing/test_mark.py"
+    ],
+    "n_predictions": 34,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.6548086577531307,
+      "ndcg10": 0.7678620595110026
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "src/_pytest/helpconfig.py",
+    "ground_truth": [
+      "doc/en/conf.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_config.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/config/__init__.py",
+      "testing/test_helpconfig.py",
+      "testing/test_parseopt.py",
+      "src/_pytest/skipping.py",
+      "testing/test_skipping.py",
+      "testing/test_capture.py",
+      "testing/test_config.py",
+      "src/_pytest/compat.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.8297197050122157
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "testing/test_config.py",
+    "ground_truth": [
+      "doc/en/conf.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/helpconfig.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_mark.py",
+      "testing/test_findpaths.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__main__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/main.py",
+      "src/_pytest/mark/structures.py"
+    ],
+    "n_predictions": 38,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.4,
+      "r10": 0.4,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.5531464700081437
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "testing/test_helpconfig.py",
+    "ground_truth": [
+      "doc/en/conf.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/helpconfig.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_capture.py",
+      "testing/test_config.py",
+      "testing/test_terminal.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.8,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.8539316501572937
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "36704f9b54c40b3de715f5d5d28666faf566b843",
+    "query_file": "src/_pytest/assertion/rewrite.py",
+    "ground_truth": [
+      "testing/test_assertrewrite.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_assertrewrite.py",
+      "src/_pytest/config/__init__.py",
+      "testing/test_collection.py",
+      "src/_pytest/recwarn.py",
+      "testing/test_junitxml.py",
+      "src/_pytest/fixtures.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/assertion/truncate.py",
+      "src/_pytest/assertion/util.py",
+      "bench/bench.py"
+    ],
+    "n_predictions": 21,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "36704f9b54c40b3de715f5d5d28666faf566b843",
+    "query_file": "testing/test_assertrewrite.py",
+    "ground_truth": [
+      "src/_pytest/assertion/rewrite.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/assertion/__init__.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/cacheprovider.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/junitxml.py",
+      "src/_pytest/python.py",
+      "src/_pytest/terminal.py",
+      "bench/bench.py",
+      "doc/en/example/assertion/failure_demo.py"
+    ],
+    "n_predictions": 17,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "src/_pytest/fixtures.py",
+    "ground_truth": [
+      "testing/example_scripts/issue_519.py",
+      "testing/python/fixtures.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "testing/python/fixtures.py",
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/_code/code.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 45,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "testing/example_scripts/issue_519.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "testing/python/fixtures.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "testing/python/fixtures.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "testing/example_scripts/issue_519.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/python.py",
+      "src/_pytest/unittest.py",
+      "testing/python/metafunc.py",
+      "testing/test_unittest.py",
+      "src/pytest/__init__.py",
+      "testing/test_setuponly.py",
+      "testing/example_scripts/fixtures/test_getfixturevalue_dynamic.py",
+      "src/_pytest/deprecated.py"
+    ],
+    "n_predictions": 42,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.6508205185601091,
+      "ndcg10": 0.6508205185601091
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "testing/python/metafunc.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "testing/example_scripts/issue_519.py",
+      "testing/python/fixtures.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/python.py",
+      "src/_pytest/mark/structures.py",
+      "testing/python/fixtures.py",
+      "testing/test_unittest.py",
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "testing/typing_checks.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.41618115554873086,
+      "ndcg10": 0.41618115554873086
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "testing/test_assertrewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_config.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.75,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 0.8318724637288826,
+      "ndcg10": 0.8318724637288826
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9279611693743142
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/_compare_mapping.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.626376385711402
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/util.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 37,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.75369761125927,
+      "ndcg10": 0.8838242945899706
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/util.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8318724637288826,
+      "ndcg10": 0.9619991470595832
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/truncate.py",
+      "testing/python/approx.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "testing/test_assertrewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_config.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.4441228664487979
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "src/_pytest/assertion/truncate.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "testing/python/approx.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/terminal.py",
+      "testing/test_collection.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/config/__init__.py",
+      "scripts/release.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/pytester.py"
+    ],
+    "n_predictions": 19,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "testing/python/approx.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/timing.py",
+      "testing/conftest.py",
+      "testing/test_faulthandler.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.2,
+      "ndcg5": 0.18154179253735267,
+      "ndcg10": 0.18154179253735267
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/python/approx.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.23463936301137822,
+      "ndcg10": 0.23463936301137822
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "testing/test_assertrewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_config.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.42857142857142855,
+      "r10": 0.42857142857142855,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.5857421563596757
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.7,
+      "r5": 0.5714285714285714,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.9371072971649781
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_compare_mapping.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.6,
+      "r5": 0.42857142857142855,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.8187245042096153
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_compare_sequence.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.6,
+      "r5": 0.42857142857142855,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.8187245042096153
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_typing.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.6,
+      "r5": 0.42857142857142855,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.8498259896365309
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/compare_text.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/highlight.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.6,
+      "r5": 0.5714285714285714,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.853682410543411
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/util.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 37,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.7,
+      "r5": 0.5714285714285714,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.7860137352654724,
+      "ndcg10": 0.8948303255886799
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/util.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.7,
+      "r5": 0.5714285714285714,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.9498751896215565
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "771ab77e131d19124daf0d558baaed38c9d4833e",
+    "query_file": "src/_pytest/logging.py",
+    "ground_truth": [
+      "testing/logging/test_formatter.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/logging/test_reporting.py",
+      "testing/logging/test_fixture.py",
+      "testing/acceptance_test.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/capture.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/legacypath.py",
+      "src/_pytest/pytester.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "771ab77e131d19124daf0d558baaed38c9d4833e",
+    "query_file": "testing/logging/test_formatter.py",
+    "ground_truth": [
+      "src/_pytest/logging.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "testing/test_assertrewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_config.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.4441228664487979
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "src/_pytest/assertion/_typing.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/assertion/highlight.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/raises.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.13565197343244778
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "src/_pytest/assertion/truncate.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_typing.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/terminal.py",
+      "testing/test_collection.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/config/__init__.py",
+      "scripts/release.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/pytester.py"
+    ],
+    "n_predictions": 19,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_typing.py",
+      "src/_pytest/assertion/truncate.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.6666666666666666,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.23463936301137822,
+      "ndcg10": 0.370291336443826
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "2b197523b290a74277420e9abe69121409ead9fe",
+    "query_file": "src/_pytest/tmpdir.py",
+    "ground_truth": [
+      "testing/test_tmpdir.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_tmpdir.py",
+      "src/_pytest/pathlib.py",
+      "src/_pytest/legacypath.py"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "2b197523b290a74277420e9abe69121409ead9fe",
+    "query_file": "testing/test_tmpdir.py",
+    "ground_truth": [
+      "src/_pytest/tmpdir.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/tmpdir.py",
+      "src/_pytest/pathlib.py",
+      "testing/test_collection.py",
+      "testing/test_pathlib.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/recwarn.py",
+      "testing/deprecated_test.py",
+      "testing/test_recwarn.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "src/_pytest/mark/__init__.py",
+    "ground_truth": [
+      "src/_pytest/mark/structures.py",
+      "testing/python/metafunc.py",
+      "testing/test_mark.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/monkeypatch.py",
+      "src/_pytest/mark/expression.py",
+      "testing/test_mark_expression.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "src/_pytest/mark/structures.py",
+    "ground_truth": [
+      "src/_pytest/mark/__init__.py",
+      "testing/python/metafunc.py",
+      "testing/test_mark.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "testing/typing_checks.py",
+      "testing/test_mark.py",
+      "src/_pytest/python.py",
+      "src/_pytest/fixtures.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/main.py",
+      "testing/test_config.py",
+      "doc/en/conf.py"
+    ],
+    "n_predictions": 29,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.4776237035032179,
+      "ndcg10": 0.4776237035032179
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "testing/python/metafunc.py",
+    "ground_truth": [
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/mark/structures.py",
+      "testing/test_mark.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/python.py",
+      "src/_pytest/mark/structures.py",
+      "testing/python/fixtures.py",
+      "testing/test_unittest.py",
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "testing/typing_checks.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "testing/test_mark.py",
+    "ground_truth": [
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/mark/structures.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/config/__init__.py",
+      "testing/test_config.py",
+      "src/_pytest/main.py",
+      "testing/test_collection.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/python.py",
+      "src/_pytest/skipping.py"
+    ],
+    "n_predictions": 20,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "924724a06611d4ca28f50c824feccf92fe67721f",
+    "query_file": "src/_pytest/terminal.py",
+    "ground_truth": [
+      "testing/test_terminal.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_terminal.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "src/_pytest/main.py",
+      "testing/test_warnings.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "924724a06611d4ca28f50c824feccf92fe67721f",
+    "query_file": "testing/test_terminal.py",
+    "ground_truth": [
+      "src/_pytest/terminal.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/terminal.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/terminalprogress.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "src/_pytest/pytester.py",
+      "testing/test_faulthandler.py",
+      "src/_pytest/compat.py",
+      "testing/test_helpconfig.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 24,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "184c168d876df2074cbd94b076e650c8831c80cc",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "testing/test_assertrewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_config.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "184c168d876df2074cbd94b076e650c8831c80cc",
+    "query_file": "src/_pytest/assertion/util.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "testing/test_assertion.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 37,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8772153153380493,
+      "ndcg10": 0.8772153153380493
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "184c168d876df2074cbd94b076e650c8831c80cc",
+    "query_file": "testing/test_assertion.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/util.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "src/_pytest/assertion/compare_text.py",
+      "src/_pytest/raises.py",
+      "src/_pytest/assertion/_compare_mapping.py",
+      "src/_pytest/assertion/_compare_sequence.py",
+      "src/_pytest/assertion/_guards.py",
+      "src/_pytest/assertion/_typing.py"
+    ],
+    "n_predictions": 47,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9197207891481876,
+      "ndcg10": 0.9197207891481876
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "3c891737af45196e54dc1bf21a7dd9064691a66f",
+    "query_file": "src/_pytest/junitxml.py",
+    "ground_truth": [
+      "testing/test_junitxml.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_junitxml.py",
+      "src/_pytest/terminal.py",
+      "testing/_py/test_local.py",
+      "testing/test_pytester.py",
+      "src/_pytest/pytester.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/timing.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/python.py",
+      "testing/test_assertrewrite.py"
+    ],
+    "n_predictions": 22,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "3c891737af45196e54dc1bf21a7dd9064691a66f",
+    "query_file": "testing/test_junitxml.py",
+    "ground_truth": [
+      "src/_pytest/junitxml.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/junitxml.py",
+      "testing/test_collection.py",
+      "src/_pytest/main.py",
+      "testing/test_main.py",
+      "testing/test_mark.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/recwarn.py",
+      "src/_pytest/fixtures.py",
+      "scripts/release.py"
+    ],
+    "n_predictions": 18,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "72ffebfc0ed42dd19b0716de1ed8d855eeb3b70f",
+    "query_file": "src/_pytest/junitxml.py",
+    "ground_truth": [
+      "testing/test_junitxml.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_junitxml.py",
+      "src/_pytest/terminal.py",
+      "testing/_py/test_local.py",
+      "testing/test_pytester.py",
+      "src/_pytest/pytester.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/timing.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/python.py",
+      "testing/test_assertrewrite.py"
+    ],
+    "n_predictions": 22,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "72ffebfc0ed42dd19b0716de1ed8d855eeb3b70f",
+    "query_file": "testing/test_junitxml.py",
+    "ground_truth": [
+      "src/_pytest/junitxml.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/junitxml.py",
+      "testing/test_collection.py",
+      "src/_pytest/main.py",
+      "testing/test_main.py",
+      "testing/test_mark.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/recwarn.py",
+      "src/_pytest/fixtures.py",
+      "scripts/release.py"
+    ],
+    "n_predictions": 18,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "337c3094aa6a69e531b9f6f837d9606523d4edf3",
+    "query_file": "src/_pytest/junitxml.py",
+    "ground_truth": [
+      "testing/test_junitxml.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "testing/test_junitxml.py",
+      "src/_pytest/terminal.py",
+      "testing/_py/test_local.py",
+      "testing/test_pytester.py",
+      "src/_pytest/pytester.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/timing.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/python.py",
+      "testing/test_assertrewrite.py"
+    ],
+    "n_predictions": 22,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "337c3094aa6a69e531b9f6f837d9606523d4edf3",
+    "query_file": "testing/test_junitxml.py",
+    "ground_truth": [
+      "src/_pytest/junitxml.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/junitxml.py",
+      "testing/test_collection.py",
+      "src/_pytest/main.py",
+      "testing/test_main.py",
+      "testing/test_mark.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/recwarn.py",
+      "src/_pytest/fixtures.py",
+      "scripts/release.py"
+    ],
+    "n_predictions": 18,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/tmpdir.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py",
+      "src/_pytest/assertion/_compare_any.py",
+      "src/_pytest/assertion/_compare_set.py",
+      "testing/test_assertrewrite.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/assertion/rewrite.py",
+      "src/_pytest/assertion/truncate.py",
+      "testing/test_config.py"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.198881557747969
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/config/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/junitxml.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/tmpdir.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_warnings.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_mark.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_predictions": 67,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.16666666666666666,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.4103915680233244
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/junitxml.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/tmpdir.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "testing/test_junitxml.py",
+      "src/_pytest/terminal.py",
+      "testing/_py/test_local.py",
+      "testing/test_pytester.py",
+      "src/_pytest/pytester.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/timing.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/python.py",
+      "testing/test_assertrewrite.py"
+    ],
+    "n_predictions": 22,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.19092086617893467
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/mark/__init__.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/tmpdir.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/monkeypatch.py",
+      "src/_pytest/mark/expression.py",
+      "testing/test_mark_expression.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.30260241349881345
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/terminal.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/tmpdir.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "testing/test_terminal.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "src/_pytest/main.py",
+      "testing/test_warnings.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.36005461457723403,
+      "ndcg10": 0.3212446320893053
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/tmpdir.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/terminal.py",
+      "testing/test_config.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "testing/test_tmpdir.py",
+      "src/_pytest/pathlib.py",
+      "src/_pytest/legacypath.py"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "testing/test_config.py",
+    "ground_truth": [
+      "src/_pytest/assertion/__init__.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py",
+      "src/_pytest/mark/__init__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/tmpdir.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_mark.py",
+      "testing/test_findpaths.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__main__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/main.py",
+      "src/_pytest/mark/structures.py"
+    ],
+    "n_predictions": 38,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.16666666666666666,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.3980628465882808
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "224e9ef86758841a716c43a2bc711e1f56934528",
+    "query_file": "src/_pytest/approx.py",
+    "ground_truth": [
+      "testing/python/approx.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "224e9ef86758841a716c43a2bc711e1f56934528",
+    "query_file": "testing/python/approx.py",
+    "ground_truth": [
+      "src/_pytest/approx.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/_pytest/timing.py",
+      "testing/conftest.py",
+      "testing/test_faulthandler.py",
+      "src/_pytest/assertion/util.py",
+      "testing/test_assertion.py"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/config/__init__.py",
+    "ground_truth": [
+      "src/_pytest/fixtures.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/python.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/terminal.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_warnings.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/terminal.py",
+      "testing/test_mark.py",
+      "src/_pytest/helpconfig.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_helpconfig.py"
+    ],
+    "n_predictions": 67,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.125,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.09010000865236768
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/fixtures.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/python.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/terminal.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "testing/python/fixtures.py",
+      "src/_pytest/python.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__init__.py",
+      "src/_pytest/unittest.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/_code/code.py",
+      "testing/code/test_excinfo.py",
+      "testing/test_doctest.py"
+    ],
+    "n_predictions": 45,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.125,
+      "r10": 0.25,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.24390331138078203
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/hookspec.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/python.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/terminal.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/main.py",
+      "src/_pytest/debugging.py",
+      "testing/test_config.py",
+      "src/_pytest/nodes.py",
+      "src/_pytest/capture.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/legacypath.py"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.125,
+      "r10": 0.125,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.2529427027676571
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/mark/structures.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/python.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/terminal.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "testing/typing_checks.py",
+      "testing/test_mark.py",
+      "src/_pytest/python.py",
+      "src/_pytest/fixtures.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/main.py",
+      "testing/test_config.py",
+      "doc/en/conf.py"
+    ],
+    "n_predictions": 29,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.375,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.4175736728926306
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/python.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/terminal.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/python/metafunc.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/unittest.py",
+      "src/pytest/__init__.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/mark/structures.py",
+      "testing/typing_checks.py",
+      "testing/python/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 49,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.375,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.49684601414843915
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/reports.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/python.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/terminal.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/deprecated.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/subtests.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/unittest.py",
+      "src/pytest/__init__.py",
+      "testing/test_subtests.py",
+      "testing/test_reports.py",
+      "testing/typing_checks.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.375,
+      "r10": 0.375,
+      "mrr": 1.0,
+      "ndcg5": 0.639945385422766,
+      "ndcg10": 0.4772656487866461
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/runner.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/python.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/terminal.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "testing/python/fixtures.py",
+      "src/_pytest/deprecated.py",
+      "testing/test_runner.py",
+      "testing/test_setuponly.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/debugging.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/subtests.py"
+    ],
+    "n_predictions": 32,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.4,
+      "r5": 0.125,
+      "r10": 0.5,
+      "mrr": 0.2,
+      "ndcg5": 0.13120507751234178,
+      "ndcg10": 0.3484091782607973
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/terminal.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/python.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/runner.py",
+      "testing/python/metafunc.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "testing/test_terminal.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "src/_pytest/main.py",
+      "testing/test_warnings.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/nodes.py"
+    ],
+    "n_predictions": 30,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.125,
+      "r10": 0.375,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.315526956404728
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "testing/python/metafunc.py",
+    "ground_truth": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/fixtures.py",
+      "src/_pytest/hookspec.py",
+      "src/_pytest/mark/structures.py",
+      "src/_pytest/python.py",
+      "src/_pytest/reports.py",
+      "src/_pytest/runner.py",
+      "src/_pytest/terminal.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "src/_pytest/python.py",
+      "src/_pytest/mark/structures.py",
+      "testing/python/fixtures.py",
+      "testing/test_unittest.py",
+      "src/_pytest/fixtures.py",
+      "testing/deprecated_test.py",
+      "src/_pytest/deprecated.py",
+      "testing/typing_checks.py"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.375,
+      "r10": 0.375,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.510383374527714
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "src/_pytest/config/findpaths.py",
+    "ground_truth": [
+      "testing/test_config.py",
+      "testing/test_doctest.py",
+      "testing/test_findpaths.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "testing/test_config.py",
+      "testing/test_findpaths.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/config/argparsing.py",
+      "testing/test_terminal.py"
+    ],
+    "n_predictions": 6,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "testing/test_config.py",
+    "ground_truth": [
+      "src/_pytest/config/findpaths.py",
+      "testing/test_doctest.py",
+      "testing/test_findpaths.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py",
+      "src/_pytest/config/findpaths.py",
+      "testing/test_mark.py",
+      "testing/test_findpaths.py",
+      "src/_pytest/deprecated.py",
+      "src/pytest/__main__.py",
+      "src/_pytest/terminal.py",
+      "src/_pytest/main.py",
+      "src/_pytest/mark/structures.py"
+    ],
+    "n_predictions": 38,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.41618115554873086,
+      "ndcg10": 0.41618115554873086
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "testing/test_doctest.py",
+    "ground_truth": [
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "testing/test_findpaths.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/fixtures.py",
+      "testing/_py/test_local.py",
+      "testing/test_mark_expression.py",
+      "testing/test_assertion.py",
+      "src/_pytest/doctest.py",
+      "src/_pytest/_code/code.py",
+      "src/_pytest/_py/path.py",
+      "src/_pytest/compat.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/junitxml.py"
+    ],
+    "n_predictions": 19,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1781695995,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "testing/test_findpaths.py",
+    "ground_truth": [
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "testing/test_doctest.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "src/_pytest/config/findpaths.py",
+      "testing/test_config.py",
+      "src/_pytest/config/__init__.py",
+      "src/_pytest/config/argparsing.py"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-08-10T19:31:06Z",
+  "titan_commit": "672f4225fccd17556af774b7048dba345a9b3082",
+  "total_repos": 12,
+  "repos": [
+    "requests",
+    "flask",
+    "django",
+    "nestjs",
+    "vite",
+    "fastapi",
+    "sqlalchemy",
+    "pytest",
+    "eslint",
+    "express",
+    "vue",
+    "prisma"
+  ],
+  "protocols": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "models": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "n_runs": 3,
+  "total_queries_evaluated": 14595,
+  "determinism_status": "PASS",
+  "runtime_seconds": 700.8
+}

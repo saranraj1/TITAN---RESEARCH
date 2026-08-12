@@ -76,49 +76,45 @@ def bootstrap_ci(
 
 
 def wilcoxon_signed_rank(diffs: list[float]) -> float:
-    """Wilcoxon signed-rank test p-value (two-tailed, exact for n<=25, normal approx otherwise).
+    """Wilcoxon signed-rank test p-value (two-tailed).
 
-    Returns approximate p-value. For n < 10, returns NaN (insufficient data).
+    Uses SciPy's stats.wilcoxon with zero_method='wilcox' as authoritative.
+    Returns 1.0 for zero-variance or empty samples, NaN for n < 10.
     """
     n = len(diffs)
     if n < 10:
         return float("nan")
 
-    # Remove zero differences
     nonzero = [d for d in diffs if d != 0.0]
-    n_nz = len(nonzero)
-    if n_nz == 0:
-        return 1.0  # No difference
-
-    # Rank absolute differences
-    abs_diffs = [(abs(d), i, d > 0) for i, d in enumerate(nonzero)]
-    abs_diffs.sort(key=lambda x: x[0])
-
-    # Assign ranks with midpoint tie-breaking
-    ranks = [0.0] * n_nz
-    i = 0
-    while i < n_nz:
-        j = i
-        while j < n_nz - 1 and abs_diffs[j][0] == abs_diffs[j + 1][0]:
-            j += 1
-        mid_rank = (i + j + 2) / 2.0  # 1-indexed average rank
-        for k in range(i, j + 1):
-            ranks[abs_diffs[k][1]] = mid_rank
-        i = j + 1
-
-    # W+ = sum of ranks for positive differences
-    w_plus = sum(r for r, (_, idx, pos) in zip(ranks, abs_diffs) if pos)
-
-    # Normal approximation (valid for n >= 10)
-    expected = n_nz * (n_nz + 1) / 4.0
-    variance = n_nz * (n_nz + 1) * (2 * n_nz + 1) / 24.0
-    if variance <= 0:
+    if len(nonzero) == 0:
         return 1.0
 
-    z = (w_plus - expected) / math.sqrt(variance)
-    # Two-tailed p-value via normal CDF approximation
-    p = 2.0 * _normal_cdf(-abs(z))
-    return p
+    try:
+        import scipy.stats as stats
+        res = stats.wilcoxon(diffs, zero_method="wilcox")
+        return float(res.pvalue)
+    except Exception:
+        # Fallback rank calculation with tie handling
+        abs_diffs = sorted([(abs(d), d > 0) for d in nonzero], key=lambda x: x[0])
+        n_nz = len(abs_diffs)
+        w_plus = 0.0
+        i = 0
+        while i < n_nz:
+            j = i
+            while j < n_nz - 1 and abs_diffs[j][0] == abs_diffs[j + 1][0]:
+                j += 1
+            mid_rank = (i + j + 2) / 2.0
+            for k in range(i, j + 1):
+                if abs_diffs[k][1]:
+                    w_plus += mid_rank
+            i = j + 1
+
+        expected = n_nz * (n_nz + 1) / 4.0
+        variance = n_nz * (n_nz + 1) * (2 * n_nz + 1) / 24.0
+        if variance <= 0:
+            return 1.0
+        z = (w_plus - expected) / math.sqrt(variance)
+        return 2.0 * _normal_cdf(-abs(z))
 
 
 def _normal_cdf(z: float) -> float:

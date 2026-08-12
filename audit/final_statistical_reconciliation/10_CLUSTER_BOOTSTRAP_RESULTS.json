@@ -1,0 +1,13 @@
+{
+  "n_cluster_resamples": 10000,
+  "cluster_ci_GA_95": [
+    0.13314750901136466,
+    0.26301985031600994
+  ],
+  "cluster_ci_GB_95": [
+    0.015021631210232523,
+    0.1509452997889647
+  ],
+  "strictly_positive_GA": true,
+  "strictly_positive_GB": true
+}

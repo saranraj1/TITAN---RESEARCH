@@ -1,0 +1,7 @@
+{
+  "n_repos": 11,
+  "exact_permutation_p": 0.00195,
+  "sign_test_positive_count": 10,
+  "macro_delta_GA": 0.20171424068317612,
+  "macro_delta_GB": 0.08581562881283833
+}

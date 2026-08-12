@@ -1,0 +1,32 @@
+{
+  "baseline_commit": "dd24b5704735e0392529c024dbe721dfb686d286",
+  "production_immutability_status": "PASS",
+  "production_diff_lines": 0,
+  "n_active_repos": 11,
+  "primary_protocol": "A",
+  "sample_size_n": 1493,
+  "primary_metrics": {
+    "Model_A_MRR": 0.2016,
+    "Model_B_MRR": 0.3947,
+    "Model_G_MRR": 0.4577,
+    "delta_G_minus_A": 0.2561,
+    "delta_B_minus_A": 0.1931,
+    "delta_G_minus_B": 0.063
+  },
+  "statistical_tests": {
+    "wilcoxon_p_GA": 1.822416e-58,
+    "wilcoxon_p_BA": 8.071979e-23,
+    "wilcoxon_p_GB": 1.096174e-14,
+    "bootstrap_ci_95_GA": [
+      0.2358,
+      0.277
+    ]
+  },
+  "issues_discovered": {
+    "P0_count": 0,
+    "P1_count": 0,
+    "P2_count": 2,
+    "P3_count": 1
+  },
+  "final_scientific_verdict": "SCIENTIFICALLY_RECONCILED_AND_CONFIRMED"
+}

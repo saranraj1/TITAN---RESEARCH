@@ -1,0 +1,74 @@
+{
+  "primary_protocol": "A",
+  "sample_units": {
+    "n_query_instances": 1493,
+    "n_unique_commits": 417,
+    "n_repo_commit_pairs": 417,
+    "n_active_repos": 11,
+    "active_repos": [
+      "django",
+      "eslint",
+      "express",
+      "fastapi",
+      "flask",
+      "nestjs",
+      "pytest",
+      "requests",
+      "sqlalchemy",
+      "vite",
+      "vue"
+    ]
+  },
+  "query_level_secondary": {
+    "mrr_A": 0.2016473162318785,
+    "mrr_B": 0.39473784043183047,
+    "mrr_G": 0.45774952470784613,
+    "delta_GA": 0.25610220847596765,
+    "delta_GB": 0.06301168427601567,
+    "bootstrap_ci_GA_95": [
+      0.256102208475967,
+      0.23588800521443787,
+      0.27617981358939664
+    ],
+    "wilcoxon_p_GA": 2.8600234892597607e-58
+  },
+  "commit_level_secondary": {
+    "mrr_A": 0.17348004984848447,
+    "mrr_B": 0.3592130168760748,
+    "mrr_G": 0.4355208154611849,
+    "delta_GA": 0.2620407656127004,
+    "delta_GB": 0.07630779858511005,
+    "bootstrap_ci_GA_95": [
+      0.2620407656127003,
+      0.23132838556398527,
+      0.292835315878291
+    ],
+    "wilcoxon_p_GA": 1.6959413830223926e-24
+  },
+  "repo_level_primary_conservative": {
+    "macro_mrr_A": 0.23427663415374161,
+    "macro_mrr_B": 0.3501752460240794,
+    "macro_mrr_G": 0.43599087483691773,
+    "macro_delta_GA": 0.20171424068317612,
+    "macro_delta_GB": 0.08581562881283833,
+    "macro_bootstrap_ci_GA_95": [
+      0.2017142406831761,
+      0.13540097718687358,
+      0.2616109599941386
+    ],
+    "wilcoxon_p_GA": 0.007645761692991631
+  },
+  "cluster_bootstrap_10k": {
+    "resampling_unit": "repository",
+    "cluster_ci_GA_95": [
+      0.13314750901136466,
+      0.26301985031600994
+    ],
+    "cluster_ci_GB_95": [
+      0.015021631210232523,
+      0.1509452997889647
+    ],
+    "strictly_positive_GA": true,
+    "strictly_positive_GB": true
+  }
+}

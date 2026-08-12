@@ -1,0 +1,1674 @@
+[
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "bbb2c93a2b31bd30924f32fe69a9acf41f9dfe35",
+    "query_file": "conf/globals.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "bbb2c93a2b31bd30924f32fe69a9acf41f9dfe35",
+    "query_file": "tests/lib/rules/no-undef.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "bbb2c93a2b31bd30924f32fe69a9acf41f9dfe35",
+    "query_file": "tests/lib/rules/utils/ast-utils.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "14207dee3939dc87cfa8b2fcfc271fff2cfd6471",
+    "query_file": "lib/rules/no-obj-calls.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "14207dee3939dc87cfa8b2fcfc271fff2cfd6471",
+    "query_file": "tests/lib/rules/no-obj-calls.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "586ec2f43092779acc957866db4abe999112d1e1",
+    "query_file": "docs/_examples/custom-rule-tutorial-code/enforce-foo-bar.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "586ec2f43092779acc957866db4abe999112d1e1",
+    "query_file": "lib/config/config.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "586ec2f43092779acc957866db4abe999112d1e1",
+    "query_file": "lib/linter/linter.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.16958010263680806
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "586ec2f43092779acc957866db4abe999112d1e1",
+    "query_file": "tests/lib/config/config.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "586ec2f43092779acc957866db4abe999112d1e1",
+    "query_file": "tests/lib/linter/linter.js",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.3391602052736161
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "586ec2f43092779acc957866db4abe999112d1e1",
+    "query_file": "tests/messages/messages.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "e7e1889fca9b6044e08f41b38df20a1ce45808c8",
+    "query_file": "tests/fixtures/parsers/babel-eslint10/object-pattern-with-rest-element.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "e7e1889fca9b6044e08f41b38df20a1ce45808c8",
+    "query_file": "tests/lib/rules/no-useless-rename.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "af764af0ec38225755fbf8a6f207f0c77b595a8d",
+    "query_file": "lib/config/flat-config-schema.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "af764af0ec38225755fbf8a6f207f0c77b595a8d",
+    "query_file": "tests/lib/config/flat-config-array.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "84a19d2c32255db6b9cfc08644a607aae6d5cb62",
+    "query_file": "lib/rules/no-async-promise-executor.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "84a19d2c32255db6b9cfc08644a607aae6d5cb62",
+    "query_file": "tests/lib/rules/no-async-promise-executor.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "14be92b6d1fa0923b8923830f2208e5e2705b002",
+    "query_file": "lib/linter/code-path-analysis/code-path-analyzer.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "14be92b6d1fa0923b8923830f2208e5e2705b002",
+    "query_file": "lib/linter/code-path-analysis/code-path-state.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "14be92b6d1fa0923b8923830f2208e5e2705b002",
+    "query_file": "lib/linter/code-path-analysis/code-path.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "14be92b6d1fa0923b8923830f2208e5e2705b002",
+    "query_file": "tests/lib/rules/no-useless-assignment.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "32cc7ab4ec653ce89da92deb5c40a9f4fc707fe5",
+    "query_file": "lib/rules/no-useless-concat.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "32cc7ab4ec653ce89da92deb5c40a9f4fc707fe5",
+    "query_file": "tests/performance/jshint.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "379571a975f2b24d88037b9de2e72ec61d004130",
+    "query_file": "lib/rules/no-unused-private-class-members.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "379571a975f2b24d88037b9de2e72ec61d004130",
+    "query_file": "tests/lib/rules/no-unused-private-class-members.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "6fb3685bcbe9a6f72fd7dfb9129686b6fb96b0bd",
+    "query_file": "lib/rules/no-unused-private-class-members.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "6fb3685bcbe9a6f72fd7dfb9129686b6fb96b0bd",
+    "query_file": "lib/rules/no-useless-constructor.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.19092086617893467
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "6fb3685bcbe9a6f72fd7dfb9129686b6fb96b0bd",
+    "query_file": "lib/rules/require-await.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "6fb3685bcbe9a6f72fd7dfb9129686b6fb96b0bd",
+    "query_file": "lib/rules/utils/ast-utils.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "6fb3685bcbe9a6f72fd7dfb9129686b6fb96b0bd",
+    "query_file": "tests/lib/rules/no-unused-private-class-members.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "6fb3685bcbe9a6f72fd7dfb9129686b6fb96b0bd",
+    "query_file": "tests/lib/rules/no-useless-constructor.js",
+    "model": "F",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.30260241349881345
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "6fb3685bcbe9a6f72fd7dfb9129686b6fb96b0bd",
+    "query_file": "tests/lib/rules/require-await.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "3ffb14ea517de750ed1181579ef844af342e4096",
+    "query_file": "docs/tools/prism-eslint-hook.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "3ffb14ea517de750ed1181579ef844af342e4096",
+    "query_file": "lib/linter/code-path-analysis/code-path-analyzer.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "b6ae5cf07b9b51802367539cb24b245b61eaa37c",
+    "query_file": "lib/config/config-loader.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "b6ae5cf07b9b51802367539cb24b245b61eaa37c",
+    "query_file": "tests/lib/config/config-loader.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "f078fef5005dceb14fc162aab7c7200e027688dd",
+    "query_file": "lib/eslint/eslint.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "f078fef5005dceb14fc162aab7c7200e027688dd",
+    "query_file": "tests/lib/eslint/eslint.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "eslint.config.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/capitalized-comments.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/eqeqeq.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/func-name-matching.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/init-declarations.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/logical-assignment-operators.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/max-classes-per-file.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/max-depth.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/max-lines-per-function.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/max-lines.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/max-nested-callbacks.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/max-params.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/max-statements.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/no-magic-numbers.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/no-restricted-exports.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/no-restricted-properties.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/no-restricted-syntax.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/no-unused-vars.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/object-shorthand.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "2099ed12a0a74c3d7f0808514362af2499b4fe2b",
+    "query_file": "lib/rules/one-var.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/class-methods-use-this.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/default-param-last.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/func-style.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/init-declarations.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/max-params.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-array-constructor.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-dupe-class-members.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-duplicate-imports.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-empty-function.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-invalid-this.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-loop-func.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-loss-of-precision.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-magic-numbers.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-restricted-globals.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-restricted-imports.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-shadow.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-unassigned-vars.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-unused-expressions.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-use-before-define.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-useless-constructor.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/no-var.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9da3c7bc92d9579f8db19ecb56e718538d09db2b",
+    "query_file": "lib/rules/prefer-arrow-callback.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9e37386aa7f2ce220b2ef74a6afbac5f6b3527c5",
+    "query_file": "tests/tools/code-sample-minimizer.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "9e37386aa7f2ce220b2ef74a6afbac5f6b3527c5",
+    "query_file": "tools/code-sample-minimizer.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "450040bd89b989b3531824c6be45feb5fe3d936b",
+    "query_file": "lib/config-api.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "450040bd89b989b3531824c6be45feb5fe3d936b",
+    "query_file": "lib/types/config-api.d.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "450040bd89b989b3531824c6be45feb5fe3d936b",
+    "query_file": "tests/lib/config-api.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "450040bd89b989b3531824c6be45feb5fe3d936b",
+    "query_file": "tests/lib/types/types.test.ts",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "1a45ec596af1dd5f880e6874cb8f24dafb6a7ecf",
+    "query_file": "lib/rules/for-direction.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "eslint",
+    "repo_sha": "585ef37516c0dc29ddb91ce2a2cdcc46fdbbd610",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "1a45ec596af1dd5f880e6874cb8f24dafb6a7ecf",
+    "query_file": "tests/lib/rules/for-direction.js",
+    "model": "F",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

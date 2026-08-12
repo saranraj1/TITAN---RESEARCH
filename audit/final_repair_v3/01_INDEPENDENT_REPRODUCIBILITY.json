@@ -1,0 +1,11 @@
+{
+  "execution_mode": "GENUINE_INDEPENDENT_EXECUTION",
+  "copytree_shortcut_present": false,
+  "run_hashes": {
+    "run_1": "fc53b01d6fb4a2d55c6528285c4e9df20f521f1770602e65091eeafc7045fc60",
+    "run_2": "fc53b01d6fb4a2d55c6528285c4e9df20f521f1770602e65091eeafc7045fc60",
+    "run_3": "fc53b01d6fb4a2d55c6528285c4e9df20f521f1770602e65091eeafc7045fc60"
+  },
+  "determinism_violations": 0,
+  "verdict": "GENUINE_DETERMINISM_CONFIRMED"
+}

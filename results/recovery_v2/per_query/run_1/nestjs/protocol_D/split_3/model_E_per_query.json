@@ -1,0 +1,1332 @@
+[
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9226a6f6134741976144b967585967f3823f755a",
+    "query_file": "packages/common/decorators/core/use-pipes.decorator.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9226a6f6134741976144b967585967f3823f755a",
+    "query_file": "packages/common/test/decorators/use-pipes.decorator.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "33515ed0576ed47bf7c9fe1cba85cf5b9bfe52de",
+    "query_file": "packages/common/pipes/file/file-type.validator.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "33515ed0576ed47bf7c9fe1cba85cf5b9bfe52de",
+    "query_file": "packages/common/test/pipes/file/file-type.validator.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/hooks/e2e/enable-shutdown-hook.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/lazy-modules/src/eager.module.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/nest-application/get-url/e2e/express.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/nest-application/get-url/e2e/fastify.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/nest-application/get-url/e2e/utils.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/repl/e2e/repl-process.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "integration/scopes/e2e/transient-scope.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/injector/injector.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.07692307692307693,
+      "r10": 0.07692307692307693,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.22009176629808017
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/injector/module-ref.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/nest-factory.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.07692307692307693,
+      "r10": 0.07692307692307693,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.22009176629808017
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/core/test/injector/nested-transient-isolation.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/testing/testing-injector.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2e290c69c952e71a9fb8b6bef31e71d0307ce88b",
+    "query_file": "packages/testing/testing-module.builder.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d48f21d4a9c29340b20411c459c3d4cc340596da",
+    "query_file": "integration/injector/e2e/injector.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d48f21d4a9c29340b20411c459c3d4cc340596da",
+    "query_file": "packages/core/injector/injector.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/errors/exceptions/invalid-class-module.exception.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/errors/messages.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/scanner.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "79919b1aa85fd5004f948c86ac447faae0da360b",
+    "query_file": "packages/core/test/errors/test/messages.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/errors/exceptions/invalid-module.exception.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/errors/messages.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/scanner.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "16aceab9b21bf3e4b79e3b1f32a91e139e0e5250",
+    "query_file": "packages/core/test/errors/test/messages.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "260b8ece26ad772e112c955e9d97ae973b866b3c",
+    "query_file": "packages/core/injector/injector.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "260b8ece26ad772e112c955e9d97ae973b866b3c",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d956db4c104c22172c3466344b50c017267aca23",
+    "query_file": "packages/core/nest-application.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d956db4c104c22172c3466344b50c017267aca23",
+    "query_file": "packages/core/test/nest-application.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/injector/e2e/scoped-instances.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/microservices/e2e/math-grpc.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/scopes/e2e/durable-providers.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/scopes/e2e/request-modules-scope.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "f70f4ba506cdc50e2dca4ea2f5ad00c3bd6fc942",
+    "query_file": "integration/scopes/e2e/request-scope.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5de10dfb5d46057d9fde73b8f62e58783db0addb",
+    "query_file": "packages/core/injector/injector.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5de10dfb5d46057d9fde73b8f62e58783db0addb",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5de10dfb5d46057d9fde73b8f62e58783db0addb",
+    "query_file": "packages/core/test/nest-application-context.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4c07009fce4bd4997bee50a4f5de1c7a312a5dfe",
+    "query_file": "packages/core/injector/instance-wrapper.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4c07009fce4bd4997bee50a4f5de1c7a312a5dfe",
+    "query_file": "packages/core/test/injector/instance-wrapper.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "1b8c8b00f738c756e917bad6470b3f0b566c50b3",
+    "query_file": "packages/core/injector/instance-wrapper.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "1b8c8b00f738c756e917bad6470b3f0b566c50b3",
+    "query_file": "packages/core/test/injector/instance-wrapper.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "7b5ca835a6ea449476107595416c93cf775c5786",
+    "query_file": "packages/core/router/router-response-controller.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "7b5ca835a6ea449476107595416c93cf775c5786",
+    "query_file": "packages/core/test/router/router-response-controller.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "134f6ab4a77133001cb406a707b0f04ca4c91540",
+    "query_file": "packages/microservices/client/client-redis.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "134f6ab4a77133001cb406a707b0f04ca4c91540",
+    "query_file": "packages/microservices/test/client/client-redis.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.843537875344446
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.843537875344446
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.843537875344446
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "packages/core/helpers/handler-metadata-storage.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "packages/core/router/router-execution-context.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.843537875344446
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "55cd6991f7e68d64ba8be93236d2857a47229247",
+    "query_file": "packages/core/test/router/router-execution-context.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.8,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.8687949224876582,
+      "ndcg10": 0.8687949224876582
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "149229c1b484133e5e53f345926eb434a52786c7",
+    "query_file": "integration/hello-world/e2e/middleware-fastify.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "149229c1b484133e5e53f345926eb434a52786c7",
+    "query_file": "packages/platform-fastify/adapters/fastify-adapter.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "packages/core/router/router-response-controller.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8318724637288826,
+      "ndcg10": 0.9619991470595832
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d152eec8ebba6a38eb448021a83018b43372192e",
+    "query_file": "packages/core/test/router/router-response-controller.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9828920819566879,
+      "ndcg10": 0.9828920819566879
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "integration/nest-application/sse/e2e/express.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "integration/nest-application/sse/e2e/fastify.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "integration/nest-application/sse/src/app.controller.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "packages/core/router/router-response-controller.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8318724637288826,
+      "ndcg10": 0.9619991470595832
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "5c5e9bae643f831683bdc0d63ef1dee788e40162",
+    "query_file": "packages/core/test/router/router-response-controller.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9828920819566879,
+      "ndcg10": 0.9828920819566879
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "eccf5b2547103cb6e87d275746a354fa5cdf165b",
+    "query_file": "packages/core/injector/injector.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "eccf5b2547103cb6e87d275746a354fa5cdf165b",
+    "query_file": "packages/core/test/injector/injector.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2f286d82b3f1acc4718174d27ce9396c21fde136",
+    "query_file": "integration/hello-world/e2e/middleware-fastify.spec.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "nestjs",
+    "repo_sha": "1a8c273683db344c50f7aa883376fec934fa6b34",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2f286d82b3f1acc4718174d27ce9396c21fde136",
+    "query_file": "packages/platform-fastify/adapters/fastify-adapter.ts",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

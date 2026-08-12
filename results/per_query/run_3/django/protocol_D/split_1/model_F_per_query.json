@@ -1,0 +1,3294 @@
+[
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "7ae70e7504b98553ab3537be84f930ea7e28c3c9",
+    "query_file": "scripts/do_django_release.py",
+    "ground_truth": [
+      "scripts/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "7ae70e7504b98553ab3537be84f930ea7e28c3c9",
+    "query_file": "scripts/tests.py",
+    "ground_truth": [
+      "scripts/do_django_release.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "6e15ac8066312328de279e3e072667416c205bfc",
+    "query_file": "django/http/response.py",
+    "ground_truth": [
+      "tests/httpwrappers/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/responses/tests.py",
+      "tests/httpwrappers/tests.py"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "6e15ac8066312328de279e3e072667416c205bfc",
+    "query_file": "tests/httpwrappers/tests.py",
+    "ground_truth": [
+      "django/http/response.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "django/http/response.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "8f84f269353e242e72eea55aa58df92d87df0453",
+    "query_file": "django/contrib/auth/__init__.py",
+    "ground_truth": [
+      "tests/auth_tests/test_middleware.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "8f84f269353e242e72eea55aa58df92d87df0453",
+    "query_file": "tests/auth_tests/test_middleware.py",
+    "ground_truth": [
+      "django/contrib/auth/__init__.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "2c8c0ca0a0b73b167c29db506f810c318f915587",
+    "query_file": "django/contrib/auth/management/commands/createsuperuser.py",
+    "ground_truth": [
+      "tests/auth_tests/models/__init__.py",
+      "tests/auth_tests/models/no_natural_key.py",
+      "tests/auth_tests/test_management.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "2c8c0ca0a0b73b167c29db506f810c318f915587",
+    "query_file": "tests/auth_tests/models/__init__.py",
+    "ground_truth": [
+      "django/contrib/auth/management/commands/createsuperuser.py",
+      "tests/auth_tests/models/no_natural_key.py",
+      "tests/auth_tests/test_management.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "2c8c0ca0a0b73b167c29db506f810c318f915587",
+    "query_file": "tests/auth_tests/models/no_natural_key.py",
+    "ground_truth": [
+      "django/contrib/auth/management/commands/createsuperuser.py",
+      "tests/auth_tests/models/__init__.py",
+      "tests/auth_tests/test_management.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "2c8c0ca0a0b73b167c29db506f810c318f915587",
+    "query_file": "tests/auth_tests/test_management.py",
+    "ground_truth": [
+      "django/contrib/auth/management/commands/createsuperuser.py",
+      "tests/auth_tests/models/__init__.py",
+      "tests/auth_tests/models/no_natural_key.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "ea9742c6d02edf64fc0969f21506f2048c976051",
+    "query_file": "django/core/serializers/json.py",
+    "ground_truth": [
+      "tests/serializers/test_json.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "ea9742c6d02edf64fc0969f21506f2048c976051",
+    "query_file": "tests/serializers/test_json.py",
+    "ground_truth": [
+      "django/core/serializers/json.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "804660d685a5abd49fc66ba20c98d1a523f28f9f",
+    "query_file": "django/contrib/admindocs/utils.py",
+    "ground_truth": [
+      "django/contrib/admindocs/views.py",
+      "django/urls/utils.py",
+      "tests/admin_docs/test_views.py",
+      "tests/urlpatterns/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "804660d685a5abd49fc66ba20c98d1a523f28f9f",
+    "query_file": "django/contrib/admindocs/views.py",
+    "ground_truth": [
+      "django/contrib/admindocs/utils.py",
+      "django/urls/utils.py",
+      "tests/admin_docs/test_views.py",
+      "tests/urlpatterns/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "804660d685a5abd49fc66ba20c98d1a523f28f9f",
+    "query_file": "django/urls/utils.py",
+    "ground_truth": [
+      "django/contrib/admindocs/utils.py",
+      "django/contrib/admindocs/views.py",
+      "tests/admin_docs/test_views.py",
+      "tests/urlpatterns/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "804660d685a5abd49fc66ba20c98d1a523f28f9f",
+    "query_file": "tests/admin_docs/test_views.py",
+    "ground_truth": [
+      "django/contrib/admindocs/utils.py",
+      "django/contrib/admindocs/views.py",
+      "django/urls/utils.py",
+      "tests/urlpatterns/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "804660d685a5abd49fc66ba20c98d1a523f28f9f",
+    "query_file": "tests/urlpatterns/tests.py",
+    "ground_truth": [
+      "django/contrib/admindocs/utils.py",
+      "django/contrib/admindocs/views.py",
+      "django/urls/utils.py",
+      "tests/admin_docs/test_views.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "22d25eff1510eb157be3ef02984869b1309ec15d",
+    "query_file": "django/urls/utils.py",
+    "ground_truth": [
+      "tests/urlpatterns/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "22d25eff1510eb157be3ef02984869b1309ec15d",
+    "query_file": "tests/urlpatterns/tests.py",
+    "ground_truth": [
+      "django/urls/utils.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "django/core/management/commands/listurls.py",
+    "ground_truth": [
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/app_with_urls/views.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "django/utils/termcolors.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/app_with_urls/views.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "tests/admin_scripts/app_with_urls/__init__.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/app_with_urls/views.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "tests/admin_scripts/app_with_urls/root_urls.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/app_with_urls/views.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "tests/admin_scripts/app_with_urls/urls_cbv.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/app_with_urls/views.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/app_with_urls/views.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "tests/admin_scripts/app_with_urls/urls_nons.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/views.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "tests/admin_scripts/app_with_urls/views.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/tests.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "9383fae0d55a553be3bda620db87fa9ee8a81478",
+    "query_file": "tests/admin_scripts/tests.py",
+    "ground_truth": [
+      "django/core/management/commands/listurls.py",
+      "django/utils/termcolors.py",
+      "tests/admin_scripts/app_with_urls/__init__.py",
+      "tests/admin_scripts/app_with_urls/root_urls.py",
+      "tests/admin_scripts/app_with_urls/urls_cbv.py",
+      "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+      "tests/admin_scripts/app_with_urls/urls_nons.py",
+      "tests/admin_scripts/app_with_urls/views.py"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "ba70e1bcdd8dc879c7d5fc7a3d12b5831eb08540",
+    "query_file": "django/http/request.py",
+    "ground_truth": [
+      "tests/asgi/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "ba70e1bcdd8dc879c7d5fc7a3d12b5831eb08540",
+    "query_file": "tests/asgi/tests.py",
+    "ground_truth": [
+      "django/http/request.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "672cfaa53c72dd67fb54ecbdd904ea364d2951c4",
+    "query_file": "scripts/pr_quality/check_pr.py",
+    "ground_truth": [
+      "scripts/pr_quality/errors.py",
+      "scripts/pr_quality/tests/test_check_pr.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "672cfaa53c72dd67fb54ecbdd904ea364d2951c4",
+    "query_file": "scripts/pr_quality/errors.py",
+    "ground_truth": [
+      "scripts/pr_quality/check_pr.py",
+      "scripts/pr_quality/tests/test_check_pr.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "672cfaa53c72dd67fb54ecbdd904ea364d2951c4",
+    "query_file": "scripts/pr_quality/tests/test_check_pr.py",
+    "ground_truth": [
+      "scripts/pr_quality/check_pr.py",
+      "scripts/pr_quality/errors.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "70d36515b9cc71700105a14b275583070d48b689",
+    "query_file": "django/conf/global_settings.py",
+    "ground_truth": [
+      "django/core/signing.py",
+      "django/http/request.py",
+      "django/http/response.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "70d36515b9cc71700105a14b275583070d48b689",
+    "query_file": "django/core/signing.py",
+    "ground_truth": [
+      "django/conf/global_settings.py",
+      "django/http/request.py",
+      "django/http/response.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "70d36515b9cc71700105a14b275583070d48b689",
+    "query_file": "django/http/request.py",
+    "ground_truth": [
+      "django/conf/global_settings.py",
+      "django/core/signing.py",
+      "django/http/response.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "70d36515b9cc71700105a14b275583070d48b689",
+    "query_file": "django/http/response.py",
+    "ground_truth": [
+      "django/conf/global_settings.py",
+      "django/core/signing.py",
+      "django/http/request.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "tests/responses/tests.py",
+      "tests/httpwrappers/tests.py"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "70d36515b9cc71700105a14b275583070d48b689",
+    "query_file": "tests/signed_cookies_tests/tests.py",
+    "ground_truth": [
+      "django/conf/global_settings.py",
+      "django/core/signing.py",
+      "django/http/request.py",
+      "django/http/response.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "df887f50198593a0e5b4638bfddbbd43a30fd276",
+    "query_file": "django/core/mail/backends/smtp.py",
+    "ground_truth": [
+      "tests/mail/test_backends.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/mail/test_backends.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "df887f50198593a0e5b4638bfddbbd43a30fd276",
+    "query_file": "tests/mail/test_backends.py",
+    "ground_truth": [
+      "django/core/mail/backends/smtp.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "django/core/mail/backends/smtp.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "d618d7ae4fec727d5b582bd24f803c28d17bf7cd",
+    "query_file": "django/middleware/cache.py",
+    "ground_truth": [
+      "tests/cache/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "d618d7ae4fec727d5b582bd24f803c28d17bf7cd",
+    "query_file": "tests/cache/tests.py",
+    "ground_truth": [
+      "django/middleware/cache.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2faa8e895926ac5d63f72879b5ccf671b5b4ba9",
+    "query_file": "django/middleware/cache.py",
+    "ground_truth": [
+      "tests/cache/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2faa8e895926ac5d63f72879b5ccf671b5b4ba9",
+    "query_file": "tests/cache/tests.py",
+    "ground_truth": [
+      "django/middleware/cache.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "42aa0b3364d312e7c6472258d8b0e9c0277fbf22",
+    "query_file": "django/utils/cache.py",
+    "ground_truth": [
+      "tests/cache/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "42aa0b3364d312e7c6472258d8b0e9c0277fbf22",
+    "query_file": "tests/cache/tests.py",
+    "ground_truth": [
+      "django/utils/cache.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "3328078a01f5268f9b8659f56fd28c5a2ed083dc",
+    "query_file": "django/conf/__init__.py",
+    "ground_truth": [
+      "django/conf/global_settings.py",
+      "django/core/signing.py",
+      "tests/deprecation/test_signed_cookie_legacy_salt_fallback.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "tests/deprecation/test_use_blank_choice_dash.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "3328078a01f5268f9b8659f56fd28c5a2ed083dc",
+    "query_file": "django/conf/global_settings.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/core/signing.py",
+      "tests/deprecation/test_signed_cookie_legacy_salt_fallback.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "3328078a01f5268f9b8659f56fd28c5a2ed083dc",
+    "query_file": "django/core/signing.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/conf/global_settings.py",
+      "tests/deprecation/test_signed_cookie_legacy_salt_fallback.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "3328078a01f5268f9b8659f56fd28c5a2ed083dc",
+    "query_file": "tests/deprecation/test_signed_cookie_legacy_salt_fallback.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/conf/global_settings.py",
+      "django/core/signing.py",
+      "tests/signed_cookies_tests/tests.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "3328078a01f5268f9b8659f56fd28c5a2ed083dc",
+    "query_file": "tests/signed_cookies_tests/tests.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/conf/global_settings.py",
+      "django/core/signing.py",
+      "tests/deprecation/test_signed_cookie_legacy_salt_fallback.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "4bbc27c8686f10f9556cef02dbfa9f5157fbcf56",
+    "query_file": "django/db/backends/base/features.py",
+    "ground_truth": [
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/models/lookups.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "4bbc27c8686f10f9556cef02dbfa9f5157fbcf56",
+    "query_file": "django/db/backends/base/operations.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/models/lookups.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "4bbc27c8686f10f9556cef02dbfa9f5157fbcf56",
+    "query_file": "django/db/backends/mysql/operations.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/base/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/models/lookups.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "4bbc27c8686f10f9556cef02dbfa9f5157fbcf56",
+    "query_file": "django/db/backends/oracle/operations.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/models/lookups.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "4bbc27c8686f10f9556cef02dbfa9f5157fbcf56",
+    "query_file": "django/db/backends/postgresql/features.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/models/lookups.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "4bbc27c8686f10f9556cef02dbfa9f5157fbcf56",
+    "query_file": "django/db/models/lookups.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/backends/postgresql/features.py",
+      "tests/lookup/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "4bbc27c8686f10f9556cef02dbfa9f5157fbcf56",
+    "query_file": "tests/lookup/tests.py",
+    "ground_truth": [
+      "django/db/backends/base/features.py",
+      "django/db/backends/base/operations.py",
+      "django/db/backends/mysql/operations.py",
+      "django/db/backends/oracle/operations.py",
+      "django/db/backends/postgresql/features.py",
+      "django/db/models/lookups.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2348c85fc6c20087935c74cd99340dd4ef2dcdc",
+    "query_file": "django/db/models/base.py",
+    "ground_truth": [
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2348c85fc6c20087935c74cd99340dd4ef2dcdc",
+    "query_file": "tests/basic/tests.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2348c85fc6c20087935c74cd99340dd4ef2dcdc",
+    "query_file": "tests/composite_pk/models/__init__.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2348c85fc6c20087935c74cd99340dd4ef2dcdc",
+    "query_file": "tests/composite_pk/models/tenant.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2348c85fc6c20087935c74cd99340dd4ef2dcdc",
+    "query_file": "tests/composite_pk/tests.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/inline_formsets/models.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2348c85fc6c20087935c74cd99340dd4ef2dcdc",
+    "query_file": "tests/inline_formsets/models.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/tests.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a2348c85fc6c20087935c74cd99340dd4ef2dcdc",
+    "query_file": "tests/inline_formsets/tests.py",
+    "ground_truth": [
+      "django/db/models/base.py",
+      "tests/basic/tests.py",
+      "tests/composite_pk/models/__init__.py",
+      "tests/composite_pk/models/tenant.py",
+      "tests/composite_pk/tests.py",
+      "tests/inline_formsets/models.py"
+    ],
+    "n_ground_truth": 6,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "57c8c8b107248a3358dd26276ac497c577454011",
+    "query_file": "django/contrib/admin/checks.py",
+    "ground_truth": [
+      "django/contrib/admin/options.py",
+      "tests/admin_inlines/admin.py",
+      "tests/admin_inlines/models.py",
+      "tests/admin_inlines/tests.py",
+      "tests/modeladmin/test_checks.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "django/contrib/admin/options.py",
+      "django/contrib/admin/__init__.py",
+      "django/contrib/admin/decorators.py",
+      "django/contrib/admin/templatetags/admin_modify.py",
+      "tests/admin_views/admin.py",
+      "tests/admin_views/models.py",
+      "tests/admin_views/test_actions.py",
+      "tests/modeladmin/test_actions.py",
+      "tests/modeladmin/test_checks.py",
+      "tests/modeladmin/tests.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.2,
+      "r10": 0.4,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.4412576003965278
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "57c8c8b107248a3358dd26276ac497c577454011",
+    "query_file": "django/contrib/admin/options.py",
+    "ground_truth": [
+      "django/contrib/admin/checks.py",
+      "tests/admin_inlines/admin.py",
+      "tests/admin_inlines/models.py",
+      "tests/admin_inlines/tests.py",
+      "tests/modeladmin/test_checks.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "tests/admin_views/test_actions.py",
+      "tests/admin_views/admin.py",
+      "tests/admin_views/models.py",
+      "django/contrib/admin/checks.py",
+      "tests/admin_views/tests.py",
+      "django/contrib/admin/__init__.py",
+      "django/contrib/admin/decorators.py",
+      "django/contrib/admin/templatetags/admin_modify.py",
+      "tests/modeladmin/test_actions.py",
+      "tests/modeladmin/test_checks.py"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.2,
+      "r10": 0.4,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.24410763567406352
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "57c8c8b107248a3358dd26276ac497c577454011",
+    "query_file": "tests/admin_inlines/admin.py",
+    "ground_truth": [
+      "django/contrib/admin/checks.py",
+      "django/contrib/admin/options.py",
+      "tests/admin_inlines/models.py",
+      "tests/admin_inlines/tests.py",
+      "tests/modeladmin/test_checks.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "57c8c8b107248a3358dd26276ac497c577454011",
+    "query_file": "tests/admin_inlines/models.py",
+    "ground_truth": [
+      "django/contrib/admin/checks.py",
+      "django/contrib/admin/options.py",
+      "tests/admin_inlines/admin.py",
+      "tests/admin_inlines/tests.py",
+      "tests/modeladmin/test_checks.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "57c8c8b107248a3358dd26276ac497c577454011",
+    "query_file": "tests/admin_inlines/tests.py",
+    "ground_truth": [
+      "django/contrib/admin/checks.py",
+      "django/contrib/admin/options.py",
+      "tests/admin_inlines/admin.py",
+      "tests/admin_inlines/models.py",
+      "tests/modeladmin/test_checks.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "57c8c8b107248a3358dd26276ac497c577454011",
+    "query_file": "tests/modeladmin/test_checks.py",
+    "ground_truth": [
+      "django/contrib/admin/checks.py",
+      "django/contrib/admin/options.py",
+      "tests/admin_inlines/admin.py",
+      "tests/admin_inlines/models.py",
+      "tests/admin_inlines/tests.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "django/contrib/admin/checks.py",
+      "django/contrib/admin/options.py",
+      "tests/modeladmin/tests.py"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.4,
+      "r10": 0.4,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.5531464700081437
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a7a57a21a8cf42ecc767c204f7939ad4419ae25f",
+    "query_file": "django/core/cache/backends/db.py",
+    "ground_truth": [
+      "tests/cache/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "a7a57a21a8cf42ecc767c204f7939ad4419ae25f",
+    "query_file": "tests/cache/tests.py",
+    "ground_truth": [
+      "django/core/cache/backends/db.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "526b1b414d8e215bf627b5722df12a09346dbf6b",
+    "query_file": "django/middleware/http.py",
+    "ground_truth": [
+      "django/utils/cache.py",
+      "django/utils/http.py",
+      "tests/cache/tests.py",
+      "tests/middleware/tests.py",
+      "tests/utils_tests/test_http.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "526b1b414d8e215bf627b5722df12a09346dbf6b",
+    "query_file": "django/utils/cache.py",
+    "ground_truth": [
+      "django/middleware/http.py",
+      "django/utils/http.py",
+      "tests/cache/tests.py",
+      "tests/middleware/tests.py",
+      "tests/utils_tests/test_http.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "526b1b414d8e215bf627b5722df12a09346dbf6b",
+    "query_file": "django/utils/http.py",
+    "ground_truth": [
+      "django/middleware/http.py",
+      "django/utils/cache.py",
+      "tests/cache/tests.py",
+      "tests/middleware/tests.py",
+      "tests/utils_tests/test_http.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "526b1b414d8e215bf627b5722df12a09346dbf6b",
+    "query_file": "tests/cache/tests.py",
+    "ground_truth": [
+      "django/middleware/http.py",
+      "django/utils/cache.py",
+      "django/utils/http.py",
+      "tests/middleware/tests.py",
+      "tests/utils_tests/test_http.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "526b1b414d8e215bf627b5722df12a09346dbf6b",
+    "query_file": "tests/middleware/tests.py",
+    "ground_truth": [
+      "django/middleware/http.py",
+      "django/utils/cache.py",
+      "django/utils/http.py",
+      "tests/cache/tests.py",
+      "tests/utils_tests/test_http.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "526b1b414d8e215bf627b5722df12a09346dbf6b",
+    "query_file": "tests/utils_tests/test_http.py",
+    "ground_truth": [
+      "django/middleware/http.py",
+      "django/utils/cache.py",
+      "django/utils/http.py",
+      "tests/cache/tests.py",
+      "tests/middleware/tests.py"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "71af23d1f4678c4bf052e051d72e8928e1697de3",
+    "query_file": "django/forms/widgets.py",
+    "ground_truth": [
+      "tests/forms_tests/widget_tests/test_widget.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "tests/forms_tests/tests/test_media.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "71af23d1f4678c4bf052e051d72e8928e1697de3",
+    "query_file": "tests/forms_tests/widget_tests/test_widget.py",
+    "ground_truth": [
+      "django/forms/widgets.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "142b881cecaddc334cabec139e701c0e4b9798da",
+    "query_file": "django/middleware/cache.py",
+    "ground_truth": [
+      "tests/cache/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "142b881cecaddc334cabec139e701c0e4b9798da",
+    "query_file": "tests/cache/tests.py",
+    "ground_truth": [
+      "django/middleware/cache.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "46c5e76f0bcc76bfce19ad7ba07f716fc653a822",
+    "query_file": "django/core/management/templates.py",
+    "ground_truth": [
+      "tests/admin_scripts/tests.py",
+      "tests/admin_scripts/urls.py",
+      "tests/admin_scripts/views.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "46c5e76f0bcc76bfce19ad7ba07f716fc653a822",
+    "query_file": "tests/admin_scripts/tests.py",
+    "ground_truth": [
+      "django/core/management/templates.py",
+      "tests/admin_scripts/urls.py",
+      "tests/admin_scripts/views.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "46c5e76f0bcc76bfce19ad7ba07f716fc653a822",
+    "query_file": "tests/admin_scripts/urls.py",
+    "ground_truth": [
+      "django/core/management/templates.py",
+      "tests/admin_scripts/tests.py",
+      "tests/admin_scripts/views.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "46c5e76f0bcc76bfce19ad7ba07f716fc653a822",
+    "query_file": "tests/admin_scripts/views.py",
+    "ground_truth": [
+      "django/core/management/templates.py",
+      "tests/admin_scripts/tests.py",
+      "tests/admin_scripts/urls.py"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "867c7c0451f2e67e715da5b55b5bf6696747fdc3",
+    "query_file": "django/core/cache/backends/db.py",
+    "ground_truth": [
+      "tests/cache/tests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "867c7c0451f2e67e715da5b55b5bf6696747fdc3",
+    "query_file": "tests/cache/tests.py",
+    "ground_truth": [
+      "django/core/cache/backends/db.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/conf/__init__.py",
+    "ground_truth": [
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "tests/deprecation/test_use_blank_choice_dash.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/contrib/admin/options.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "tests/admin_views/test_actions.py",
+      "tests/admin_views/admin.py",
+      "tests/admin_views/models.py",
+      "django/contrib/admin/checks.py",
+      "tests/admin_views/tests.py",
+      "django/contrib/admin/__init__.py",
+      "django/contrib/admin/decorators.py",
+      "django/contrib/admin/templatetags/admin_modify.py",
+      "tests/modeladmin/test_actions.py",
+      "tests/modeladmin/test_checks.py"
+    ],
+    "n_predictions": 11,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/core/mail/deprecation.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/core/signing.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/db/models/fields/__init__.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/db/models/fields/json.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/db/models/query.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "tests/aggregation_regress/tests.py",
+      "tests/defer/tests.py",
+      "tests/gis_tests/relatedapp/tests.py",
+      "tests/model_fields/test_booleanfield.py",
+      "tests/model_inheritance_regress/tests.py",
+      "tests/queries/tests.py",
+      "tests/select_related/tests.py",
+      "tests/select_related_onetoone/tests.py"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.11764705882352941,
+      "r10": 0.11764705882352941,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.3589542101716347
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/db/models/sql/compiler.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "tests/queries/test_qs_combinators.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/query.py",
+      "django/db/backends/oracle/features.py"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.11764705882352941,
+      "r10": 0.11764705882352941,
+      "mrr": 0.5,
+      "ndcg5": 0.38356636737133565,
+      "ndcg10": 0.2489083270225946
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/db/models/sql/query.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "tests/queries/test_qs_combinators.py"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.11764705882352941,
+      "r10": 0.11764705882352941,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.3589542101716347
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/db/transaction.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "tests/transactions/tests.py"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/http/response.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "tests/responses/tests.py",
+      "tests/httpwrappers/tests.py"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/template/base.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [
+      "django/contrib/admin/templatetags/base.py",
+      "django/template/library.py",
+      "django/utils/inspect.py"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/utils/crypto.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/utils/deprecation.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/utils/log.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "django/utils/warnings.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "tests/deprecation/tests.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "tests/deprecation/tests.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/utils_tests/test_warnings.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "django",
+    "repo_sha": "c9eb16a87e60c305fb3651459639f647cce498db",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1779738736,
+    "test_commit_sha": "f970a98e464320c09dde8d45009eadfb4d038a57",
+    "query_file": "tests/utils_tests/test_warnings.py",
+    "ground_truth": [
+      "django/conf/__init__.py",
+      "django/contrib/admin/options.py",
+      "django/core/mail/deprecation.py",
+      "django/core/signing.py",
+      "django/db/models/fields/__init__.py",
+      "django/db/models/fields/json.py",
+      "django/db/models/query.py",
+      "django/db/models/sql/compiler.py",
+      "django/db/models/sql/query.py",
+      "django/db/transaction.py",
+      "django/http/response.py",
+      "django/template/base.py",
+      "django/utils/crypto.py",
+      "django/utils/deprecation.py",
+      "django/utils/log.py",
+      "django/utils/warnings.py",
+      "tests/deprecation/tests.py"
+    ],
+    "n_ground_truth": 17,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

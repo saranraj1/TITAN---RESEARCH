@@ -1,0 +1,916 @@
+[
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "2ced1fe4e4e480ed78cb7aa5c78319e57bfa7783",
+    "query_file": "packages/vite/src/node/nativeConfigCompat.ts",
+    "ground_truth": [
+      "packages/vite/src/node/utils.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/entry/vite.config.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/cjs-imports-esm/esm-helper.mjs",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/cjs-imports-esm/vite.config.cjs",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/cjs/vite.config.cjs",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/clean/helper.js",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/clean/vite.config.js",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/directory-index/plugins/index.js",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/directory-index/vite.config.js",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/dirname/vite.config.js"
+    ],
+    "n_predictions": 31,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "2ced1fe4e4e480ed78cb7aa5c78319e57bfa7783",
+    "query_file": "packages/vite/src/node/utils.ts",
+    "ground_truth": [
+      "packages/vite/src/node/nativeConfigCompat.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/__tests__/utils.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/logger.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/server/index.ts"
+    ],
+    "n_predictions": 1505,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "packages/vite/src/shared/hmr.ts",
+    "ground_truth": [
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr-ssr/file-delete-restore/child.js",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr-ssr/hmr.ts",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr-ssr/hotData.js",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr/__tests__/hmr.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr/file-delete-restore/child.js",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr/hmr.ts",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hotData.js"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "be9631658f5191ee5c5665e780239d42a330280a",
+    "query_file": "playground/hmr/hotData.js",
+    "ground_truth": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/__tests__/hmr.spec.ts",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "d8cd38830251b95fd7dddcd0eee0ce94cc61c2f4",
+    "query_file": "packages/vite/src/node/__tests__/config.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/fixtures/config/cjs-module-vars-in-esm/vite.config.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/entry/vite.config.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/utils.ts",
+      "playground/css/vite.config-lightningcss.js",
+      "playground/fs-serve/root/vite.config-base.js",
+      "playground/fs-serve/root/vite.config-deny.js"
+    ],
+    "n_predictions": 1520,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "d8cd38830251b95fd7dddcd0eee0ce94cc61c2f4",
+    "query_file": "packages/vite/src/node/__tests__/fixtures/config/cjs-module-vars-in-esm/vite.config.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/config.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "428bda3b98886708006f4f2f409095f89d705df1",
+    "query_file": "playground/resolve-tsconfig-paths/__tests__/resolve.spec.ts",
+    "ground_truth": [
+      "playground/resolve-tsconfig-paths/src/glob/a.ts",
+      "playground/resolve-tsconfig-paths/src/glob/b.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "428bda3b98886708006f4f2f409095f89d705df1",
+    "query_file": "playground/resolve-tsconfig-paths/src/glob/a.ts",
+    "ground_truth": [
+      "playground/resolve-tsconfig-paths/__tests__/resolve.spec.ts",
+      "playground/resolve-tsconfig-paths/src/glob/b.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "428bda3b98886708006f4f2f409095f89d705df1",
+    "query_file": "playground/resolve-tsconfig-paths/src/glob/b.ts",
+    "ground_truth": [
+      "playground/resolve-tsconfig-paths/__tests__/resolve.spec.ts",
+      "playground/resolve-tsconfig-paths/src/glob/a.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "428d8af8135626d783f963e3ba9b2378b64f680b",
+    "query_file": "packages/create-vite/__tests__/cli.spec.ts",
+    "ground_truth": [
+      "packages/create-vite/src/index.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "428d8af8135626d783f963e3ba9b2378b64f680b",
+    "query_file": "packages/create-vite/src/index.ts",
+    "ground_truth": [
+      "packages/create-vite/__tests__/cli.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/resolve.spec.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07142857142857142,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "989a42ec52b527846bf43a8281fefd0a3aab7358",
+    "query_file": "packages/plugin-legacy/src/index.ts",
+    "ground_truth": [
+      "playground/legacy/__tests__/legacy.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "989a42ec52b527846bf43a8281fefd0a3aab7358",
+    "query_file": "playground/legacy/__tests__/legacy.spec.ts",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "41c465896e8b11b1eb9c5fbdafbdcc528e189a2c",
+    "query_file": "packages/vite/src/node/server/bundledDev.ts",
+    "ground_truth": [
+      "playground/hmr-full-bundle-mode/__tests__/hmr-full-bundle-mode.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "41c465896e8b11b1eb9c5fbdafbdcc528e189a2c",
+    "query_file": "playground/hmr-full-bundle-mode/__tests__/hmr-full-bundle-mode.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/bundledDev.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts",
+      "docs/.vitepress/theme/live/useYoutubePlayer.ts",
+      "docs/_data/acknowledgements.data.ts",
+      "docs/_data/blog.data.ts",
+      "docs/_data/team.js"
+    ],
+    "n_predictions": 1503,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "95a3cdab83e1125b03d2e8dd942fb6b64209e5fa",
+    "query_file": "packages/vite/src/node/__tests__/config.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/server/index.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/entry/vite.config.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/utils.ts",
+      "playground/css/vite.config-lightningcss.js",
+      "playground/fs-serve/root/vite.config-base.js",
+      "playground/fs-serve/root/vite.config-deny.js"
+    ],
+    "n_predictions": 1520,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "95a3cdab83e1125b03d2e8dd942fb6b64209e5fa",
+    "query_file": "packages/vite/src/node/config.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/server/index.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/entry/vite.config.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/utils.ts",
+      "playground/css/vite.config-lightningcss.js",
+      "playground/fs-serve/root/vite.config-base.js",
+      "playground/fs-serve/root/vite.config-deny.js"
+    ],
+    "n_predictions": 1520,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1784622536,
+    "test_commit_sha": "95a3cdab83e1125b03d2e8dd942fb6b64209e5fa",
+    "query_file": "packages/vite/src/node/server/index.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/config.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/__tests__/utils.spec.ts",
+      "packages/vite/src/node/logger.ts",
+      "packages/vite/src/node/utils.ts",
+      "docs/.vitepress/buildEnd.config.ts",
+      "docs/.vitepress/config.ts",
+      "docs/.vitepress/inlined-scripts/banner.d.ts",
+      "docs/.vitepress/inlined-scripts/banner.js",
+      "docs/.vitepress/theme/composables/sponsor.ts",
+      "docs/.vitepress/theme/index.ts"
+    ],
+    "n_predictions": 1504,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

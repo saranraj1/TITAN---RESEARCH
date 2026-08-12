@@ -1,0 +1,40 @@
+[
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "fastapi/applications.py",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "fastapi/routing.py",
+    "model": "A",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  }
+]

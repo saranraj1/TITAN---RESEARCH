@@ -1,0 +1,29 @@
+{
+  "verdict": "PASS",
+  "summary": {
+    "pass": 19,
+    "warn": 0,
+    "fail": 0
+  },
+  "checks": {
+    "01_production_src_titan_unchanged": "PASS",
+    "02_v1_2_0_baseline_commit": "PASS",
+    "03_manifest_valid": "PASS",
+    "04_all_results_json_parseable": "PASS",
+    "05_per_query_files_parseable": "PASS",
+    "06_statistics_recomputation_matches": "PASS",
+    "07_confidence_intervals_reproducible": "PASS",
+    "08_p_values_reproducible": "PASS",
+    "09_holm_correction_reproducible": "PASS",
+    "10_all_12_repos_accounted_for": "PASS",
+    "11_all_5_protocols_accounted_for": "PASS",
+    "12_all_models_accounted_for": "PASS",
+    "13_figures_traceable": "PASS",
+    "14_tables_traceable": "PASS",
+    "15_negative_results_retained": "PASS",
+    "16_zero_temporal_leakage": "PASS",
+    "17_determinism_verified": "PASS",
+    "18_artifact_hashes_valid": "PASS",
+    "19_claim_taxonomy_enforced": "PASS"
+  }
+}

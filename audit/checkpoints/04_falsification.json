@@ -1,0 +1,9 @@
+{
+  "stage": "04_falsification",
+  "timestamp_utc": "2026-08-10T18:15:00Z",
+  "n_repos_audited": 3,
+  "strongly_beneficial": 1,
+  "beneficial": 1,
+  "neutral": 0,
+  "harmful": 1
+}

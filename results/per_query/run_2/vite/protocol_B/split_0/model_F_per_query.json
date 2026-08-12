@@ -1,0 +1,2012 @@
+[
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "b4bf59686a7ac238929e91a6e1708c739b843a2f",
+    "query_file": "packages/vite/src/node/__tests__/build.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/build.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "packages/vite/src/node/server/environment.ts",
+      "packages/vite/src/node/server/index.ts",
+      "packages/vite/src/node/server/pluginContainer.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "b4bf59686a7ac238929e91a6e1708c739b843a2f",
+    "query_file": "packages/vite/src/node/build.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/build.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "packages/vite/src/node/server/environment.ts",
+      "packages/vite/src/node/server/index.ts",
+      "packages/vite/src/node/server/pluginContainer.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+    "ground_truth": [
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.5,
+      "r5": 0.2222222222222222,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3156484524795145,
+      "ndcg10": 0.4391919155944033
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/env/__tests__/env.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.5,
+      "r5": 0.2222222222222222,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3156484524795145,
+      "ndcg10": 0.4391919155944033
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.5,
+      "r5": 0.2222222222222222,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3156484524795145,
+      "ndcg10": 0.4391919155944033
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/json/__tests__/csr/json-csr.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.45177142974188694
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/legacy/__tests__/legacy.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts"
+    ],
+    "n_predictions": 16,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.45177142974188694
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/module-graph/__tests__/module-graph.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/resolve/__tests__/resolve.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.4545837895446768
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "playground/wasm/__tests__/wasm.spec.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts"
+    ],
+    "n_predictions": 16,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.4545837895446768
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "278dc80436919b09473581ab45913c006779c54c",
+    "query_file": "vitest.config.e2e.ts",
+    "ground_truth": [
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/module-graph/__tests__/module-graph.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts",
+      "playground/tsconfig-json-load-error/__tests__/tsconfig-json-load-error.spec.ts",
+      "playground/wasm/__tests__/wasm.spec.ts"
+    ],
+    "n_ground_truth": 9,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.5555555555555556,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.4545837895446768
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets-sanitize/__tests__/assets-sanitize.spec.ts",
+    "ground_truth": [
+      "playground/assets/__tests__/assets.spec.ts",
+      "playground/assets/__tests__/encoded-base/assets-encoded-base.spec.ts",
+      "playground/assets/__tests__/relative-base/assets-relative-base.spec.ts",
+      "playground/assets/__tests__/url-base/assets-url-base.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/assets.spec.ts",
+    "ground_truth": [
+      "playground/assets-sanitize/__tests__/assets-sanitize.spec.ts",
+      "playground/assets/__tests__/encoded-base/assets-encoded-base.spec.ts",
+      "playground/assets/__tests__/relative-base/assets-relative-base.spec.ts",
+      "playground/assets/__tests__/url-base/assets-url-base.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "playground/assets/vite.config.js"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/encoded-base/assets-encoded-base.spec.ts",
+    "ground_truth": [
+      "playground/assets-sanitize/__tests__/assets-sanitize.spec.ts",
+      "playground/assets/__tests__/assets.spec.ts",
+      "playground/assets/__tests__/relative-base/assets-relative-base.spec.ts",
+      "playground/assets/__tests__/url-base/assets-url-base.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/relative-base/assets-relative-base.spec.ts",
+    "ground_truth": [
+      "playground/assets-sanitize/__tests__/assets-sanitize.spec.ts",
+      "playground/assets/__tests__/assets.spec.ts",
+      "playground/assets/__tests__/encoded-base/assets-encoded-base.spec.ts",
+      "playground/assets/__tests__/url-base/assets-url-base.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "playground/assets/__tests__/url-base/assets-url-base.spec.ts",
+    "ground_truth": [
+      "playground/assets-sanitize/__tests__/assets-sanitize.spec.ts",
+      "playground/assets/__tests__/assets.spec.ts",
+      "playground/assets/__tests__/encoded-base/assets-encoded-base.spec.ts",
+      "playground/assets/__tests__/relative-base/assets-relative-base.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ff4ab6c14dc403e255abdaff079ed063d445c4dd",
+    "query_file": "vitest.config.e2e.ts",
+    "ground_truth": [
+      "playground/assets-sanitize/__tests__/assets-sanitize.spec.ts",
+      "playground/assets/__tests__/assets.spec.ts",
+      "playground/assets/__tests__/encoded-base/assets-encoded-base.spec.ts",
+      "playground/assets/__tests__/relative-base/assets-relative-base.spec.ts",
+      "playground/assets/__tests__/url-base/assets-url-base.spec.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css-lightningcss-root/__tests__/css-lightningcss-root.spec.ts",
+    "ground_truth": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/css/__tests__/css.spec.ts",
+      "playground/css/__tests__/sass-tests.ts",
+      "playground/css/__tests__/tests.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+    "ground_truth": [
+      "playground/css-lightningcss-root/__tests__/css-lightningcss-root.spec.ts",
+      "playground/css/__tests__/css.spec.ts",
+      "playground/css/__tests__/sass-tests.ts",
+      "playground/css/__tests__/tests.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.06666666666666667,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css/__tests__/css.spec.ts",
+    "ground_truth": [
+      "playground/css-lightningcss-root/__tests__/css-lightningcss-root.spec.ts",
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/css/__tests__/sass-tests.ts",
+      "playground/css/__tests__/tests.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "packages/vite/src/node/plugins/css.ts",
+      "playground/css/postcss.config.js"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css/__tests__/sass-tests.ts",
+    "ground_truth": [
+      "playground/css-lightningcss-root/__tests__/css-lightningcss-root.spec.ts",
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/css/__tests__/css.spec.ts",
+      "playground/css/__tests__/tests.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "playground/css/__tests__/tests.ts",
+    "ground_truth": [
+      "playground/css-lightningcss-root/__tests__/css-lightningcss-root.spec.ts",
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/css/__tests__/css.spec.ts",
+      "playground/css/__tests__/sass-tests.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "5290aea2ea9bb2be8fe52c1541dc50619d19253c",
+    "query_file": "vitest.config.e2e.ts",
+    "ground_truth": [
+      "playground/css-lightningcss-root/__tests__/css-lightningcss-root.spec.ts",
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/css/__tests__/css.spec.ts",
+      "playground/css/__tests__/sass-tests.ts",
+      "playground/css/__tests__/tests.ts"
+    ],
+    "n_ground_truth": 5,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.3391602052736161
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "23b8a088dec9dcc3f1c1353f2074f8644b3cc21f",
+    "query_file": "packages/vite/src/client/bundledDevClient.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/bundledDev.ts",
+      "packages/vite/src/node/server/middlewares/indexHtml.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/client/bundledDevHmrClient.ts",
+      "packages/vite/src/node/server/bundledDev.ts",
+      "packages/vite/types/customEvent.d.ts",
+      "playground/hmr-full-bundle-mode/__tests__/hmr-full-bundle-mode.spec.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "23b8a088dec9dcc3f1c1353f2074f8644b3cc21f",
+    "query_file": "packages/vite/src/node/server/bundledDev.ts",
+    "ground_truth": [
+      "packages/vite/src/client/bundledDevClient.ts",
+      "packages/vite/src/node/server/middlewares/indexHtml.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "playground/hmr-full-bundle-mode/__tests__/hmr-full-bundle-mode.spec.ts",
+      "packages/vite/src/client/bundledDevClient.ts",
+      "packages/vite/src/client/bundledDevHmrClient.ts",
+      "packages/vite/types/customEvent.d.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "23b8a088dec9dcc3f1c1353f2074f8644b3cc21f",
+    "query_file": "packages/vite/src/node/server/middlewares/indexHtml.ts",
+    "ground_truth": [
+      "packages/vite/src/client/bundledDevClient.ts",
+      "packages/vite/src/node/server/bundledDev.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/node/server/middlewares/__tests__/fixtures/base-root/src/main.ts",
+      "packages/vite/src/node/server/middlewares/__tests__/indexHtml.spec.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "eac0cc84aa2472a85a19ee84561c1ba71e381a55",
+    "query_file": "packages/vite/src/node/constants.ts",
+    "ground_truth": [
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/server/bundledDev.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "eac0cc84aa2472a85a19ee84561c1ba71e381a55",
+    "query_file": "packages/vite/src/node/plugins/html.ts",
+    "ground_truth": [
+      "packages/vite/src/node/constants.ts",
+      "packages/vite/src/node/server/bundledDev.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/node/plugins/css.ts",
+      "playground/chunk-importmap/__tests__/chunk-importmap.spec.ts",
+      "playground/chunk-importmap/index.js"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "eac0cc84aa2472a85a19ee84561c1ba71e381a55",
+    "query_file": "packages/vite/src/node/server/bundledDev.ts",
+    "ground_truth": [
+      "packages/vite/src/node/constants.ts",
+      "packages/vite/src/node/plugins/html.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "playground/hmr-full-bundle-mode/__tests__/hmr-full-bundle-mode.spec.ts",
+      "packages/vite/src/client/bundledDevClient.ts",
+      "packages/vite/src/client/bundledDevHmrClient.ts",
+      "packages/vite/types/customEvent.d.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ad55e344217ad86c1572567e10ba5f40002a13a3",
+    "query_file": "playground/html/__tests__/html.spec.ts",
+    "ground_truth": [
+      "playground/html/vite.config.js",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ad55e344217ad86c1572567e10ba5f40002a13a3",
+    "query_file": "playground/html/vite.config.js",
+    "ground_truth": [
+      "playground/html/__tests__/html.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "playground/backend-integration/vite.config.js",
+      "playground/css-codesplit-cjs/vite.config.js",
+      "playground/css-codesplit/vite.config.js",
+      "playground/css-no-codesplit/vite.config.js",
+      "playground/css/vite.config-sass-modern-compiler-build.js",
+      "playground/css/vite.config.js",
+      "playground/environment-react-ssr/vite.config.ts",
+      "playground/fs-serve/root/vite.config-base.js",
+      "playground/fs-serve/root/vite.config-deny.js",
+      "playground/fs-serve/root/vite.config.js"
+    ],
+    "n_predictions": 18,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "ad55e344217ad86c1572567e10ba5f40002a13a3",
+    "query_file": "vitest.config.e2e.ts",
+    "ground_truth": [
+      "playground/html/__tests__/html.spec.ts",
+      "playground/html/vite.config.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+    "ground_truth": [
+      "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+      "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+      "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+      "playground/js-sourcemap/vite.config.js",
+      "playground/test-utils.ts",
+      "playground/worker/__tests__/iife/worker-iife.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/server/environment.ts",
+      "packages/vite/src/node/server/index.ts",
+      "packages/vite/src/node/server/pluginContainer.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+      "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+      "playground/js-sourcemap/vite.config.js",
+      "playground/test-utils.ts",
+      "playground/worker/__tests__/iife/worker-iife.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+      "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+      "playground/js-sourcemap/vite.config.js",
+      "playground/test-utils.ts",
+      "playground/worker/__tests__/iife/worker-iife.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+      "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+      "playground/js-sourcemap/vite.config.js",
+      "playground/test-utils.ts",
+      "playground/worker/__tests__/iife/worker-iife.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/js-sourcemap/vite.config.js",
+    "ground_truth": [
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+      "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+      "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+      "playground/test-utils.ts",
+      "playground/worker/__tests__/iife/worker-iife.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/test-utils.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+      "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+      "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+      "playground/js-sourcemap/vite.config.js",
+      "playground/worker/__tests__/iife/worker-iife.spec.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "playground/worker/__tests__/iife/worker-iife.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+      "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+      "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+      "playground/js-sourcemap/vite.config.js",
+      "playground/test-utils.ts",
+      "vitest.config.e2e.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "playground/hmr-full-bundle-mode/__tests__/hmr-full-bundle-mode.spec.ts",
+      "playground/hmr-full-bundle-mode/data.js"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "c2155fe4d5c8d25fba3a7366d367e3296ae669fa",
+    "query_file": "vitest.config.e2e.ts",
+    "ground_truth": [
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "playground/css-sourcemap/__tests__/css-sourcemap.spec.ts",
+      "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+      "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+      "playground/js-sourcemap/vite.config.js",
+      "playground/test-utils.ts",
+      "playground/worker/__tests__/iife/worker-iife.spec.ts"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/plugin-legacy/src/index.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "playground/legacy/__tests__/legacy.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/__tests__/build.spec.ts",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "packages/vite/src/node/server/environment.ts",
+      "packages/vite/src/node/server/index.ts",
+      "packages/vite/src/node/server/pluginContainer.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.125,
+      "r10": 0.125,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.12647135138382856
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/build.ts",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "packages/vite/src/node/server/environment.ts",
+      "packages/vite/src/node/server/index.ts",
+      "packages/vite/src/node/server/pluginContainer.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.125,
+      "r10": 0.125,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.2529427027676571
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/asset.ts",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/css.ts",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/html.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/shebang-crlf/vite.config.ts",
+      "packages/vite/src/node/__tests__/utils.spec.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+      "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",
+      "packages/vite/src/node/utils.ts",
+      "playground/css/__tests__/css.spec.ts",
+      "playground/css/postcss.config.js",
+      "packages/vite/src/node/plugins/html.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.125,
+      "r10": 0.25,
+      "mrr": 0.2,
+      "ndcg5": 0.13120507751234178,
+      "ndcg10": 0.17096843307907036
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/html.ts",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "packages/vite/src/node/plugins/css.ts",
+      "playground/chunk-importmap/__tests__/chunk-importmap.spec.ts",
+      "playground/chunk-importmap/index.js"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.125,
+      "r10": 0.125,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.2529427027676571
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "15f03073c915d6ffb9a1fda447ef66b02bf5cde8",
+    "query_file": "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+    "ground_truth": [
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/entry.js",
+      "packages/vite/src/node/__tests__/fixtures/shared-plugins/chunk-import-map/lazy.js",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/plugins/asset.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/plugins/html.ts"
+    ],
+    "n_ground_truth": 8,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/shebang-crlf/vite.config.ts",
+      "packages/vite/src/node/__tests__/utils.spec.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/plugins/css.ts",
+      "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",
+      "packages/vite/src/node/utils.ts"
+    ],
+    "n_predictions": 7,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.125,
+      "r10": 0.125,
+      "mrr": 0.2,
+      "ndcg5": 0.13120507751234178,
+      "ndcg10": 0.09785159463516042
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "de041a79b05a0be965c874592fe2c1505bcd48df",
+    "query_file": "packages/vite/src/node/plugins/css.ts",
+    "ground_truth": [
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+      "playground/css-lightningcss/vite.config.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/__tests__/fixtures/config/shebang-crlf/vite.config.ts",
+      "packages/vite/src/node/__tests__/utils.spec.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+      "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",
+      "packages/vite/src/node/utils.ts",
+      "playground/css/__tests__/css.spec.ts",
+      "playground/css/postcss.config.js",
+      "packages/vite/src/node/plugins/html.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "de041a79b05a0be965c874592fe2c1505bcd48df",
+    "query_file": "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/plugins/css.ts",
+      "playground/css-lightningcss/vite.config.js"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "playground/define/__tests__/define.spec.ts",
+      "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+      "playground/env/__tests__/env.spec.ts",
+      "playground/environment-react-ssr/__tests__/environment-react-ssr.spec.ts",
+      "playground/extensions/__tests__/extensions.spec.ts",
+      "playground/glob-import/__tests__/glob-import.spec.ts",
+      "playground/json/__tests__/csr/json-csr.spec.ts",
+      "playground/legacy/__tests__/legacy.spec.ts",
+      "playground/optimize-deps-no-discovery/__tests__/optimize-deps-no-discovery.spec.ts",
+      "playground/resolve/__tests__/resolve.spec.ts"
+    ],
+    "n_predictions": 15,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "de041a79b05a0be965c874592fe2c1505bcd48df",
+    "query_file": "playground/css-lightningcss/vite.config.js",
+    "ground_truth": [
+      "packages/vite/src/node/plugins/css.ts",
+      "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "16944824fd5fae014101737ec0029ab6a58e774b",
+    "query_file": "playground/css/__tests__/tests.ts",
+    "ground_truth": [
+      "playground/hmr/__tests__/hmr.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "16944824fd5fae014101737ec0029ab6a58e774b",
+    "query_file": "playground/hmr/__tests__/hmr.spec.ts",
+    "ground_truth": [
+      "playground/css/__tests__/tests.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vite/src/shared/hmr.ts",
+      "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+      "playground/hmr-ssr/file-delete-restore/child.js",
+      "playground/hmr-ssr/hmr.ts",
+      "playground/hmr-ssr/hotData.js",
+      "playground/hmr/file-delete-restore/child.js",
+      "playground/hmr/hmr.ts",
+      "playground/hmr/hotData.js"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "fddf4ea41de5f7889037a2f957438857ac12a260",
+    "query_file": "packages/vite/src/node/__tests__/http.spec.ts",
+    "ground_truth": [
+      "packages/vite/src/node/http.ts",
+      "packages/vite/src/node/server/index.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "fddf4ea41de5f7889037a2f957438857ac12a260",
+    "query_file": "packages/vite/src/node/http.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/http.spec.ts",
+      "packages/vite/src/node/server/index.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [],
+    "n_predictions": 0,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vite",
+    "repo_sha": "6452703914bb44e4f428864f15dac7df8e31c9b9",
+    "protocol": "B",
+    "split_index": 0,
+    "train_cutoff_ts": 1785725307,
+    "test_commit_sha": "fddf4ea41de5f7889037a2f957438857ac12a260",
+    "query_file": "packages/vite/src/node/server/index.ts",
+    "ground_truth": [
+      "packages/vite/src/node/__tests__/http.spec.ts",
+      "packages/vite/src/node/http.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/vite/src/node/__tests__/config.spec.ts",
+      "packages/vite/src/node/config.ts",
+      "packages/vite/src/node/__tests__/dev.spec.ts",
+      "packages/vite/src/node/__tests__/build.spec.ts",
+      "packages/vite/src/node/__tests__/scan.spec.ts",
+      "packages/vite/src/node/build.ts",
+      "packages/vite/src/node/optimizer/scan.ts",
+      "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+      "packages/vite/src/node/server/environment.ts",
+      "packages/vite/src/node/server/pluginContainer.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

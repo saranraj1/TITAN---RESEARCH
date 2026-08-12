@@ -1,0 +1,2899 @@
+[
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "c09d41ffe150903b1fcd69a6f6bdeea2d2c6c243",
+    "query_file": "packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/src/script/context.ts",
+      "packages/compiler-sfc/src/script/resolveType.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/compiler-sfc/src/script/resolveType.ts",
+      "packages/compiler-sfc/__tests__/compileScript/defineProps.spec.ts",
+      "packages/compiler-sfc/src/script/context.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9197207891481876,
+      "ndcg10": 0.9197207891481876
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "c09d41ffe150903b1fcd69a6f6bdeea2d2c6c243",
+    "query_file": "packages/compiler-sfc/src/script/context.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts",
+      "packages/compiler-sfc/src/script/resolveType.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts",
+      "packages/compiler-sfc/src/script/resolveType.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "c09d41ffe150903b1fcd69a6f6bdeea2d2c6c243",
+    "query_file": "packages/compiler-sfc/src/script/resolveType.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts",
+      "packages/compiler-sfc/src/script/context.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts",
+      "packages/compiler-sfc/__tests__/compileScript/defineProps.spec.ts",
+      "packages/compiler-sfc/src/script/context.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9197207891481876,
+      "ndcg10": 0.9197207891481876
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "d7bcd858883d90a1593b45cdc43f9fa55bc790bc",
+    "query_file": "packages/runtime-core/__tests__/hydration.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/components/Teleport.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/hydration.ts",
+      "packages/compiler-dom/__tests__/transforms/stringifyStatic.spec.ts",
+      "packages/compiler-dom/src/transforms/stringifyStatic.ts",
+      "packages/compiler-ssr/__tests__/ssrElement.spec.ts",
+      "packages/compiler-ssr/src/transforms/ssrTransformElement.ts",
+      "packages/runtime-core/src/apiAsyncComponent.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/runtime-dom/src/directives/vModel.ts",
+      "packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts",
+      "packages/server-renderer/src/helpers/ssrCompile.ts"
+    ],
+    "n_predictions": 21,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "d7bcd858883d90a1593b45cdc43f9fa55bc790bc",
+    "query_file": "packages/runtime-core/src/components/Teleport.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/hydration.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "4ace79ac4c66a4f96cd330b47474ce117bc851ab",
+    "query_file": "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/renderer.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "4ace79ac4c66a4f96cd330b47474ce117bc851ab",
+    "query_file": "packages/runtime-core/src/renderer.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-core/__tests__/apiCreateApp.spec.ts",
+      "packages/runtime-core/__tests__/rendererOptimizedMode.spec.ts",
+      "packages/runtime-core/__tests__/hmr.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "fc40ca0216a7028f6ec0195344c976423e239ef3",
+    "query_file": "packages/runtime-core/__tests__/helpers/useTemplateRef.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/helpers/useTemplateRef.ts",
+      "packages/runtime-core/src/rendererTemplateRef.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/runtime-core/src/helpers/useTemplateRef.ts",
+      "packages/runtime-core/src/rendererTemplateRef.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "fc40ca0216a7028f6ec0195344c976423e239ef3",
+    "query_file": "packages/runtime-core/src/helpers/useTemplateRef.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/helpers/useTemplateRef.spec.ts",
+      "packages/runtime-core/src/rendererTemplateRef.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/helpers/useTemplateRef.spec.ts",
+      "packages/runtime-core/src/rendererTemplateRef.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "fc40ca0216a7028f6ec0195344c976423e239ef3",
+    "query_file": "packages/runtime-core/src/rendererTemplateRef.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/helpers/useTemplateRef.spec.ts",
+      "packages/runtime-core/src/helpers/useTemplateRef.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/helpers/useTemplateRef.spec.ts",
+      "packages/runtime-core/__tests__/rendererTemplateRef.spec.ts",
+      "packages/runtime-core/src/helpers/useTemplateRef.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9197207891481876,
+      "ndcg10": 0.9197207891481876
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "261de547cd6685fc8862679941d93b530d504731",
+    "query_file": "packages/runtime-dom/__tests__/directives/vOn.spec.ts",
+    "ground_truth": [
+      "packages/runtime-dom/src/directives/vOn.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-dom/src/directives/vOn.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "261de547cd6685fc8862679941d93b530d504731",
+    "query_file": "packages/runtime-dom/src/directives/vOn.ts",
+    "ground_truth": [
+      "packages/runtime-dom/__tests__/directives/vOn.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-dom/__tests__/directives/vOn.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "0243a792ac1cf8b0308f552927ed2ecd8627b839",
+    "query_file": "packages/runtime-dom/src/components/TransitionGroup.ts",
+    "ground_truth": [
+      "packages/vue/__tests__/e2e/TransitionGroup.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/vue/__tests__/e2e/TransitionGroup.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "0243a792ac1cf8b0308f552927ed2ecd8627b839",
+    "query_file": "packages/vue/__tests__/e2e/TransitionGroup.spec.ts",
+    "ground_truth": [
+      "packages/runtime-dom/src/components/TransitionGroup.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-dom/src/components/TransitionGroup.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts",
+      "packages/vue/__tests__/e2e/e2eBrowserUtils.ts",
+      "vitest.config.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "48b7552cce784725376a4fab078272676ce02d69",
+    "query_file": "packages/reactivity/__tests__/effectScope.spec.ts",
+    "ground_truth": [
+      "packages/reactivity/src/effectScope.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/reactivity/src/effectScope.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "vitest.config.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "48b7552cce784725376a4fab078272676ce02d69",
+    "query_file": "packages/reactivity/src/effectScope.ts",
+    "ground_truth": [
+      "packages/reactivity/__tests__/effectScope.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/reactivity/__tests__/effectScope.spec.ts",
+      "packages/reactivity/src/effect.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "vitest.config.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "b0a1f0504a67fb1a6a110a5d05cdec0b878dde29",
+    "query_file": "packages/compiler-sfc/__tests__/compileScript/defineProps.spec.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/src/script/defineProps.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts",
+      "packages/compiler-sfc/src/script/defineProps.ts",
+      "packages/compiler-sfc/src/script/resolveType.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "b0a1f0504a67fb1a6a110a5d05cdec0b878dde29",
+    "query_file": "packages/compiler-sfc/src/script/defineProps.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/compileScript/defineProps.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/compiler-sfc/src/script/utils.ts",
+      "packages/compiler-sfc/__tests__/compileScript/defineProps.spec.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "57866b5af1aff7ce1026b529443b81465c56f802",
+    "query_file": "packages/runtime-core/__tests__/rendererComponent.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/componentRenderUtils.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/componentRenderUtils.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "57866b5af1aff7ce1026b529443b81465c56f802",
+    "query_file": "packages/runtime-core/src/componentRenderUtils.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/rendererComponent.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/__tests__/rendererComponent.spec.ts",
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "e71c26c03d44c9c93569ed7ebfe7dabaf3bbdb06",
+    "query_file": "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/renderer.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/renderer.ts",
+      "packages/compiler-ssr/src/transforms/ssrVModel.ts",
+      "packages/reactivity/src/effect.ts",
+      "packages/reactivity/src/effectScope.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/vue-compat/src/index.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts",
+      "packages/vue/src/index.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "e71c26c03d44c9c93569ed7ebfe7dabaf3bbdb06",
+    "query_file": "packages/runtime-core/src/renderer.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-core/__tests__/apiCreateApp.spec.ts",
+      "packages/runtime-core/__tests__/rendererOptimizedMode.spec.ts",
+      "packages/runtime-core/__tests__/hmr.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "df059f890460e4c703b62a54f410627ff29c489b",
+    "query_file": "packages/runtime-core/src/components/BaseTransition.ts",
+    "ground_truth": [
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/hmr.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "df059f890460e4c703b62a54f410627ff29c489b",
+    "query_file": "packages/vue/__tests__/e2e/Transition.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/components/BaseTransition.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/runtime-core/src/components/Suspense.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/runtime-core/src/hmr.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/TransitionGroup.spec.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "da6690cae359ec3576403c18040a1a5f017a63b1",
+    "query_file": "packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts",
+    "ground_truth": [
+      "packages/server-renderer/src/helpers/ssrRenderAttrs.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/server-renderer/src/helpers/ssrRenderAttrs.ts",
+      "packages/compiler-dom/__tests__/transforms/stringifyStatic.spec.ts",
+      "packages/compiler-dom/src/transforms/stringifyStatic.ts",
+      "packages/compiler-ssr/__tests__/ssrElement.spec.ts",
+      "packages/compiler-ssr/src/transforms/ssrTransformElement.ts",
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/runtime-core/src/hydration.ts",
+      "packages/shared/src/domAttrConfig.ts"
+    ],
+    "n_predictions": 8,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "da6690cae359ec3576403c18040a1a5f017a63b1",
+    "query_file": "packages/server-renderer/src/helpers/ssrRenderAttrs.ts",
+    "ground_truth": [
+      "packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts",
+      "packages/compiler-dom/__tests__/transforms/stringifyStatic.spec.ts",
+      "packages/compiler-dom/src/transforms/stringifyStatic.ts",
+      "packages/compiler-ssr/__tests__/ssrElement.spec.ts",
+      "packages/compiler-ssr/src/transforms/ssrTransformElement.ts",
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/runtime-core/src/hydration.ts",
+      "packages/shared/src/domAttrConfig.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "702284f6a7d0dd6d4e648142e7977a3eb02d77f5",
+    "query_file": "packages/runtime-core/__tests__/apiSetupHelpers.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/apiSetupHelpers.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/runtime-core/src/components/Suspense.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "702284f6a7d0dd6d4e648142e7977a3eb02d77f5",
+    "query_file": "packages/runtime-core/src/apiSetupHelpers.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/apiSetupHelpers.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages-private/dts-test/setupHelpers.test-d.ts",
+      "packages/runtime-core/__tests__/apiSetupHelpers.spec.ts",
+      "packages/runtime-core/src/component.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "cea3cf758645c9683db51822590b073ce3069dda",
+    "query_file": "packages-private/dts-test/defineComponent.test-d.tsx",
+    "ground_truth": [
+      "packages/runtime-core/src/apiDefineComponent.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/apiDefineComponent.ts",
+      "packages/runtime-core/src/componentEmits.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "cea3cf758645c9683db51822590b073ce3069dda",
+    "query_file": "packages/runtime-core/src/apiDefineComponent.ts",
+    "ground_truth": [
+      "packages-private/dts-test/defineComponent.test-d.tsx"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/compiler-core/src/ast.ts",
+      "packages/compiler-core/src/codegen.ts",
+      "packages/compiler-core/src/options.ts",
+      "packages/compiler-core/src/transform.ts",
+      "packages/runtime-core/__tests__/rendererAttrsFallthrough.spec.ts",
+      "packages/runtime-core/__tests__/rendererFragment.spec.ts",
+      "packages/runtime-core/src/compat/componentAsync.ts",
+      "packages/runtime-core/src/componentOptions.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "f06c81aa3dddbeff8bc2e2e63c0b6b6debcbdc13",
+    "query_file": "packages/runtime-dom/__tests__/customElement.spec.ts",
+    "ground_truth": [
+      "packages/runtime-dom/src/apiCustomElement.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-dom/src/patchProp.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "f06c81aa3dddbeff8bc2e2e63c0b6b6debcbdc13",
+    "query_file": "packages/runtime-dom/src/apiCustomElement.ts",
+    "ground_truth": [
+      "packages/runtime-dom/__tests__/customElement.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/compiler-core/src/ast.ts",
+      "packages/compiler-core/src/codegen.ts",
+      "packages/compiler-core/src/options.ts",
+      "packages/compiler-core/src/transform.ts",
+      "packages/runtime-core/__tests__/rendererAttrsFallthrough.spec.ts",
+      "packages/runtime-core/__tests__/rendererFragment.spec.ts",
+      "packages/runtime-core/src/apiDefineComponent.ts",
+      "packages/runtime-core/src/compat/componentAsync.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07142857142857142,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "740983e6736255b183ee27a3f8b40e89ad7e3ba3",
+    "query_file": "packages/runtime-dom/__tests__/customElement.spec.ts",
+    "ground_truth": [
+      "packages/runtime-dom/src/patchProp.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-dom/src/patchProp.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "740983e6736255b183ee27a3f8b40e89ad7e3ba3",
+    "query_file": "packages/runtime-dom/src/patchProp.ts",
+    "ground_truth": [
+      "packages/runtime-dom/__tests__/customElement.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-dom/__tests__/customElement.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "bbb89775b137eac12b92ae4eb49999a7fd6b52b0",
+    "query_file": "packages-private/dts-test/tsx.test-d.tsx",
+    "ground_truth": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts",
+      "packages/runtime-dom/src/index.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts",
+      "packages/runtime-dom/src/index.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "bbb89775b137eac12b92ae4eb49999a7fd6b52b0",
+    "query_file": "packages/runtime-core/src/component.ts",
+    "ground_truth": [
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts",
+      "packages/runtime-dom/src/index.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/componentSlots.spec.ts",
+      "packages/runtime-core/src/components/KeepAlive.ts",
+      "packages/runtime-core/src/helpers/renderSlot.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts",
+      "packages/runtime-dom/__tests__/customElement.spec.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.3,
+      "r5": 0.0,
+      "r10": 0.75,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3797234786375678
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "bbb89775b137eac12b92ae4eb49999a7fd6b52b0",
+    "query_file": "packages/runtime-core/src/componentPublicInstance.ts",
+    "ground_truth": [
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/index.ts",
+      "packages/runtime-dom/src/index.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/compiler-core/src/ast.ts",
+      "packages/compiler-core/src/codegen.ts",
+      "packages/compiler-core/src/options.ts",
+      "packages/compiler-core/src/transform.ts",
+      "packages/runtime-core/__tests__/rendererAttrsFallthrough.spec.ts",
+      "packages/runtime-core/__tests__/rendererFragment.spec.ts",
+      "packages/runtime-core/src/apiDefineComponent.ts",
+      "packages/runtime-core/src/compat/componentAsync.ts",
+      "packages/runtime-core/src/componentOptions.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts"
+    ],
+    "n_predictions": 16,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "bbb89775b137eac12b92ae4eb49999a7fd6b52b0",
+    "query_file": "packages/runtime-core/src/index.ts",
+    "ground_truth": [
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-dom/src/index.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-dom/src/index.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "bbb89775b137eac12b92ae4eb49999a7fd6b52b0",
+    "query_file": "packages/runtime-dom/src/index.ts",
+    "ground_truth": [
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "5dc27ca68fdbab95b37af15870d91515fc2412b2",
+    "query_file": "packages/reactivity/__tests__/reactive.spec.ts",
+    "ground_truth": [
+      "packages/reactivity/src/collectionHandlers.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/reactivity/src/baseHandlers.ts",
+      "packages/reactivity/src/collectionHandlers.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "5dc27ca68fdbab95b37af15870d91515fc2412b2",
+    "query_file": "packages/reactivity/src/collectionHandlers.ts",
+    "ground_truth": [
+      "packages/reactivity/__tests__/reactive.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/reactivity/__tests__/collections/Map.spec.ts",
+      "packages/reactivity/__tests__/collections/Set.spec.ts",
+      "packages/reactivity/__tests__/reactive.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "16ef165415224def18ec8247dabb84d5a1338c17",
+    "query_file": "packages/reactivity/__tests__/reactiveArray.spec.ts",
+    "ground_truth": [
+      "packages/reactivity/src/arrayInstrumentations.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/componentPublicInstance.spec.ts",
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/vnodeHooks.spec.ts",
+      "vitest.config.ts",
+      "packages/reactivity/src/arrayInstrumentations.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "16ef165415224def18ec8247dabb84d5a1338c17",
+    "query_file": "packages/reactivity/src/arrayInstrumentations.ts",
+    "ground_truth": [
+      "packages/reactivity/__tests__/reactiveArray.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/reactivity/__tests__/reactiveArray.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "d943612e59feb656e16568dea77b97856923c58c",
+    "query_file": "packages/reactivity/__tests__/collections/Set.spec.ts",
+    "ground_truth": [
+      "packages/reactivity/src/collectionHandlers.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/reactivity/src/collectionHandlers.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "d943612e59feb656e16568dea77b97856923c58c",
+    "query_file": "packages/reactivity/src/collectionHandlers.ts",
+    "ground_truth": [
+      "packages/reactivity/__tests__/collections/Set.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/reactivity/__tests__/collections/Map.spec.ts",
+      "packages/reactivity/__tests__/collections/Set.spec.ts",
+      "packages/reactivity/__tests__/reactive.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "1398bf8dfbfef6b1bca154fc98d37044011a51be",
+    "query_file": "packages/runtime-core/src/component.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/__tests__/customElement.spec.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/componentSlots.spec.ts",
+      "packages/runtime-core/src/components/KeepAlive.ts",
+      "packages/runtime-core/src/helpers/renderSlot.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts",
+      "packages/runtime-dom/__tests__/customElement.spec.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.6666666666666666,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.38364913903790027,
+      "ndcg10": 0.519301112470348
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "1398bf8dfbfef6b1bca154fc98d37044011a51be",
+    "query_file": "packages/runtime-core/src/renderer.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-dom/__tests__/customElement.spec.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-core/__tests__/apiCreateApp.spec.ts",
+      "packages/runtime-core/__tests__/rendererOptimizedMode.spec.ts",
+      "packages/runtime-core/__tests__/hmr.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "1398bf8dfbfef6b1bca154fc98d37044011a51be",
+    "query_file": "packages/runtime-dom/__tests__/customElement.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-dom/src/patchProp.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "1398bf8dfbfef6b1bca154fc98d37044011a51be",
+    "query_file": "packages/runtime-dom/src/apiCustomElement.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/__tests__/customElement.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/compiler-core/src/ast.ts",
+      "packages/compiler-core/src/codegen.ts",
+      "packages/compiler-core/src/options.ts",
+      "packages/compiler-core/src/transform.ts",
+      "packages/runtime-core/__tests__/rendererAttrsFallthrough.spec.ts",
+      "packages/runtime-core/__tests__/rendererFragment.spec.ts",
+      "packages/runtime-core/src/apiDefineComponent.ts",
+      "packages/runtime-core/src/compat/componentAsync.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "9438cc54506a38038a1bf4b6698025f9a4cafb48",
+    "query_file": "packages/runtime-core/__tests__/helpers/renderList.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/helpers/renderList.ts",
+      "packages/server-renderer/__tests__/ssrRenderList.spec.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/src/helpers/renderList.ts",
+      "packages/server-renderer/__tests__/ssrRenderList.spec.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "9438cc54506a38038a1bf4b6698025f9a4cafb48",
+    "query_file": "packages/runtime-core/src/helpers/renderList.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/helpers/renderList.spec.ts",
+      "packages/server-renderer/__tests__/ssrRenderList.spec.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/helpers/renderList.spec.ts",
+      "packages/server-renderer/__tests__/ssrRenderList.spec.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "9438cc54506a38038a1bf4b6698025f9a4cafb48",
+    "query_file": "packages/server-renderer/__tests__/ssrRenderList.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/helpers/renderList.spec.ts",
+      "packages/runtime-core/src/helpers/renderList.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/helpers/renderList.spec.ts",
+      "packages/runtime-core/src/helpers/renderList.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "9438cc54506a38038a1bf4b6698025f9a4cafb48",
+    "query_file": "packages/server-renderer/src/helpers/ssrRenderList.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/helpers/renderList.spec.ts",
+      "packages/runtime-core/src/helpers/renderList.ts",
+      "packages/server-renderer/__tests__/ssrRenderList.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/helpers/renderList.spec.ts",
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/runtime-core/src/helpers/renderList.ts",
+      "packages/server-renderer/__tests__/ssrRenderList.spec.ts",
+      "packages/server-renderer/src/helpers/ssrCompile.ts",
+      "packages/server-renderer/src/helpers/ssrGetDirectiveProps.ts",
+      "packages/server-renderer/src/helpers/ssrRenderComponent.ts",
+      "packages/server-renderer/src/helpers/ssrRenderSlot.ts",
+      "packages/server-renderer/src/helpers/ssrRenderTeleport.ts",
+      "packages/server-renderer/src/index.ts"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.9060254355346823,
+      "ndcg10": 0.9060254355346823
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "6cda71d48bd45c5e0ed2822866b83c4fafff1be9",
+    "query_file": "packages/runtime-core/src/apiSetupHelpers.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/component.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages-private/dts-test/setupHelpers.test-d.ts",
+      "packages/runtime-core/__tests__/apiSetupHelpers.spec.ts",
+      "packages/runtime-core/src/component.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5706417189553201,
+      "ndcg10": 0.5706417189553201
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "6cda71d48bd45c5e0ed2822866b83c4fafff1be9",
+    "query_file": "packages/runtime-core/src/component.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/componentSlots.spec.ts",
+      "packages/runtime-core/src/components/KeepAlive.ts",
+      "packages/runtime-core/src/helpers/renderSlot.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages-private/dts-test/tsx.test-d.tsx",
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/runtime-core/src/componentPublicInstance.ts",
+      "packages/runtime-core/src/index.ts",
+      "packages/runtime-dom/__tests__/customElement.spec.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.20438239758848611
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "6cda71d48bd45c5e0ed2822866b83c4fafff1be9",
+    "query_file": "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/runtime-core/src/component.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/reactivity/__tests__/effectScope.spec.ts",
+      "packages/reactivity/src/effectScope.ts",
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/runtime-core/src/component.ts",
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/src/render.ts",
+      "packages/server-renderer/src/renderToStream.ts",
+      "packages/server-renderer/src/renderToString.ts",
+      "vitest.config.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5706417189553201,
+      "ndcg10": 0.5706417189553201
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "be0a2f1a7fc3d81d05638798cc628848cfa62cef",
+    "query_file": "packages/runtime-core/src/components/BaseTransition.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/hmr.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/hmr.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.6182885020492784,
+      "ndcg10": 0.6182885020492784
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "be0a2f1a7fc3d81d05638798cc628848cfa62cef",
+    "query_file": "packages/runtime-core/src/hmr.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "be0a2f1a7fc3d81d05638798cc628848cfa62cef",
+    "query_file": "packages/runtime-core/src/renderer.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/runtime-core/src/hmr.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-core/__tests__/apiCreateApp.spec.ts",
+      "packages/runtime-core/__tests__/rendererOptimizedMode.spec.ts",
+      "packages/runtime-core/__tests__/hmr.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.09090909090909091,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "be0a2f1a7fc3d81d05638798cc628848cfa62cef",
+    "query_file": "packages/vue/__tests__/e2e/Transition.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/runtime-core/src/hmr.ts",
+      "packages/runtime-core/src/renderer.ts"
+    ],
+    "n_ground_truth": 3,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/runtime-core/src/components/Suspense.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/runtime-core/src/hmr.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/TransitionGroup.spec.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.3333333333333333,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.18154179253735267,
+      "ndcg10": 0.47084972088011423
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "862f11ee017d51cb9573a8c0642055b3b17cace8",
+    "query_file": "packages/server-renderer/__tests__/render.spec.ts",
+    "ground_truth": [
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/render.ts",
+      "packages/server-renderer/src/renderToStream.ts",
+      "packages/server-renderer/src/renderToString.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/server-renderer/src/helpers/ssrRenderAttrs.ts",
+      "packages/runtime-core/__tests__/vnode.spec.ts",
+      "packages/runtime-core/src/vnode.ts",
+      "packages/server-renderer/__tests__/ssrSuspense.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/render.ts",
+      "packages/server-renderer/src/renderToStream.ts",
+      "packages/server-renderer/src/renderToString.ts",
+      "packages/shared/__tests__/escapeHtml.spec.ts",
+      "packages/shared/src/escapeHtml.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.4,
+      "r5": 0.25,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.15101961822780524,
+      "ndcg10": 0.5433536754396464
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "862f11ee017d51cb9573a8c0642055b3b17cace8",
+    "query_file": "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+    "ground_truth": [
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/src/render.ts",
+      "packages/server-renderer/src/renderToStream.ts",
+      "packages/server-renderer/src/renderToString.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/reactivity/__tests__/effectScope.spec.ts",
+      "packages/reactivity/src/effectScope.ts",
+      "packages/runtime-core/src/apiSetupHelpers.ts",
+      "packages/runtime-core/src/component.ts",
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/src/render.ts",
+      "packages/server-renderer/src/renderToStream.ts",
+      "packages/server-renderer/src/renderToString.ts",
+      "vitest.config.ts"
+    ],
+    "n_predictions": 9,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.4,
+      "r5": 0.25,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.15101961822780524,
+      "ndcg10": 0.5433536754396464
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "862f11ee017d51cb9573a8c0642055b3b17cace8",
+    "query_file": "packages/server-renderer/src/render.ts",
+    "ground_truth": [
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/renderToStream.ts",
+      "packages/server-renderer/src/renderToString.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/__tests__/ssrScopeId.spec.ts",
+      "packages/server-renderer/__tests__/ssrSuspense.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/helpers/ssrCompile.ts",
+      "packages/server-renderer/src/helpers/ssrGetDirectiveProps.ts",
+      "packages/server-renderer/src/helpers/ssrRenderComponent.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts",
+      "packages/server-renderer/src/helpers/ssrRenderSlot.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.3973220069685352,
+      "ndcg10": 0.3973220069685352
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "862f11ee017d51cb9573a8c0642055b3b17cace8",
+    "query_file": "packages/server-renderer/src/renderToStream.ts",
+    "ground_truth": [
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/render.ts",
+      "packages/server-renderer/src/renderToString.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/helpers/ssrCompile.ts",
+      "packages/server-renderer/src/helpers/ssrGetDirectiveProps.ts",
+      "packages/server-renderer/src/helpers/ssrRenderComponent.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts",
+      "packages/server-renderer/src/helpers/ssrRenderSlot.ts",
+      "packages/server-renderer/src/helpers/ssrRenderTeleport.ts",
+      "packages/server-renderer/src/index.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.44149241373678083,
+      "ndcg10": 0.44149241373678083
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "862f11ee017d51cb9573a8c0642055b3b17cace8",
+    "query_file": "packages/server-renderer/src/renderToString.ts",
+    "ground_truth": [
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/render.ts",
+      "packages/server-renderer/src/renderToStream.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/server-renderer/__tests__/render.spec.ts",
+      "packages/server-renderer/__tests__/ssrTeleport.spec.ts",
+      "packages/server-renderer/__tests__/ssrWatch.spec.ts",
+      "packages/server-renderer/src/helpers/ssrCompile.ts",
+      "packages/server-renderer/src/helpers/ssrGetDirectiveProps.ts",
+      "packages/server-renderer/src/helpers/ssrRenderComponent.ts",
+      "packages/server-renderer/src/helpers/ssrRenderList.ts",
+      "packages/server-renderer/src/helpers/ssrRenderSlot.ts",
+      "packages/server-renderer/src/helpers/ssrRenderTeleport.ts"
+    ],
+    "n_predictions": 13,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.4144299250118475,
+      "ndcg10": 0.4144299250118475
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "bd7eef0161d69bccd48ac303bc6a56ba8d718e2d",
+    "query_file": "packages/compiler-sfc/__tests__/compileScript/defineModel.spec.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/src/script/defineModel.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/compiler-sfc/src/script/defineModel.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "bd7eef0161d69bccd48ac303bc6a56ba8d718e2d",
+    "query_file": "packages/compiler-sfc/src/script/defineModel.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/compileScript/defineModel.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/compileScript/defineModel.spec.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "5725222a6bc5d1dd032318349ce0c540b1d63a49",
+    "query_file": "packages/runtime-core/__tests__/vnode.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/vnode.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages-private/dts-test/h.test-d.ts",
+      "packages/runtime-core/src/vnode.ts",
+      "packages/server-renderer/__tests__/render.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "5725222a6bc5d1dd032318349ce0c540b1d63a49",
+    "query_file": "packages/runtime-core/src/vnode.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/vnode.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages-private/dts-test/h.test-d.ts",
+      "packages/runtime-core/__tests__/vnode.spec.ts",
+      "packages/server-renderer/__tests__/render.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "560def426fc38c1710fda7ddd1ac634d67897960",
+    "query_file": "packages/compiler-core/src/transforms/vFor.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts",
+      "packages/runtime-core/src/renderer.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/compiler-core/__tests__/transforms/transformElement.spec.ts",
+      "packages/compiler-core/__tests__/transforms/vFor.spec.ts",
+      "packages/compiler-core/__tests__/transforms/vMemo.spec.ts",
+      "packages/compiler-core/src/ast.ts",
+      "packages/compiler-core/src/transform.ts",
+      "packages/compiler-core/src/transforms/transformElement.ts",
+      "packages/compiler-core/src/transforms/transformExpression.ts",
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/index.spec.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.37800210039683896
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "560def426fc38c1710fda7ddd1ac634d67897960",
+    "query_file": "packages/runtime-core/__tests__/helpers/withMemo.spec.ts",
+    "ground_truth": [
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/src/renderer.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/src/renderer.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "560def426fc38c1710fda7ddd1ac634d67897960",
+    "query_file": "packages/runtime-core/src/renderer.ts",
+    "ground_truth": [
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/runtime-core/src/component.ts",
+      "packages/runtime-dom/src/apiCustomElement.ts",
+      "packages/runtime-core/__tests__/apiCreateApp.spec.ts",
+      "packages/runtime-core/__tests__/rendererOptimizedMode.spec.ts",
+      "packages/runtime-core/__tests__/hmr.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/compiler-core/src/transforms/vFor.ts",
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/__tests__/helpers/withMemo.spec.ts"
+    ],
+    "n_predictions": 14,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.38162168437253385
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "959ded22ab7ea1453f607e0964e1fb6748ece6c7",
+    "query_file": "packages/runtime-dom/__tests__/directives/vModel.spec.ts",
+    "ground_truth": [
+      "packages/runtime-dom/src/directives/vModel.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-dom/src/directives/vModel.ts"
+    ],
+    "n_predictions": 1,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "959ded22ab7ea1453f607e0964e1fb6748ece6c7",
+    "query_file": "packages/runtime-dom/src/directives/vModel.ts",
+    "ground_truth": [
+      "packages/runtime-dom/__tests__/directives/vModel.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/runtime-dom/__tests__/directives/vModel.spec.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "1bb28d011b31bc75c80d2860bc6484cceec1ff20",
+    "query_file": "packages-private/dts-test/ref.test-d.ts",
+    "ground_truth": [
+      "packages/reactivity/__tests__/ref.spec.ts",
+      "packages/reactivity/src/ref.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages-private/dts-test/reactivity.test-d.ts",
+      "packages/reactivity/__tests__/ref.spec.ts",
+      "packages/reactivity/src/reactive.ts",
+      "packages/reactivity/src/ref.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6509209298071326,
+      "ndcg10": 0.6509209298071326
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "1bb28d011b31bc75c80d2860bc6484cceec1ff20",
+    "query_file": "packages/reactivity/__tests__/ref.spec.ts",
+    "ground_truth": [
+      "packages-private/dts-test/ref.test-d.ts",
+      "packages/reactivity/src/ref.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages-private/dts-test/ref.test-d.ts",
+      "packages/reactivity/src/ref.ts"
+    ],
+    "n_predictions": 2,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "1bb28d011b31bc75c80d2860bc6484cceec1ff20",
+    "query_file": "packages/reactivity/src/ref.ts",
+    "ground_truth": [
+      "packages-private/dts-test/ref.test-d.ts",
+      "packages/reactivity/__tests__/ref.spec.ts"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "packages/reactivity/src/computed.ts",
+      "packages/reactivity/src/reactive.ts",
+      "packages-private/dts-test/reactivity.test-d.ts",
+      "packages-private/dts-test/ref.test-d.ts",
+      "packages/reactivity/__tests__/ref.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.5012658353418871,
+      "ndcg10": 0.5012658353418871
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "908c6ad05e1c76ae690d2e50f3bd28278af07e22",
+    "query_file": "packages/runtime-core/src/components/Suspense.ts",
+    "ground_truth": [
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/apiSetupHelpers.spec.ts",
+      "packages/runtime-core/__tests__/scheduler.spec.ts",
+      "packages/runtime-core/src/scheduler.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts",
+      "packages/vue/__tests__/e2e/memory-leak.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "908c6ad05e1c76ae690d2e50f3bd28278af07e22",
+    "query_file": "packages/vue/__tests__/e2e/Transition.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/components/Suspense.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/runtime-core/src/components/Suspense.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/runtime-core/src/hmr.ts",
+      "packages/runtime-core/src/renderer.ts",
+      "packages/vue/__tests__/e2e/TransitionGroup.spec.ts"
+    ],
+    "n_predictions": 12,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "88ed04501555b9257df8d7ad86d844c2c2136e50",
+    "query_file": "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/components/Teleport.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/renderer.ts",
+      "packages/compiler-ssr/src/transforms/ssrVModel.ts",
+      "packages/reactivity/src/effect.ts",
+      "packages/reactivity/src/effectScope.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/vue-compat/src/index.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts",
+      "packages/vue/src/index.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "88ed04501555b9257df8d7ad86d844c2c2136e50",
+    "query_file": "packages/runtime-core/src/components/Teleport.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/__tests__/hydration.spec.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "b39e0329f67354702f4e417e55c15c61d2439657",
+    "query_file": "packages/runtime-core/__tests__/vnode.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/vnode.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages-private/dts-test/h.test-d.ts",
+      "packages/runtime-core/src/vnode.ts",
+      "packages/server-renderer/__tests__/render.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "b39e0329f67354702f4e417e55c15c61d2439657",
+    "query_file": "packages/runtime-core/src/vnode.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/vnode.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages-private/dts-test/h.test-d.ts",
+      "packages/runtime-core/__tests__/vnode.spec.ts",
+      "packages/server-renderer/__tests__/render.spec.ts"
+    ],
+    "n_predictions": 3,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "a2c17004c84e5ce3c4e82e35b806ba381144eed3",
+    "query_file": "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+    "ground_truth": [
+      "packages/runtime-core/src/componentRenderUtils.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/src/renderer.ts",
+      "packages/compiler-ssr/src/transforms/ssrVModel.ts",
+      "packages/reactivity/src/effect.ts",
+      "packages/reactivity/src/effectScope.ts",
+      "packages/runtime-core/__tests__/components/Teleport.spec.ts",
+      "packages/runtime-core/src/componentRenderUtils.ts",
+      "packages/runtime-core/src/components/Teleport.ts",
+      "packages/vue-compat/src/index.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts",
+      "packages/vue/src/index.ts"
+    ],
+    "n_predictions": 10,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "a2c17004c84e5ce3c4e82e35b806ba381144eed3",
+    "query_file": "packages/runtime-core/src/componentRenderUtils.ts",
+    "ground_truth": [
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "packages/runtime-core/__tests__/rendererComponent.spec.ts",
+      "packages/runtime-core/src/components/BaseTransition.ts",
+      "packages/vue/__tests__/e2e/Transition.spec.ts"
+    ],
+    "n_predictions": 5,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "95c33560c9af369d44a7670d0c3b93fb62323be2",
+    "query_file": "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "95c33560c9af369d44a7670d0c3b93fb62323be2",
+    "query_file": "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "95c33560c9af369d44a7670d0c3b93fb62323be2",
+    "query_file": "packages/compiler-sfc/src/template/templateUtils.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "95c33560c9af369d44a7670d0c3b93fb62323be2",
+    "query_file": "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformSrcset.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "vue",
+    "repo_sha": "f8975657d7451d8e4291406427e6a8ae5e50c8d5",
+    "protocol": "D",
+    "split_index": 1,
+    "train_cutoff_ts": 1770618784,
+    "test_commit_sha": "95c33560c9af369d44a7670d0c3b93fb62323be2",
+    "query_file": "packages/compiler-sfc/src/template/transformSrcset.ts",
+    "ground_truth": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts",
+      "packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts",
+      "packages/compiler-sfc/src/template/templateUtils.ts",
+      "packages/compiler-sfc/src/template/transformAssetUrl.ts"
+    ],
+    "n_predictions": 4,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

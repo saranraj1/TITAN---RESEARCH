@@ -1,0 +1,1304 @@
+[
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "eca5fd1dfdc614c2df876cc32018a7d71f84ea82",
+    "query_file": "src/flask/helpers.py",
+    "ground_truth": [
+      "src/flask/sansio/app.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.058823529411764705,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "eca5fd1dfdc614c2df876cc32018a7d71f84ea82",
+    "query_file": "src/flask/sansio/app.py",
+    "ground_truth": [
+      "src/flask/helpers.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "3709c4a9a87e6ce8c26dc4a951e1df52ac9ecad0",
+    "query_file": "src/flask/app.py",
+    "ground_truth": [
+      "src/flask/sessions.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "3709c4a9a87e6ce8c26dc4a951e1df52ac9ecad0",
+    "query_file": "src/flask/sessions.py",
+    "ground_truth": [
+      "src/flask/app.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.2,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "c77a5203438fe772d41f6a47303ad3f57a4efe6d",
+    "query_file": "src/flask/app.py",
+    "ground_truth": [
+      "src/flask/sansio/app.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.058823529411764705,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "c77a5203438fe772d41f6a47303ad3f57a4efe6d",
+    "query_file": "src/flask/sansio/app.py",
+    "ground_truth": [
+      "src/flask/app.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "e82db2ca3a22c9614c1987392c9cfaa8c6ce99ad",
+    "query_file": "src/flask/sansio/app.py",
+    "ground_truth": [
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_cli.py",
+      "tests/test_views.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.034482758620689655,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "e82db2ca3a22c9614c1987392c9cfaa8c6ce99ad",
+    "query_file": "tests/test_basic.py",
+    "ground_truth": [
+      "src/flask/sansio/app.py",
+      "tests/test_blueprints.py",
+      "tests/test_cli.py",
+      "tests/test_views.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "examples/javascript/js_example/__init__.py",
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/ctx.py",
+      "src/flask/globals.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07142857142857142,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "e82db2ca3a22c9614c1987392c9cfaa8c6ce99ad",
+    "query_file": "tests/test_blueprints.py",
+    "ground_truth": [
+      "src/flask/sansio/app.py",
+      "tests/test_basic.py",
+      "tests/test_cli.py",
+      "tests/test_views.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/ctx.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "e82db2ca3a22c9614c1987392c9cfaa8c6ce99ad",
+    "query_file": "tests/test_cli.py",
+    "ground_truth": [
+      "src/flask/sansio/app.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_views.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/flask/cli.py",
+      "src/flask/json/provider.py",
+      "src/flask/sansio/app.py",
+      "src/flask/testing.py",
+      "src/flask/typing.py",
+      "tests/conftest.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_testing.py",
+      "tests/test_views.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.4,
+      "r5": 0.25,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.19519002499605084,
+      "ndcg10": 0.5613130440460515
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "e82db2ca3a22c9614c1987392c9cfaa8c6ce99ad",
+    "query_file": "tests/test_views.py",
+    "ground_truth": [
+      "src/flask/sansio/app.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_cli.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/app.py",
+      "src/flask/helpers.py",
+      "src/flask/json/provider.py",
+      "src/flask/sansio/app.py",
+      "src/flask/sessions.py",
+      "src/flask/views.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.25,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.123151194370365
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "c17f379390731543eea33a570a47bd4ef76a54fa",
+    "query_file": "src/flask/app.py",
+    "ground_truth": [
+      "src/flask/ctx.py",
+      "src/flask/sessions.py",
+      "src/flask/templating.py",
+      "tests/test_basic.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.25,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.11751610475642714
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "c17f379390731543eea33a570a47bd4ef76a54fa",
+    "query_file": "src/flask/ctx.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/sessions.py",
+      "src/flask/templating.py",
+      "tests/test_basic.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/json/provider.py",
+      "src/flask/json/tag.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.3903800499921017
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "c17f379390731543eea33a570a47bd4ef76a54fa",
+    "query_file": "src/flask/sessions.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/templating.py",
+      "tests/test_basic.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.25,
+      "r10": 0.5,
+      "mrr": 0.2,
+      "ndcg5": 0.15101961822780524,
+      "ndcg10": 0.2685357229842324
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "c17f379390731543eea33a570a47bd4ef76a54fa",
+    "query_file": "src/flask/templating.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/sessions.py",
+      "tests/test_basic.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.25,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.24630238874073,
+      "ndcg10": 0.3853585682515056
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "c17f379390731543eea33a570a47bd4ef76a54fa",
+    "query_file": "tests/test_basic.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/sessions.py",
+      "src/flask/templating.py"
+    ],
+    "n_ground_truth": 4,
+    "predictions_top10": [
+      "examples/javascript/js_example/__init__.py",
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/ctx.py",
+      "src/flask/globals.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2476427880871277
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "src/flask/app.py",
+    "ground_truth": [
+      "src/flask/ctx.py",
+      "src/flask/helpers.py",
+      "tests/test_appctx.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_helpers.py",
+      "tests/test_testing.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.14285714285714285,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.08274602130532002
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "src/flask/ctx.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/helpers.py",
+      "tests/test_appctx.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_helpers.py",
+      "tests/test_testing.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/json/provider.py",
+      "src/flask/json/tag.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.14285714285714285,
+      "r10": 0.2857142857142857,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.36650177721905447
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "src/flask/helpers.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "tests/test_appctx.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_helpers.py",
+      "tests/test_testing.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.2857142857142857,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.1773700047827352
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "tests/test_appctx.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/helpers.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_helpers.py",
+      "tests/test_testing.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "examples/javascript/js_example/__init__.py",
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/app.py",
+      "src/flask/cli.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.2857142857142857,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.18462675384408753
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "tests/test_basic.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/helpers.py",
+      "tests/test_appctx.py",
+      "tests/test_blueprints.py",
+      "tests/test_helpers.py",
+      "tests/test_testing.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "examples/javascript/js_example/__init__.py",
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/ctx.py",
+      "src/flask/globals.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.2857142857142857,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17437146561008365
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "tests/test_blueprints.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/helpers.py",
+      "tests/test_appctx.py",
+      "tests/test_basic.py",
+      "tests/test_helpers.py",
+      "tests/test_testing.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/ctx.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.3,
+      "r5": 0.0,
+      "r10": 0.42857142857142855,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.264083833276855
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "tests/test_helpers.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/helpers.py",
+      "tests/test_appctx.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_testing.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/ctx.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/json/provider.py",
+      "tests/conftest.py",
+      "tests/test_appctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.2857142857142857,
+      "r10": 0.5714285714285714,
+      "mrr": 0.5,
+      "ndcg5": 0.36005461457723403,
+      "ndcg10": 0.46918045472633757
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "fbb6f0bc4c60a0bada0e03c3480d0ccf30a3c1df",
+    "query_file": "tests/test_testing.py",
+    "ground_truth": [
+      "src/flask/app.py",
+      "src/flask/ctx.py",
+      "src/flask/helpers.py",
+      "tests/test_appctx.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_helpers.py"
+    ],
+    "n_ground_truth": 7,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/cli.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.2857142857142857,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.18462675384408753
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "a29f88ce6f2f9843bd6fcbbfce1390a2071965d6",
+    "query_file": "src/flask/ctx.py",
+    "ground_truth": [
+      "src/flask/helpers.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/json/provider.py",
+      "src/flask/json/tag.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "a29f88ce6f2f9843bd6fcbbfce1390a2071965d6",
+    "query_file": "src/flask/helpers.py",
+    "ground_truth": [
+      "src/flask/ctx.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "06ea505ce2b2042af26e96d35ebf159af7c0869d",
+    "query_file": "src/flask/ctx.py",
+    "ground_truth": [
+      "tests/test_reqctx.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/json/provider.py",
+      "src/flask/json/tag.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.038461538461538464,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "06ea505ce2b2042af26e96d35ebf159af7c0869d",
+    "query_file": "tests/test_reqctx.py",
+    "ground_truth": [
+      "src/flask/ctx.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/flask/app.py",
+      "src/flask/cli.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/sansio/app.py",
+      "src/flask/sansio/scaffold.py",
+      "src/flask/templating.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "8285adf5a4f572dbf7a0a3b8f3a96ca0b19c50a4",
+    "query_file": "src/flask/cli.py",
+    "ground_truth": [
+      "src/flask/json/provider.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/conf.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/json/provider.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "8285adf5a4f572dbf7a0a3b8f3a96ca0b19c50a4",
+    "query_file": "src/flask/json/provider.py",
+    "ground_truth": [
+      "src/flask/cli.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/javascript/js_example/views.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py",
+      "examples/tutorial/flaskr/blog.py",
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/config.py",
+      "src/flask/ctx.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.31546487678572877
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "5ce121dd841e2dc2594d0ed3954278f4101d3521",
+    "query_file": "tests/conftest.py",
+    "ground_truth": [
+      "tests/test_cli.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/flask/__init__.py",
+      "src/flask/app.py",
+      "src/flask/blueprints.py",
+      "src/flask/cli.py",
+      "src/flask/ctx.py",
+      "src/flask/debughelpers.py",
+      "src/flask/globals.py",
+      "src/flask/helpers.py",
+      "src/flask/json/__init__.py",
+      "src/flask/json/provider.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05263157894736842,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "5ce121dd841e2dc2594d0ed3954278f4101d3521",
+    "query_file": "tests/test_cli.py",
+    "ground_truth": [
+      "tests/conftest.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "src/flask/cli.py",
+      "src/flask/json/provider.py",
+      "src/flask/sansio/app.py",
+      "src/flask/testing.py",
+      "src/flask/typing.py",
+      "tests/conftest.py",
+      "tests/test_basic.py",
+      "tests/test_blueprints.py",
+      "tests/test_testing.py",
+      "tests/test_views.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "ff6fa22f4d961a28567db11430208b964620f511",
+    "query_file": "examples/celery/src/task_app/__init__.py",
+    "ground_truth": [
+      "examples/javascript/js_example/__init__.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/celery/make_celery.py",
+      "examples/celery/src/task_app/tasks.py",
+      "examples/celery/src/task_app/views.py",
+      "examples/javascript/js_example/__init__.py",
+      "docs/conf.py",
+      "examples/javascript/js_example/views.py",
+      "examples/javascript/tests/conftest.py",
+      "examples/javascript/tests/test_js_example.py",
+      "examples/tutorial/flaskr/__init__.py",
+      "examples/tutorial/flaskr/auth.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "C",
+    "split_index": 0,
+    "train_cutoff_ts": 1767631852,
+    "test_commit_sha": "ff6fa22f4d961a28567db11430208b964620f511",
+    "query_file": "examples/javascript/js_example/__init__.py",
+    "ground_truth": [
+      "examples/celery/src/task_app/__init__.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "examples/celery/src/task_app/__init__.py",
+      "tests/test_appctx.py",
+      "tests/test_apps/blueprintapp/__init__.py",
+      "tests/test_basic.py",
+      "docs/conf.py",
+      "examples/celery/make_celery.py",
+      "examples/celery/src/task_app/tasks.py",
+      "examples/celery/src/task_app/views.py",
+      "examples/javascript/js_example/views.py",
+      "examples/javascript/tests/conftest.py"
+    ],
+    "n_predictions": 82,
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

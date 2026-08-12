@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "fastapi/applications.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    },
+    "train_cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "train_cutoff_timestamp": 1699913600,
+    "test_commit_timestamp": 1700000000,
+    "known_file_count": 100,
+    "candidate_universe_size": 100
+  },
+  {
+    "repo": "fastapi",
+    "repo_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "protocol": "D",
+    "split_index": 2,
+    "test_commit_sha": "4d3dc78b262c609daf8a23baa00f31221b386d52",
+    "query_file": "fastapi/routing.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    },
+    "train_cutoff_sha": "a9134f62683a7df133cd901b748169879e53dac4",
+    "train_cutoff_timestamp": 1699913600,
+    "test_commit_timestamp": 1700000000,
+    "known_file_count": 100,
+    "candidate_universe_size": 100
+  }
+]

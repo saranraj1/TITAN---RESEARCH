@@ -1,0 +1,2871 @@
+[
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "c24de8840a0a3c1fd9ecbe334b05d0d496b25014",
+    "query_file": "src/_pytest/raises.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "c24de8840a0a3c1fd9ecbe334b05d0d496b25014",
+    "query_file": "testing/python/raises_group.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f36b07a432100b55e4c0fd768b1d9339dd7c3415",
+    "query_file": "src/_pytest/config/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.029411764705882353,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f36b07a432100b55e4c0fd768b1d9339dd7c3415",
+    "query_file": "testing/test_conftest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d2466e3a9655f75d25719bcc4510cdbcb39cf10d",
+    "query_file": "src/_pytest/_io/pprint.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.02127659574468085,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d2466e3a9655f75d25719bcc4510cdbcb39cf10d",
+    "query_file": "testing/io/test_pprint.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "src/_pytest/doctest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.041666666666666664,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "src/pytest/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.03571428571428571,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "testing/python/approx.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.25,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.11751610475642714
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "query_file": "testing/test_reports.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.038461538461538464,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "913e58644d279f7afc37a06461803aa7ce9dcce0",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "913e58644d279f7afc37a06461803aa7ce9dcce0",
+    "query_file": "src/_pytest/python_api.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "913e58644d279f7afc37a06461803aa7ce9dcce0",
+    "query_file": "src/pytest/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.02040816326530612,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "c95e8a759fda80e97097d4776cfca2bfab9f9c77",
+    "query_file": "src/_pytest/python_api.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "c95e8a759fda80e97097d4776cfca2bfab9f9c77",
+    "query_file": "testing/python/approx.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "9db664649af9b24d496fb7ad482b66c0c341a28c",
+    "query_file": "src/_pytest/assertion/_guards.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "9db664649af9b24d496fb7ad482b66c0c341a28c",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "7660d7d5ce47cc4fcf3f5672954484744c9b59c8",
+    "query_file": "src/_pytest/config/findpaths.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "7660d7d5ce47cc4fcf3f5672954484744c9b59c8",
+    "query_file": "testing/test_config.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "3fa8d9b15b733aadb8a043cca3e98447804e1f28",
+    "query_file": "src/_pytest/assertion/compare_text.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "3fa8d9b15b733aadb8a043cca3e98447804e1f28",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ed7672b9312318b3b90ffb743e2b145185fc21e3",
+    "query_file": "src/_pytest/assertion/_typing.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17723928678404774
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ed7672b9312318b3b90ffb743e2b145185fc21e3",
+    "query_file": "src/_pytest/assertion/truncate.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ed7672b9312318b3b90ffb743e2b145185fc21e3",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ac40b39e12c888a1d5d71a3980e4b7033f21a210",
+    "query_file": "src/_pytest/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.36181498356361597
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ac40b39e12c888a1d5d71a3980e4b7033f21a210",
+    "query_file": "testing/test_conftest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.8065735963827293
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ac40b39e12c888a1d5d71a3980e4b7033f21a210",
+    "query_file": "testing/test_doctest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.7977228895450266
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "47d7c14b45262ac9184d8151b7034add2226094b",
+    "query_file": "src/_pytest/doctest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.02,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "47d7c14b45262ac9184d8151b7034add2226094b",
+    "query_file": "testing/test_doctest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.020833333333333332,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "bd2e53ed1721c51d6e91ca814eb34831bf62cad4",
+    "query_file": "testing/freeze/tox_run.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.022222222222222223,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "bd2e53ed1721c51d6e91ca814eb34831bf62cad4",
+    "query_file": "testing/test_monkeypatch.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "c8f590ec9182480930a60391c7af15ccada1ba65",
+    "query_file": "testing/conftest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "c8f590ec9182480930a60391c7af15ccada1ba65",
+    "query_file": "testing/test_debugging.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "33ebdb1ab1e795a4943eda4f8f6c08c2acf166dd",
+    "query_file": "src/_pytest/python.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "33ebdb1ab1e795a4943eda4f8f6c08c2acf166dd",
+    "query_file": "testing/python/metafunc.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "530f9852d5e7fe96c89a7d58a2fdde8637863a03",
+    "query_file": "src/_pytest/pathlib.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "530f9852d5e7fe96c89a7d58a2fdde8637863a03",
+    "query_file": "testing/test_tmpdir.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fc8f56bd211128db4dd33b1a9ad42f50d9c8a3f8",
+    "query_file": "src/_pytest/main.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fc8f56bd211128db4dd33b1a9ad42f50d9c8a3f8",
+    "query_file": "testing/test_conftest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d525f62aa3f57235ec6d1793ef87d06eda1483e7",
+    "query_file": "src/_pytest/pathlib.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d525f62aa3f57235ec6d1793ef87d06eda1483e7",
+    "query_file": "testing/test_tmpdir.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "b124f8696e4b5486c45ff80521fde9090b640804",
+    "query_file": "src/_pytest/pathlib.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "b124f8696e4b5486c45ff80521fde9090b640804",
+    "query_file": "testing/test_tmpdir.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "8aa5a932c53814e47f6bf029e353d28f6a08a28f",
+    "query_file": "src/_pytest/pathlib.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "8aa5a932c53814e47f6bf029e353d28f6a08a28f",
+    "query_file": "testing/test_tmpdir.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "8c565f65fe0dd5aa5ed20c52a6746b565891612c",
+    "query_file": "src/_pytest/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "8c565f65fe0dd5aa5ed20c52a6746b565891612c",
+    "query_file": "src/_pytest/python.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "40001ac1a1e077ebb4ae77d8880d55e84c6baa01",
+    "query_file": "src/_pytest/deprecated.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6509209298071326,
+      "ndcg10": 0.6509209298071326
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "40001ac1a1e077ebb4ae77d8880d55e84c6baa01",
+    "query_file": "src/_pytest/python.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.46845052016107697
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "40001ac1a1e077ebb4ae77d8880d55e84c6baa01",
+    "query_file": "testing/deprecated_test.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6934264036172708,
+      "ndcg10": 0.6934264036172708
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "34b6a4e5354dbd0e169de7cd22425bc34038dbf6",
+    "query_file": "src/_pytest/_code/source.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "34b6a4e5354dbd0e169de7cd22425bc34038dbf6",
+    "query_file": "testing/code/test_source.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "198eff1604e7b649e3fdcf306306517070d19235",
+    "query_file": "src/_pytest/config/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "198eff1604e7b649e3fdcf306306517070d19235",
+    "query_file": "testing/test_config.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "198eff1604e7b649e3fdcf306306517070d19235",
+    "query_file": "testing/test_pluginmanager.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.06666666666666667,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "1c36631c68427619646d9f12904cc513e48d472b",
+    "query_file": "src/_pytest/recwarn.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "1c36631c68427619646d9f12904cc513e48d472b",
+    "query_file": "testing/test_recwarn.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "a56281b272c5cea1c0464ab9f1a824ceea7fec1e",
+    "query_file": "src/_pytest/python.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "a56281b272c5cea1c0464ab9f1a824ceea7fec1e",
+    "query_file": "testing/python/metafunc.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d07c5d4e3956cb6b8ff7f9f49c0bc4d819a15349",
+    "query_file": "src/_pytest/assertion/_compare_sequence.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17723928678404774
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d07c5d4e3956cb6b8ff7f9f49c0bc4d819a15349",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.09090909090909091,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d07c5d4e3956cb6b8ff7f9f49c0bc4d819a15349",
+    "query_file": "testing/test_error_diffs.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "532b20103ecf9972f752353f20088c5cc878003b",
+    "query_file": "src/_pytest/config/argparsing.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "532b20103ecf9972f752353f20088c5cc878003b",
+    "query_file": "testing/test_parseopt.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "264846d02f5c19ec481fc2f0ffb8892f8f60cd2e",
+    "query_file": "src/_pytest/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "264846d02f5c19ec481fc2f0ffb8892f8f60cd2e",
+    "query_file": "src/_pytest/legacypath.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05555555555555555,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "264846d02f5c19ec481fc2f0ffb8892f8f60cd2e",
+    "query_file": "testing/python/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "b4e846616cbb0ba74dc548f7066b09d820f5dc05",
+    "query_file": "src/_pytest/config/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.2640681225725909
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "b4e846616cbb0ba74dc548f7066b09d820f5dc05",
+    "query_file": "src/_pytest/warnings.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "b4e846616cbb0ba74dc548f7066b09d820f5dc05",
+    "query_file": "testing/test_warnings.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8772153153380493,
+      "ndcg10": 0.8772153153380493
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "6f1b078537cf4ab14d0a7b29972c4e73f23a9011",
+    "query_file": "src/_pytest/terminal.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "6f1b078537cf4ab14d0a7b29972c4e73f23a9011",
+    "query_file": "testing/test_terminal.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ced9022c0ca87ae2a0a604c68d2e1c462f8a5c6f",
+    "query_file": "src/_pytest/deprecated.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ced9022c0ca87ae2a0a604c68d2e1c462f8a5c6f",
+    "query_file": "src/_pytest/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5706417189553201,
+      "ndcg10": 0.5706417189553201
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "ced9022c0ca87ae2a0a604c68d2e1c462f8a5c6f",
+    "query_file": "testing/deprecated_test.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e01fcff52ebe05f0b7566c294cbe77752e61c189",
+    "query_file": "src/_pytest/config/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.2640681225725909
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e01fcff52ebe05f0b7566c294cbe77752e61c189",
+    "query_file": "testing/deprecated_test.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.19342640361727081
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e01fcff52ebe05f0b7566c294cbe77752e61c189",
+    "query_file": "testing/test_warnings.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "doc/en/conf.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "src/_pytest/config/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "src/_pytest/config/argparsing.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.6992148198508501
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "src/_pytest/helpconfig.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.6,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.8207658584763088
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "testing/test_config.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.4,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.5087403079104241,
+      "ndcg10": 0.6217937096682962
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "344c23787cdb3431dcc441b8b63ee9950f04b921",
+    "query_file": "testing/test_helpconfig.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.8,
+      "r10": 0.8,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.8539316501572937
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "36704f9b54c40b3de715f5d5d28666faf566b843",
+    "query_file": "src/_pytest/assertion/rewrite.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "36704f9b54c40b3de715f5d5d28666faf566b843",
+    "query_file": "testing/test_assertrewrite.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "src/_pytest/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "testing/example_scripts/issue_519.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "testing/python/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7039180890341347,
+      "ndcg10": 0.7039180890341347
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d02c36266339ec7fab376db2e77d4e55ea165384",
+    "query_file": "testing/python/metafunc.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4367467095119258,
+      "ndcg10": 0.4367467095119258
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.42857142857142855,
+      "r10": 0.42857142857142855,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.5666867828578932
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.7,
+      "r5": 0.5714285714285714,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.9371072971649781
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_compare_mapping.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.6,
+      "r5": 0.42857142857142855,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.8187245042096153
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_compare_sequence.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.6,
+      "r5": 0.42857142857142855,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.8187245042096153
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/_typing.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.6,
+      "r5": 0.42857142857142855,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.8498259896365309
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/compare_text.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.6,
+      "r5": 0.5714285714285714,
+      "r10": 0.8571428571428571,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.853682410543411
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "src/_pytest/assertion/util.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.7,
+      "r5": 0.42857142857142855,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.9223960604395118
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "fbdae4e7ef2bbb87a7e4b75f6bf445528c0c7157",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.5,
+      "r5": 0.42857142857142855,
+      "r10": 0.7142857142857143,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7631121611424111
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "src/_pytest/assertion/truncate.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "testing/python/approx.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.02564102564102564,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "971943170245c247273172a47c21abd380a801bd",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.75,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.8048099750039491
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/_compare_any.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9279611693743142
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/_compare_mapping.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.626376385711402
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "src/_pytest/assertion/util.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8048099750039491,
+      "ndcg10": 0.9349366583346498
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "e37541375cbd8abaa030f0989eb9b7624befbdaf",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.75,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8318724637288826,
+      "ndcg10": 0.9447176050778178
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "771ab77e131d19124daf0d558baaed38c9d4833e",
+    "query_file": "src/_pytest/logging.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "771ab77e131d19124daf0d558baaed38c9d4833e",
+    "query_file": "testing/logging/test_formatter.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "src/_pytest/assertion/_typing.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.13565197343244778
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "src/_pytest/assertion/truncate.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f306da747e70403ca75ae6d9e1dd61f2ad1b8979",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.2,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.20865662569078208
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/config/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.16666666666666666,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.3980628465882808
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/junitxml.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.19092086617893467
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/mark/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.30260241349881345
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/terminal.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.36005461457723403,
+      "ndcg10": 0.3212446320893053
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "src/_pytest/tmpdir.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.16666666666666666,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.10778915452451093
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "query_file": "testing/test_config.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.16666666666666666,
+      "r10": 0.16666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.30260241349881345
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "337c3094aa6a69e531b9f6f837d9606523d4edf3",
+    "query_file": "src/_pytest/junitxml.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "337c3094aa6a69e531b9f6f837d9606523d4edf3",
+    "query_file": "testing/test_junitxml.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "72ffebfc0ed42dd19b0716de1ed8d855eeb3b70f",
+    "query_file": "src/_pytest/junitxml.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "72ffebfc0ed42dd19b0716de1ed8d855eeb3b70f",
+    "query_file": "testing/test_junitxml.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "3c891737af45196e54dc1bf21a7dd9064691a66f",
+    "query_file": "src/_pytest/junitxml.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "3c891737af45196e54dc1bf21a7dd9064691a66f",
+    "query_file": "testing/test_junitxml.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "184c168d876df2074cbd94b076e650c8831c80cc",
+    "query_file": "src/_pytest/assertion/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "184c168d876df2074cbd94b076e650c8831c80cc",
+    "query_file": "src/_pytest/assertion/util.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "184c168d876df2074cbd94b076e650c8831c80cc",
+    "query_file": "testing/test_assertion.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "924724a06611d4ca28f50c824feccf92fe67721f",
+    "query_file": "src/_pytest/terminal.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "924724a06611d4ca28f50c824feccf92fe67721f",
+    "query_file": "testing/test_terminal.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "src/_pytest/mark/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.09090909090909091,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "src/_pytest/mark/structures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.49818925746641285,
+      "ndcg10": 0.49818925746641285
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "testing/python/metafunc.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "cbf851121ea8086b87dc6ecf52330ef07843a10f",
+    "query_file": "testing/test_mark.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "2b197523b290a74277420e9abe69121409ead9fe",
+    "query_file": "src/_pytest/tmpdir.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "2b197523b290a74277420e9abe69121409ead9fe",
+    "query_file": "testing/test_tmpdir.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/config/__init__.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.125,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.07979453856244817
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/fixtures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.125,
+      "r10": 0.25,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.24390331138078203
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/hookspec.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.125,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.3391602052736161,
+      "ndcg10": 0.32605954121156705
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/mark/structures.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.375,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.4468535299918563,
+      "ndcg10": 0.42335944728911257
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/python.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.375,
+      "r10": 0.375,
+      "mrr": 1.0,
+      "ndcg5": 0.6843515475204855,
+      "ndcg10": 0.510383374527714
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/reports.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.375,
+      "mrr": 0.5,
+      "ndcg5": 0.38356636737133565,
+      "ndcg10": 0.37616043716109254
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/runner.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.25,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.34519134224686937,
+      "ndcg10": 0.41035204876641485
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "src/_pytest/terminal.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.125,
+      "r10": 0.375,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.3200466520981656
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "query_file": "testing/python/metafunc.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.375,
+      "r10": 0.375,
+      "mrr": 1.0,
+      "ndcg5": 0.6992148198508501,
+      "ndcg10": 0.5214682725103094
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "src/_pytest/config/findpaths.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "testing/test_config.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.4776237035032179,
+      "ndcg10": 0.4776237035032179
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "testing/test_doctest.py",
+    "model": "D",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.1480409554829326
+    }
+  },
+  {
+    "repo": "pytest",
+    "repo_sha": "ecade5a6c120732f94126c806c40bee12c98398a",
+    "protocol": "C",
+    "split_index": 0,
+    "test_commit_sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+    "query_file": "testing/test_findpaths.py",
+    "model": "D",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  }
+]

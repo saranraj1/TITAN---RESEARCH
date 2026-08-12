@@ -1,0 +1,26 @@
+{
+  "stage": "10_power",
+  "repos": {
+    "django": {
+      "n_queries": 345,
+      "mean_diff": -0.023362,
+      "ci_width": 0.0568,
+      "cohens_d": -0.086988,
+      "power_assessment": "ADEQUATE"
+    },
+    "flask": {
+      "n_queries": 564,
+      "mean_diff": 0.20173,
+      "ci_width": 0.063907,
+      "cohens_d": 0.520295,
+      "power_assessment": "ADEQUATE"
+    },
+    "requests": {
+      "n_queries": 397,
+      "mean_diff": 0.110695,
+      "ci_width": 0.058591,
+      "cohens_d": 0.373571,
+      "power_assessment": "ADEQUATE"
+    }
+  }
+}

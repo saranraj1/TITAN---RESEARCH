@@ -1,0 +1,3061 @@
+[
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "2e2d78c4d99829250018c6e4d20f3c6377a90683",
+    "query_file": "test/res.download.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "2e2d78c4d99829250018c6e4d20f3c6377a90683",
+    "query_file": "test/res.sendFile.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "708ac4cdf5cd0a658d62490a9f4d78d3e1ec6612",
+    "query_file": "lib/router/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.7653606369886217,
+      "ndcg10": 0.7653606369886217
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "708ac4cdf5cd0a658d62490a9f4d78d3e1ec6612",
+    "query_file": "lib/router/route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "708ac4cdf5cd0a658d62490a9f4d78d3e1ec6612",
+    "query_file": "test/Route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.16716045496620227
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "708ac4cdf5cd0a658d62490a9f4d78d3e1ec6612",
+    "query_file": "test/Router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.3333333333333333,
+      "r10": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.6364391809889587
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "631ada0c645dc84c6df8788f5a7eb2b8100acea5",
+    "query_file": "lib/router/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "631ada0c645dc84c6df8788f5a7eb2b8100acea5",
+    "query_file": "test/Router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "7ec5dd2b3c5e7379f68086dae72859f5573c8b9b",
+    "query_file": "lib/router/route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "7ec5dd2b3c5e7379f68086dae72859f5573c8b9b",
+    "query_file": "test/Route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c6ee8d6e7f11c3ac6bdda8e1bd4c1e38445f2d22",
+    "query_file": "test/Router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.5307212739772434,
+      "ndcg10": 0.5307212739772434
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c6ee8d6e7f11c3ac6bdda8e1bd4c1e38445f2d22",
+    "query_file": "test/app.param.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.5307212739772434,
+      "ndcg10": 0.5307212739772434
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c6ee8d6e7f11c3ac6bdda8e1bd4c1e38445f2d22",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.6666666666666666,
+      "r10": 0.6666666666666666,
+      "mrr": 0.5,
+      "ndcg5": 0.49818925746641285,
+      "ndcg10": 0.49818925746641285
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c6ee8d6e7f11c3ac6bdda8e1bd4c1e38445f2d22",
+    "query_file": "test/res.format.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.2960819109658652,
+      "ndcg10": 0.2960819109658652
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "6b4c4f5426fb5de23fb7174fd6e3bf53048e06ca",
+    "query_file": "examples/markdown/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "6b4c4f5426fb5de23fb7174fd6e3bf53048e06ca",
+    "query_file": "lib/router/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "3c1d605da76a6c25dbe423a42d58871803c3e328",
+    "query_file": "examples/error/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.20438239758848611
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "3c1d605da76a6c25dbe423a42d58871803c3e328",
+    "query_file": "examples/view-locals/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.2640681225725909
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "3c1d605da76a6c25dbe423a42d58871803c3e328",
+    "query_file": "examples/web-service/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "74beeac0718c928b4ba249aba3652c52fbe32ca8",
+    "query_file": "lib/router/route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.09090909090909091,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "74beeac0718c928b4ba249aba3652c52fbe32ca8",
+    "query_file": "test/Router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "2a89eb5c749a168820d6ea96723ad8a7e979a58b",
+    "query_file": "test/Router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3065735963827292,
+      "ndcg10": 0.5109559939712153
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "2a89eb5c749a168820d6ea96723ad8a7e979a58b",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6240505200038379,
+      "ndcg10": 0.6240505200038379
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "2a89eb5c749a168820d6ea96723ad8a7e979a58b",
+    "query_file": "test/app.use.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6240505200038379,
+      "ndcg10": 0.6240505200038379
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0867302ddbde0e9463d0564fea5861feb708c2dd",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.03225806451612903,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0867302ddbde0e9463d0564fea5861feb708c2dd",
+    "query_file": "test/res.location.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "a003cfab034fbadb1c78ae337ee8ab389adda217",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.03225806451612903,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "a003cfab034fbadb1c78ae337ee8ab389adda217",
+    "query_file": "test/res.location.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "da4d763ff6ba9df6dbd8f1f0b1d05412dda934d5",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.03225806451612903,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "da4d763ff6ba9df6dbd8f1f0b1d05412dda934d5",
+    "query_file": "test/res.location.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0b746953c4bd8e377123527db11f9cd866e39f94",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.03225806451612903,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0b746953c4bd8e377123527db11f9cd866e39f94",
+    "query_file": "test/res.location.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "14439731f968c1ec6015227d747ede32d3fbf676",
+    "query_file": "lib/application.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "14439731f968c1ec6015227d747ede32d3fbf676",
+    "query_file": "test/app.locals.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "bf91946bd406b0c6f045fe81331de1725e9cee43",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.03225806451612903,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "bf91946bd406b0c6f045fe81331de1725e9cee43",
+    "query_file": "test/res.location.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b44191eb3de5fcc94b384d7d6028b8c9a0144231",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.19342640361727081
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b44191eb3de5fcc94b384d7d6028b8c9a0144231",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.2,
+      "ndcg5": 0.23719771276929622,
+      "ndcg10": 0.23719771276929622
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b44191eb3de5fcc94b384d7d6028b8c9a0144231",
+    "query_file": "test/support/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.18457569677956817
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "ee40a881f5d8cb4ce71bc45262fde8e4b7640d05",
+    "query_file": "lib/application.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05555555555555555,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "ee40a881f5d8cb4ce71bc45262fde8e4b7640d05",
+    "query_file": "test/app.listen.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "f42b160bbc0c391c06cad1c6c37eea5305f78cd2",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "f42b160bbc0c391c06cad1c6c37eea5305f78cd2",
+    "query_file": "test/res.clearCookie.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "61421a8c0c2abf011868d90df93813992e3c7563",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.19342640361727081
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "61421a8c0c2abf011868d90df93813992e3c7563",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.2,
+      "ndcg5": 0.23719771276929622,
+      "ndcg10": 0.23719771276929622
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "61421a8c0c2abf011868d90df93813992e3c7563",
+    "query_file": "test/support/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.18457569677956817
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "723b5451bbcbab69bc8ded50ccd6545a79b8fe64",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.06666666666666667,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "723b5451bbcbab69bc8ded50ccd6545a79b8fe64",
+    "query_file": "test/res.sendStatus.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "723b5451bbcbab69bc8ded50ccd6545a79b8fe64",
+    "query_file": "test/res.status.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "82fc12a40b3e6694e9a2c9b1376e7548d95779f6",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "82fc12a40b3e6694e9a2c9b1376e7548d95779f6",
+    "query_file": "test/res.clearCookie.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4d713d2b767e13bfbd4f91f4dc9fd442e9896bcd",
+    "query_file": "lib/request.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4d713d2b767e13bfbd4f91f4dc9fd442e9896bcd",
+    "query_file": "test/req.fresh.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0264908903a64a3edd00fbe77e65c6748cc1b6e9",
+    "query_file": "examples/downloads/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.2,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.10699313236726378
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0264908903a64a3edd00fbe77e65c6748cc1b6e9",
+    "query_file": "examples/resource/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0264908903a64a3edd00fbe77e65c6748cc1b6e9",
+    "query_file": "examples/route-separation/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.14606834984270645
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0264908903a64a3edd00fbe77e65c6748cc1b6e9",
+    "query_file": "test/app.all.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.21398626473452756
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0264908903a64a3edd00fbe77e65c6748cc1b6e9",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.045454545454545456,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "0264908903a64a3edd00fbe77e65c6748cc1b6e9",
+    "query_file": "test/req.route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.2,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.1208113026994942
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "54271f69b511fea198471e6ff3400ab805d6b553",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "54271f69b511fea198471e6ff3400ab805d6b553",
+    "query_file": "test/res.redirect.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "bdd81f8670975ef30fd49e92513ef48d35029eaf",
+    "query_file": "examples/auth/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.3903800499921017
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "bdd81f8670975ef30fd49e92513ef48d35029eaf",
+    "query_file": "examples/cookies/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.3903800499921017
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "bdd81f8670975ef30fd49e92513ef48d35029eaf",
+    "query_file": "examples/route-separation/user.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "bdd81f8670975ef30fd49e92513ef48d35029eaf",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.03225806451612903,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "bdd81f8670975ef30fd49e92513ef48d35029eaf",
+    "query_file": "test/res.location.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 0.5,
+      "ndcg5": 0.24630238874073,
+      "ndcg10": 0.24630238874073
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "lib/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.43231813227099475
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/express.json.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/express.raw.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/express.static.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.08333333333333333,
+      "r10": 0.08333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.11004588314904008
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/express.text.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/express.urlencoded.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/res.attachment.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.5388856921828065
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/res.download.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.16666666666666666,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.38356636737133565,
+      "ndcg10": 0.40067051810063
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.4166666666666667,
+      "mrr": 1.0,
+      "ndcg5": 0.8687949224876582,
+      "ndcg10": 0.6300426811446146
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/res.sendFile.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.43231813227099475
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/support/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.08333333333333333,
+      "r10": 0.25,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.22466337602289155
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c70197ad33057e88565bd7bde6454f9225ead6cc",
+    "query_file": "test/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9e3dbb43744620b8b490c61c9269a168e0c0e3ae",
+    "query_file": "test/app.route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9e3dbb43744620b8b490c61c9269a168e0c0e3ae",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.025,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "lib/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.43231813227099475
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/express.json.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/express.raw.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/express.static.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.08333333333333333,
+      "r10": 0.08333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.11004588314904008
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/express.text.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/express.urlencoded.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/res.attachment.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.5388856921828065
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/res.download.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.16666666666666666,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.38356636737133565,
+      "ndcg10": 0.40067051810063
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.4166666666666667,
+      "mrr": 1.0,
+      "ndcg5": 0.8687949224876582,
+      "ndcg10": 0.6300426811446146
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/res.sendFile.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.43231813227099475
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/support/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.08333333333333333,
+      "r10": 0.25,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.22466337602289155
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9f8589e31ce8e54097defb48da89c8538e92bfd9",
+    "query_file": "test/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4e92ac903194b705a121ec49103fd9fcd779a42b",
+    "query_file": "test/express.json.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4e92ac903194b705a121ec49103fd9fcd779a42b",
+    "query_file": "test/express.raw.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4e92ac903194b705a121ec49103fd9fcd779a42b",
+    "query_file": "test/express.text.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4e92ac903194b705a121ec49103fd9fcd779a42b",
+    "query_file": "test/express.urlencoded.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4e92ac903194b705a121ec49103fd9fcd779a42b",
+    "query_file": "test/res.download.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.16958010263680806
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "4e92ac903194b705a121ec49103fd9fcd779a42b",
+    "query_file": "test/res.sendFile.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.2,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.11305340175787204
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b11122be85377375465b2aa103da43301e56f128",
+    "query_file": "lib/application.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.2,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.1208113026994942
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b11122be85377375465b2aa103da43301e56f128",
+    "query_file": "lib/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.2,
+      "r10": 0.4,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.2591217516005785
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b11122be85377375465b2aa103da43301e56f128",
+    "query_file": "test/Route.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.2,
+      "r10": 0.4,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.26687965254220064
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b11122be85377375465b2aa103da43301e56f128",
+    "query_file": "test/Router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.4,
+      "r10": 0.4,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.3156484524795145,
+      "ndcg10": 0.3156484524795145
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b11122be85377375465b2aa103da43301e56f128",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.2,
+      "r10": 0.6,
+      "mrr": 0.5,
+      "ndcg5": 0.21398626473452756,
+      "ndcg10": 0.42307679222470296
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "b11122be85377375465b2aa103da43301e56f128",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 0.4,
+      "r10": 0.4,
+      "mrr": 0.25,
+      "ndcg5": 0.27727342735504823,
+      "ndcg10": 0.27727342735504823
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "246f6f5aeebad1b9d6a0ea08cd96d3fe19f8f23c",
+    "query_file": "lib/application.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.2,
+      "ndcg5": 0.23719771276929622,
+      "ndcg10": 0.23719771276929622
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "246f6f5aeebad1b9d6a0ea08cd96d3fe19f8f23c",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.20438239758848611
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "246f6f5aeebad1b9d6a0ea08cd96d3fe19f8f23c",
+    "query_file": "test/res.cookie.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6509209298071326,
+      "ndcg10": 0.6509209298071326
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "55869f49a65f1e279d92488fa6319c9fd4d8eac2",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "55869f49a65f1e279d92488fa6319c9fd4d8eac2",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "327af123a1833239adf7eb47fee94542b692d451",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.5,
+      "ndcg10": 0.5
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "327af123a1833239adf7eb47fee94542b692d451",
+    "query_file": "test/res.sendFile.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "caa4f68ee8d32474676fa29cc2086dcc1d62208b",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "caa4f68ee8d32474676fa29cc2086dcc1d62208b",
+    "query_file": "test/res.links.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "f9954dd317a1b534e62a5ae3aa7f52f3582b8881",
+    "query_file": "test/app.router.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.058823529411764705,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "f9954dd317a1b534e62a5ae3aa7f52f3582b8881",
+    "query_file": "test/res.format.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.json.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.raw.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.text.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/express.urlencoded.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.6,
+      "r10": 0.6,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.7227265726449519
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/res.download.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.2,
+      "r10": 0.2,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.16958010263680806
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "dfd1851245aa2a563c8612777ef10143be4a5cec",
+    "query_file": "test/res.sendFile.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.2,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.11305340175787204
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "lib/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.43231813227099475
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.json.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.raw.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.static.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.08333333333333333,
+      "r10": 0.08333333333333333,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.16958010263680806,
+      "ndcg10": 0.11004588314904008
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.text.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/express.urlencoded.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.attachment.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.4,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.5388856921828065
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.download.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.16666666666666666,
+      "r10": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg5": 0.38356636737133565,
+      "ndcg10": 0.40067051810063
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.5,
+      "r5": 0.3333333333333333,
+      "r10": 0.4166666666666667,
+      "mrr": 1.0,
+      "ndcg5": 0.8687949224876582,
+      "ndcg10": 0.6300426811446146
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/res.sendFile.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.16666666666666666,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.43231813227099475
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/support/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.3,
+      "r5": 0.08333333333333333,
+      "r10": 0.25,
+      "mrr": 0.25,
+      "ndcg5": 0.14606834984270645,
+      "ndcg10": 0.22466337602289155
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "98c85eb0dd64f23940f1ac5b43d74d0eac659248",
+    "query_file": "test/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.3,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.7227265726449519,
+      "ndcg10": 0.4690000933206748
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "89f198c6a50ab0cb65b741767791dd1b647e3b2c",
+    "query_file": "lib/request.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.047619047619047616,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "89f198c6a50ab0cb65b741767791dd1b647e3b2c",
+    "query_file": "test/req.protocol.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "2f64f68c37c64ae333e41ff38032d21860f22255",
+    "query_file": "lib/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.043478260869565216,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "2f64f68c37c64ae333e41ff38032d21860f22255",
+    "query_file": "test/req.query.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "697547cde621d8b0a47b4fff6e98b29337f8c980",
+    "query_file": "lib/utils.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.043478260869565216,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "697547cde621d8b0a47b4fff6e98b29337f8c980",
+    "query_file": "test/req.query.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "6cd404eb28ff861180f435b3015f8d0c8c0b44d4",
+    "query_file": "lib/request.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "6cd404eb28ff861180f435b3015f8d0c8c0b44d4",
+    "query_file": "test/req.acceptsCharsets.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9a3f7ff4120d7920a2d13809ff5ae78648c8a3d6",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9a3f7ff4120d7920a2d13809ff5ae78648c8a3d6",
+    "query_file": "test/res.redirect.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c9ecf7b658388ccaa2b8470aabad92aabde458a2",
+    "query_file": "lib/application.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05263157894736842,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "c9ecf7b658388ccaa2b8470aabad92aabde458a2",
+    "query_file": "test/app.render.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3010299956639812
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9c85a25c02e83ad16e1561d02c8ede652f0ef15b",
+    "query_file": "test/res.jsonp.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05263157894736842,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "9c85a25c02e83ad16e1561d02c8ede652f0ef15b",
+    "query_file": "test/res.location.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3562071871080222
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "6c4249feec8ab40631817c8e7001baf2ed022224",
+    "query_file": "examples/auth/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.21840743681816419
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "6c4249feec8ab40631817c8e7001baf2ed022224",
+    "query_file": "examples/ejs/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "6c4249feec8ab40631817c8e7001baf2ed022224",
+    "query_file": "examples/route-middleware/index.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "test/acceptance/downloads.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.0,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "test/res.attachment.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.3333333333333333,
+      "r10": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg5": 0.46927872602275644,
+      "ndcg10": 0.46927872602275644
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "59e205a57a04fced6bb7b8ec0b5dec29461a9996",
+    "query_file": "test/res.download.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.3333333333333333,
+      "mrr": 0.16666666666666666,
+      "ndcg5": 0.0,
+      "ndcg10": 0.16716045496620227
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "18e5985b8a9d5e8423db0a9121f22bdaecd5b120",
+    "query_file": "lib/response.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "18e5985b8a9d5e8423db0a9121f22bdaecd5b120",
+    "query_file": "test/res.send.js",
+    "model": "E",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "ae6dd37680e3a00618d6c8a3e522f0ee4eeba1a4",
+    "query_file": "lib/request.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.08333333333333333,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "express",
+    "repo_sha": "a3714473feb3d2908add734d340e7755fd85e0a3",
+    "protocol": "B",
+    "split_index": 0,
+    "test_commit_sha": "ae6dd37680e3a00618d6c8a3e522f0ee4eeba1a4",
+    "query_file": "test/req.fresh.js",
+    "model": "E",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "Full_Composite_Model_G": 0.45774952470784613,
+  "Drop_Static_Graph_Model_F": 0.39594227652465774,
+  "Drop_Recency_Decay_Model_C": 0.45337506092191443,
+  "Drop_Bulk_Filter_Model_D": 0.39264372310241963,
+  "Drop_Cochange_Model_A": 0.2016473162318785,
+  "delta_drop_static": 0.06180724818318839,
+  "delta_drop_recency": 0.004374463785931704,
+  "delta_drop_bulk": 0.0651058016054265,
+  "delta_drop_cochange": 0.25610220847596765
+}

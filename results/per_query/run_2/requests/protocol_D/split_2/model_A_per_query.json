@@ -1,0 +1,257 @@
+[
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "15585909c3dd3014e4083961c8a404709450151c",
+    "query_file": "tests/__init__.py",
+    "ground_truth": [
+      "tests/test_requests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/_themes/flask_theme_support.py",
+      "docs/conf.py",
+      "setup.py",
+      "tests/compat.py",
+      "tests/conftest.py",
+      "tests/test_help.py",
+      "tests/test_hooks.py",
+      "tests/test_lowlevel.py",
+      "tests/test_packages.py",
+      "tests/test_requests.py"
+    ],
+    "n_predictions": 36,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.2890648263178879
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "15585909c3dd3014e4083961c8a404709450151c",
+    "query_file": "tests/test_requests.py",
+    "ground_truth": [
+      "tests/__init__.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/_themes/flask_theme_support.py",
+      "docs/conf.py",
+      "setup.py",
+      "src/requests/__init__.py",
+      "src/requests/_internal_utils.py",
+      "src/requests/_types.py",
+      "src/requests/adapters.py",
+      "src/requests/api.py",
+      "src/requests/auth.py",
+      "src/requests/certs.py"
+    ],
+    "n_predictions": 36,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.047619047619047616,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "005571d1180835eb5266a3fdbdbe8fdae57d90c2",
+    "query_file": "tests/test_help.py",
+    "ground_truth": [
+      "tests/test_requests.py",
+      "tests/test_utils.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs/_themes/flask_theme_support.py",
+      "docs/conf.py",
+      "setup.py",
+      "tests/__init__.py",
+      "tests/compat.py",
+      "tests/conftest.py",
+      "tests/test_hooks.py",
+      "tests/test_lowlevel.py",
+      "tests/test_packages.py",
+      "tests/test_requests.py"
+    ],
+    "n_predictions": 36,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1,
+      "ndcg5": 0.0,
+      "ndcg10": 0.17723928678404774
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "005571d1180835eb5266a3fdbdbe8fdae57d90c2",
+    "query_file": "tests/test_requests.py",
+    "ground_truth": [
+      "tests/test_help.py",
+      "tests/test_utils.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs/_themes/flask_theme_support.py",
+      "docs/conf.py",
+      "setup.py",
+      "src/requests/__init__.py",
+      "src/requests/_internal_utils.py",
+      "src/requests/_types.py",
+      "src/requests/adapters.py",
+      "src/requests/api.py",
+      "src/requests/auth.py",
+      "src/requests/certs.py"
+    ],
+    "n_predictions": 36,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.041666666666666664,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "005571d1180835eb5266a3fdbdbe8fdae57d90c2",
+    "query_file": "tests/test_utils.py",
+    "ground_truth": [
+      "tests/test_help.py",
+      "tests/test_requests.py"
+    ],
+    "n_ground_truth": 2,
+    "predictions_top10": [
+      "docs/_themes/flask_theme_support.py",
+      "docs/conf.py",
+      "setup.py",
+      "src/requests/utils.py",
+      "tests/__init__.py",
+      "tests/compat.py",
+      "tests/conftest.py",
+      "tests/test_help.py",
+      "tests/test_hooks.py",
+      "tests/test_lowlevel.py"
+    ],
+    "n_predictions": 36,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.125,
+      "ndcg5": 0.0,
+      "ndcg10": 0.19342640361727081
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "3ff3ff21dd45957c9e143cd500291959bb15f690",
+    "query_file": "src/requests/exceptions.py",
+    "ground_truth": [
+      "tests/test_requests.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "setup.py",
+      "src/requests/__init__.py",
+      "src/requests/_internal_utils.py",
+      "src/requests/_types.py",
+      "src/requests/adapters.py",
+      "src/requests/api.py",
+      "src/requests/auth.py",
+      "src/requests/certs.py",
+      "src/requests/compat.py",
+      "src/requests/cookies.py"
+    ],
+    "n_predictions": 36,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.05263157894736842,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "requests",
+    "repo_sha": "1f6589ec3a1ee910f9a65cc3ceac60b26677bc0e",
+    "protocol": "D",
+    "split_index": 2,
+    "train_cutoff_ts": 1654711436,
+    "test_commit_sha": "3ff3ff21dd45957c9e143cd500291959bb15f690",
+    "query_file": "tests/test_requests.py",
+    "ground_truth": [
+      "src/requests/exceptions.py"
+    ],
+    "n_ground_truth": 1,
+    "predictions_top10": [
+      "docs/_themes/flask_theme_support.py",
+      "docs/conf.py",
+      "setup.py",
+      "src/requests/__init__.py",
+      "src/requests/_internal_utils.py",
+      "src/requests/_types.py",
+      "src/requests/adapters.py",
+      "src/requests/api.py",
+      "src/requests/auth.py",
+      "src/requests/certs.py"
+    ],
+    "n_predictions": 36,
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.07692307692307693,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  }
+]

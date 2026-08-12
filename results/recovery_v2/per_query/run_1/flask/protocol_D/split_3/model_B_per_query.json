@@ -1,0 +1,686 @@
+[
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d718ecf6d3dfc4656d262154c59672437c1ea075",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "r5": 0.0,
+      "r10": 0.0,
+      "mrr": 0.037037037037037035,
+      "ndcg5": 0.0,
+      "ndcg10": 0.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "d718ecf6d3dfc4656d262154c59672437c1ea075",
+    "query_file": "src/flask/sansio/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "28d5a4d71824ff5823ae310e3fd014b48b33d583",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "28d5a4d71824ff5823ae310e3fd014b48b33d583",
+    "query_file": "src/flask/blueprints.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "28d5a4d71824ff5823ae310e3fd014b48b33d583",
+    "query_file": "tests/test_helpers.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8772153153380493,
+      "ndcg10": 0.8772153153380493
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "176fdfa0002360670f698d3828cfff11f97349f0",
+    "query_file": "src/flask/helpers.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.43067655807339306,
+      "ndcg10": 0.43067655807339306
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "176fdfa0002360670f698d3828cfff11f97349f0",
+    "query_file": "src/flask/json/provider.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.2857142857142857,
+      "r10": 0.5714285714285714,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.6266432627014137
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/blueprints.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.2857142857142857,
+      "r10": 0.5714285714285714,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.61776383970197
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/cli.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.2857142857142857,
+      "r10": 0.5714285714285714,
+      "mrr": 1.0,
+      "ndcg5": 0.4703652827859579,
+      "ndcg10": 0.5618719605998085
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/helpers.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.2857142857142857,
+      "r10": 0.5714285714285714,
+      "mrr": 1.0,
+      "ndcg5": 0.4703652827859579,
+      "ndcg10": 0.5585830187272559
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/sansio/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.6,
+      "p10": 0.4,
+      "r5": 0.42857142857142855,
+      "r10": 0.5714285714285714,
+      "mrr": 1.0,
+      "ndcg5": 0.6548086577531307,
+      "ndcg10": 0.6223227366315628
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/testing.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.5,
+      "r5": 0.5714285714285714,
+      "r10": 0.7142857142857143,
+      "mrr": 1.0,
+      "ndcg5": 0.8539316501572937,
+      "ndcg10": 0.7899917627398735
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/views.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.4,
+      "r5": 0.2857142857142857,
+      "r10": 0.5714285714285714,
+      "mrr": 1.0,
+      "ndcg5": 0.5531464700081437,
+      "ndcg10": 0.6105070906406177
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9e831e915fa875423af0c0de8f53a3780055919e",
+    "query_file": "src/flask/wrappers.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.8,
+      "p10": 0.5,
+      "r5": 0.5714285714285714,
+      "r10": 0.7142857142857143,
+      "mrr": 1.0,
+      "ndcg5": 0.830419897363192,
+      "ndcg10": 0.7709363892380909
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "1d610e44b396d11113bb6a5d168cc5e996a6dfb9",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.3903800499921017
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "1d610e44b396d11113bb6a5d168cc5e996a6dfb9",
+    "query_file": "src/flask/config.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.25,
+      "r10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg5": 0.19519002499605084,
+      "ndcg10": 0.32531670832675136
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "1d610e44b396d11113bb6a5d168cc5e996a6dfb9",
+    "query_file": "src/flask/helpers.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.3903800499921017
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "1d610e44b396d11113bb6a5d168cc5e996a6dfb9",
+    "query_file": "src/flask/sansio/scaffold.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.25,
+      "r10": 0.25,
+      "mrr": 1.0,
+      "ndcg5": 0.3903800499921017,
+      "ndcg10": 0.3903800499921017
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "1d610e44b396d11113bb6a5d168cc5e996a6dfb9",
+    "query_file": "src/flask/typing.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.3,
+      "r5": 0.5,
+      "r10": 0.75,
+      "mrr": 1.0,
+      "ndcg5": 0.5585075862632192,
+      "ndcg10": 0.6886342695939197
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "c7a53888a1a514619b0611fd8b7928592f4ed612",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.18457569677956817
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "c7a53888a1a514619b0611fd8b7928592f4ed612",
+    "query_file": "src/flask/wrappers.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 1.0,
+      "ndcg5": 0.6131471927654584,
+      "ndcg10": 0.6131471927654584
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "c7a53888a1a514619b0611fd8b7928592f4ed612",
+    "query_file": "tests/test_basic.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 0.5,
+      "r10": 0.5,
+      "mrr": 0.5,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.38685280723454163
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9efc1ebeeb431769897798cdf8de2c67dcbbc9c0",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.448643819352159
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9efc1ebeeb431769897798cdf8de2c67dcbbc9c0",
+    "query_file": "src/flask/sessions.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6934264036172708,
+      "ndcg10": 0.6934264036172708
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "9efc1ebeeb431769897798cdf8de2c67dcbbc9c0",
+    "query_file": "tests/test_basic.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2c3160304278d323da8485057770926d1b582579",
+    "query_file": "src/flask/cli.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6309297535714575,
+      "ndcg10": 0.6309297535714575
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "2c3160304278d323da8485057770926d1b582579",
+    "query_file": "tests/test_cli.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "e13373f838ab34027c5a80e16a6cb8262d41eab7",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.25,
+      "ndcg5": 0.2640681225725909,
+      "ndcg10": 0.448643819352159
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "e13373f838ab34027c5a80e16a6cb8262d41eab7",
+    "query_file": "src/flask/sessions.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.6934264036172708,
+      "ndcg10": 0.6934264036172708
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "e13373f838ab34027c5a80e16a6cb8262d41eab7",
+    "query_file": "tests/test_basic.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4995a775df21a206b529403bc30d71795a994fd4",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 0.5,
+      "mrr": 0.1111111111111111,
+      "ndcg5": 0.0,
+      "ndcg10": 0.18457569677956817
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4995a775df21a206b529403bc30d71795a994fd4",
+    "query_file": "tests/test_basic.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.2,
+      "p10": 0.2,
+      "r5": 0.5,
+      "r10": 1.0,
+      "mrr": 0.5,
+      "ndcg5": 0.38685280723454163,
+      "ndcg10": 0.6052602440527057
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "4995a775df21a206b529403bc30d71795a994fd4",
+    "query_file": "tests/test_blueprints.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.4,
+      "p10": 0.2,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 0.8772153153380493,
+      "ndcg10": 0.8772153153380493
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "165af0a090e229e94ccd93896efc15b9fe0488da",
+    "query_file": "src/flask/app.py",
+    "model": "B",
+    "metrics": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.1,
+      "r5": 0.0,
+      "r10": 1.0,
+      "mrr": 0.14285714285714285,
+      "ndcg5": 0.0,
+      "ndcg10": 0.3333333333333333
+    }
+  },
+  {
+    "repo": "flask",
+    "repo_sha": "6a2f545bfd8ed31e19066a299296917e034aca58",
+    "protocol": "D",
+    "split_index": 3,
+    "test_commit_sha": "165af0a090e229e94ccd93896efc15b9fe0488da",
+    "query_file": "src/flask/testing.py",
+    "model": "B",
+    "metrics": {
+      "p1": 1.0,
+      "p5": 0.2,
+      "p10": 0.1,
+      "r5": 1.0,
+      "r10": 1.0,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "ndcg10": 1.0
+    }
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-08-11T14:42:42Z",
+  "verdict": "SCIENTIFICALLY_RECONCILED_AND_CONFIRMED",
+  "all_passed": true,
+  "checks": [
+    {
+      "rule": "R01_production_immutability",
+      "status": "PASS",
+      "description": "src/titan/ has 0 lines diff"
+    },
+    {
+      "rule": "R02_true_ast_static_baseline",
+      "status": "PASS",
+      "description": "Model A constructed exclusively from AST syntax"
+    },
+    {
+      "rule": "R03_temporal_isolation",
+      "status": "PASS",
+      "description": "5/5 temporal leakage dimensions verified PASS"
+    },
+    {
+      "rule": "R04_run1_per_query_count",
+      "status": "PASS",
+      "description": "Run 1 contains 532 JSON artifacts (>=400 required)"
+    },
+    {
+      "rule": "R05_determinism_3_runs",
+      "status": "PASS",
+      "description": "Runs 1..3 file counts match (532/532/532)"
+    },
+    {
+      "rule": "R06_confirmatory_sample_size",
+      "status": "PASS",
+      "description": "Protocol A n = 1493 evaluation instances (>1000)"
+    },
+    {
+      "rule": "R07_model_A_mrr_valid",
+      "status": "PASS",
+      "description": "Model A MRR = 0.2016 (>0.15 required)"
+    },
+    {
+      "rule": "R08_model_G_mrr_gain",
+      "status": "PASS",
+      "description": "Model G MRR = 0.4577, Delta(G-A) = +0.2561 (>+0.15)"
+    },
+    {
+      "rule": "R09_wilcoxon_significance_GA",
+      "status": "PASS",
+      "description": "Holm-adjusted p = 1.822416e-58 (<1e-10)"
+    },
+    {
+      "rule": "R10_bootstrap_ci_positive_GA",
+      "status": "PASS",
+      "description": "95% CI = [+0.2358, +0.2770] (lower bound > 0.15)"
+    },
+    {
+      "rule": "R11_cochange_gain_BA",
+      "status": "PASS",
+      "description": "Delta(B-A) = +0.1931, p = 8.071979e-23"
+    },
+    {
+      "rule": "R12_composite_gain_GB",
+      "status": "PASS",
+      "description": "Delta(G-B) = +0.0630, p = 1.096174e-14"
+    },
+    {
+      "rule": "R13_robustness_protocol_B",
+      "status": "PASS",
+      "description": "Protocol B Delta(G-A) = +0.2586"
+    },
+    {
+      "rule": "R14_robustness_protocol_C",
+      "status": "PASS",
+      "description": "Protocol C Delta(G-A) = +0.3064"
+    },
+    {
+      "rule": "R15_robustness_protocol_D",
+      "status": "PASS",
+      "description": "Protocol D Delta(G-A) = +0.2052"
+    },
+    {
+      "rule": "R16_robustness_protocol_E",
+      "status": "PASS",
+      "description": "Protocol E Delta(G-A) = +0.2255"
+    },
+    {
+      "rule": "R17_repo_heterogeneity_majority_gain",
+      "status": "PASS",
+      "description": "10/11 repos show positive Delta(G-A) (90.9%)"
+    },
+    {
+      "rule": "R18_ablation_static_impact",
+      "status": "PASS",
+      "description": "Dropping static graph reduces MRR by -0.0618"
+    },
+    {
+      "rule": "R19_ablation_bulk_filter_impact",
+      "status": "PASS",
+      "description": "Dropping bulk filter reduces MRR by -0.0651"
+    },
+    {
+      "rule": "R20_provenance_metadata_present",
+      "status": "PASS",
+      "description": "Provenance file present with 76 split records"
+    }
+  ]
+}

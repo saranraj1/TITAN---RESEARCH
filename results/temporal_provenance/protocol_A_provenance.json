@@ -1,0 +1,15 @@
+{
+  "verifier": "verify_temporal_features",
+  "protocol": "A",
+  "cutoff_sha": "8e398336f8cc82f44c7b549bfa803b99d7159c25",
+  "train_max_timestamp": 1769827563,
+  "test_min_timestamp": 1769828034,
+  "checks": {
+    "1_no_future_timestamps": true,
+    "2_no_future_cochange": true,
+    "3_no_future_candidate_set": true,
+    "4_no_future_static_source": true,
+    "5_no_future_parameter_leakage": true
+  },
+  "status": "PASS"
+}

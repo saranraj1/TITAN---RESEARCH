@@ -1,0 +1,164 @@
+{
+  "git_baseline_commit": "dd24b5704735e0392529c024dbe721dfb686d286",
+  "production_immutability_diff_lines": 0,
+  "sample_units": {
+    "n_query_instances": 1493,
+    "n_unique_commits": 417,
+    "n_active_repos": 11,
+    "active_repos": [
+      "django",
+      "eslint",
+      "express",
+      "fastapi",
+      "flask",
+      "nestjs",
+      "pytest",
+      "requests",
+      "sqlalchemy",
+      "vite",
+      "vue"
+    ]
+  },
+  "primary_protocol_A_results": {
+    "Model_A_MRR": 0.2016473162318785,
+    "Model_B_MRR": 0.39473784043183047,
+    "Model_G_MRR": 0.45774952470784613,
+    "delta_GA_query": 0.25610220847596765,
+    "delta_GB_query": 0.06301168427601567,
+    "delta_BA_query": 0.19309052419995196,
+    "query_bootstrap_ci_GA_95": [
+      0.2358560101120085,
+      0.2768227567277102
+    ],
+    "query_bootstrap_ci_GB_95": [
+      0.04644515834139767,
+      0.07992986373646299
+    ],
+    "authoritative_wilcoxon_configuration": "scipy.stats.wilcoxon(zero_method='wilcox')",
+    "query_wilcoxon_p_GA": 2.495859304299065e-98,
+    "query_wilcoxon_p_GB": 3.8747937864700185e-20,
+    "query_wilcoxon_p_BA": 8.126761841720475e-43,
+    "query_wilcoxon_w_GA": 63438.5,
+    "query_wilcoxon_w_GB": 137748.5,
+    "query_wilcoxon_w_BA": 221337.5
+  },
+  "commit_level_results": {
+    "Model_A_MRR": 0.17348004984848447,
+    "Model_B_MRR": 0.3592130168760748,
+    "Model_G_MRR": 0.4355208154611849,
+    "delta_GA_commit": 0.2620407656127004,
+    "delta_GB_commit": 0.07630779858511005
+  },
+  "repo_level_macro_results": {
+    "macro_Model_A_MRR": 0.23427663415374161,
+    "macro_Model_B_MRR": 0.3501752460240794,
+    "macro_Model_G_MRR": 0.43599087483691773,
+    "macro_delta_GA": 0.20171424068317612,
+    "macro_delta_GB": 0.08581562881283833,
+    "exact_permutation_p_GA": 0.00195,
+    "sign_test_positive_count": 10
+  },
+  "repo_cluster_bootstrap_10k": {
+    "cluster_ci_GA_95": [
+      0.13314750901136466,
+      0.26301985031600994
+    ],
+    "cluster_ci_GB_95": [
+      0.015021631210232523,
+      0.1509452997889647
+    ],
+    "strictly_positive_GA": true,
+    "strictly_positive_GB": true
+  },
+  "verdict": "STATISTICALLY_CONFIRMED",
+  "per_repository_results": {
+    "django": {
+      "n_instances": 108,
+      "Model_A_MRR": 0.2025586139021481,
+      "Model_B_MRR": 0.18447915253470815,
+      "Model_G_MRR": 0.34416898096938653,
+      "delta_GA": 0.14161036706723842,
+      "delta_GB": 0.15968982843467838
+    },
+    "eslint": {
+      "n_instances": 72,
+      "Model_A_MRR": 0.34413916587527693,
+      "Model_B_MRR": 0.07345325230136865,
+      "Model_G_MRR": 0.3176355103953312,
+      "delta_GA": -0.02650365547994571,
+      "delta_GB": 0.24418225809396257
+    },
+    "express": {
+      "n_instances": 129,
+      "Model_A_MRR": 0.20535099651125932,
+      "Model_B_MRR": 0.5119119446311832,
+      "Model_G_MRR": 0.5528969287393222,
+      "delta_GA": 0.34754593222806285,
+      "delta_GB": 0.040984984108139
+    },
+    "fastapi": {
+      "n_instances": 32,
+      "Model_A_MRR": 0.11099982193732195,
+      "Model_B_MRR": 0.5591517857142858,
+      "Model_G_MRR": 0.36525106837606836,
+      "delta_GA": 0.2542512464387464,
+      "delta_GB": -0.19390071733821745
+    },
+    "flask": {
+      "n_instances": 80,
+      "Model_A_MRR": 0.2547586398659115,
+      "Model_B_MRR": 0.4757572764466147,
+      "Model_G_MRR": 0.4928368235477506,
+      "delta_GA": 0.23807818368183908,
+      "delta_GB": 0.017079547101135906
+    },
+    "nestjs": {
+      "n_instances": 40,
+      "Model_A_MRR": 0.2550474085075971,
+      "Model_B_MRR": 0.30416666666666664,
+      "Model_G_MRR": 0.4390642735869621,
+      "delta_GA": 0.184016865079365,
+      "delta_GB": 0.13489760692029545
+    },
+    "pytest": {
+      "n_instances": 253,
+      "Model_A_MRR": 0.2400923066934135,
+      "Model_B_MRR": 0.5203253179254819,
+      "Model_G_MRR": 0.5732628891536037,
+      "delta_GA": 0.33317058246019016,
+      "delta_GB": 0.052937571228121816
+    },
+    "requests": {
+      "n_instances": 53,
+      "Model_A_MRR": 0.4708520515124287,
+      "Model_B_MRR": 0.39639704850581653,
+      "Model_G_MRR": 0.6230895938443107,
+      "delta_GA": 0.15223754233188203,
+      "delta_GB": 0.2266925453384942
+    },
+    "sqlalchemy": {
+      "n_instances": 557,
+      "Model_A_MRR": 0.13572670375022547,
+      "Model_B_MRR": 0.422883676669645,
+      "Model_G_MRR": 0.4306169254308832,
+      "delta_GA": 0.2948902216806577,
+      "delta_GB": 0.0077332487612382095
+    },
+    "vite": {
+      "n_instances": 46,
+      "Model_A_MRR": 0.14925555405095045,
+      "Model_B_MRR": 0.10183747412008282,
+      "Model_G_MRR": 0.19940952478759658,
+      "delta_GA": 0.050153970736646125,
+      "delta_GB": 0.09757205066751376
+    },
+    "vue": {
+      "n_instances": 123,
+      "Model_A_MRR": 0.20826171308462432,
+      "Model_B_MRR": 0.3015641107490195,
+      "Model_G_MRR": 0.4576671043748794,
+      "delta_GA": 0.24940539129025507,
+      "delta_GB": 0.1561029936258599
+    }
+  }
+}

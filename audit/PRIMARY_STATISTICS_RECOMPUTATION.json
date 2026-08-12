@@ -1,0 +1,14 @@
+{
+  "primary_sample_unit": "unique_query_files_protocol_A",
+  "n_observations": 953,
+  "model_A_mean_mrr": 0.629895,
+  "model_G_mean_mrr": 0.646797,
+  "delta_mrr": 0.016902,
+  "ci_95_lower": -0.004335,
+  "ci_95_upper": 0.037753,
+  "wilcoxon_statistic": 43198.0,
+  "p_raw": 0.126047,
+  "p_adjusted_holm": 0.504187,
+  "hypothesis_family_size": 4,
+  "significant": false
+}

@@ -1,0 +1,6 @@
+{
+  "authoritative_format": "Markdown (TITAN_RESEARCH_PAPER.md)",
+  "pdf_status": "NOT_GENERATED",
+  "docx_status": "NOT_GENERATED",
+  "notes": "Markdown is authoritative. Pandoc/Weasyprint toolchain not installed in local environment."
+}
